@@ -36,6 +36,18 @@
     margin-bottom: 0px; 
     padding-bottom: 0px;
 }
+.our-work{
+    margin-top: 700px;
+}
+#standout{
+    color: #0c0a0a;
+}
+}
+
+@media (max-width: 500px) {
+    .our-work{
+    margin-top: 1050px;
+}
 }
 
 @media (max-width: 768px) {
@@ -47,6 +59,7 @@
     margin-bottom: 0px; 
     padding-bottom: 0px;
 }
+
 }
 
 
