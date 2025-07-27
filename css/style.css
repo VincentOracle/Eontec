@@ -64,26 +64,51 @@
 /* Carousel responsive */
 @media (max-width: 600px) {
    
-/* .container-fluid {
-line-height: 15px;
-font-size: 13px;
-
-}
-.container-fluid .container{
-    font-size: medium;
-} */
- .text-secondary{
+.container h6{
     visibility: hidden;
  }
 
 .ms-2{
     visibility: hidden;
  }
- /* .container .mb-4{
-visibility: hidden;
- } */
+ .text-center .btn{
+    margin-top: -650px;
+     
+ }
+.abt-us{
+    line-height: 2px;
+    font-size: 15px;
 }
+.abt-us-2{
+    visibility: hidden;
+}
+  .whatsapp-float {
+            position: fixed;
+            width: 60px;
+            height: 60px;
+            bottom: 40px;
+            right: 40px;
+            background-color: #25d366;
+            color: #FFF;
+            border-radius: 50px;
+            text-align: center;
+            font-size: 30px;
+            box-shadow: 2px 2px 3px #999;
+            z-index: 100;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            animation: pulse 2s infinite;
+        }
 
+.page-header {
+    background: linear-gradient(rgba(0, 0, 0, .6), rgba(0, 0, 0, .6)), url(../img/carousel-1.jpg) center center no-repeat;
+    height: 800px;
+}
+      
+}
+        
 
 /*** Button Start ***/
 .btn {
