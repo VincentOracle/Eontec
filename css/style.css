@@ -72,12 +72,12 @@
     visibility: hidden;
  }
  .text-center .btn{
-    margin-top: -650px;
+  visibility: hidden;
      
  }
 .abt-us{
-    line-height: 2px;
-    font-size: 15px;
+    
+    font-size: 16px;
 }
 .abt-us-2{
     visibility: hidden;
