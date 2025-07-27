@@ -26,6 +26,65 @@
 }
 /* Logo styles end */
 
+/* logo responsive */
+@media (max-width: 600px) {
+   
+.eonlogo{
+    margin-left: -72px;
+    height: 60px;
+    border: none;
+    margin-bottom: 0px; 
+    padding-bottom: 0px;
+}
+}
+
+@media (max-width: 768px) {
+   
+.eonlogo{
+    margin-left: -32px;
+    height: 60px;
+    border: none;
+    margin-bottom: 0px; 
+    padding-bottom: 0px;
+}
+}
+
+
+@media (max-width: 1200px) {
+   
+.eonlogo{
+    margin-left: -92px;
+    height: 60px;
+    border: none;
+    margin-bottom: 0px; 
+    padding-bottom: 0px;
+}
+}
+
+/* Carousel responsive */
+@media (max-width: 600px) {
+   
+/* .container-fluid {
+line-height: 15px;
+font-size: 13px;
+
+}
+.container-fluid .container{
+    font-size: medium;
+} */
+ .text-secondary{
+    visibility: hidden;
+ }
+
+.ms-2{
+    visibility: hidden;
+ }
+ /* .container .mb-4{
+visibility: hidden;
+ } */
+}
+
+
 /*** Button Start ***/
 .btn {
     font-weight: 600;
