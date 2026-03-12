@@ -1,6 +1,5 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="utf-8">
     <title>EonTech Systems - Our Projects</title>
@@ -25,9 +24,9 @@
     <!-- Customized Bootstrap Stylesheet -->
     <link href="css/bootstrap.min.css" rel="stylesheet">
    
-    <link rel="shortcut icon" href="img/favicon logo.png" type="image/x-icon">
+    <link rel="shortcut icon" href="img/favicon%20logo.png" type="image/x-icon">
 
-    <!-- Template Stylesheet -->
+    <!-- EonTech Systems Stylesheet-->
     <link href="css/style.css" rel="stylesheet">
     
     <!-- Projects Page Custom CSS -->
@@ -40,6 +39,7 @@
             transition: all 0.3s ease;
             box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
             height: 100%;
+            background: white;
         }
         
         .project-card:hover {
@@ -76,6 +76,7 @@
             justify-content: center;
             opacity: 0;
             transition: opacity 0.3s ease;
+            gap: 10px;
         }
         
         .project-card:hover .project-overlay {
@@ -84,13 +85,22 @@
         
         .project-overlay a {
             color: white;
-            font-size: 2rem;
+            font-size: 1.5rem;
             margin: 0 10px;
             transition: transform 0.3s ease;
+            background: rgba(255,255,255,0.2);
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
         }
         
         .project-overlay a:hover {
             transform: scale(1.2);
+            background: rgba(255,255,255,0.4);
             color: #f8f9fa;
         }
         
@@ -109,11 +119,15 @@
             border-radius: 20px;
             font-size: 0.8rem;
             font-weight: 600;
+            z-index: 2;
         }
         
         /* Filter Buttons */
         .filter-buttons {
             margin-bottom: 30px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
         }
         
         .filter-btn {
@@ -125,6 +139,7 @@
             border-radius: 30px;
             font-weight: 500;
             transition: all 0.3s ease;
+            cursor: pointer;
         }
         
         .filter-btn:hover, .filter-btn.active {
@@ -175,6 +190,7 @@
             padding: 30px;
             box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
             position: relative;
+            margin: 15px;
         }
         
         .testimonial-card:before {
@@ -196,6 +212,36 @@
             border: 3px solid #0062cc;
         }
         
+        /* Partners Section */
+        .partners-section {
+            padding: 60px 0;
+            background: #f8f9fa;
+        }
+        .partners-container {
+            overflow: hidden;
+            white-space: nowrap;
+            padding: 20px 0;
+        }
+        .partners-track {
+            display: inline-flex;
+            animation: scrollPartners 30s linear infinite;
+            gap: 40px;
+        }
+        .partner-logo img {
+            height: 60px;
+            width: auto;
+            filter: grayscale(1) opacity(0.7);
+            transition: 0.3s;
+        }
+        .partner-logo:hover img {
+            filter: none;
+            transform: scale(1.1);
+        }
+        @keyframes scrollPartners {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+        
         /* Responsive Adjustments */
         @media (max-width: 768px) {
             .project-img {
@@ -206,11 +252,39 @@
                 flex-wrap: wrap;
                 justify-content: center;
             }
+            
+            .filter-btn {
+                padding: 6px 15px;
+                font-size: 0.9rem;
+            }
         }
 
-
-
-        
+        /* Introduction section styles (synced with service page) */
+        .bg-light {
+            background-color: #f8f9fa !important;
+        }
+        .py-5 {
+            padding-top: 3rem;
+            padding-bottom: 3rem;
+        }
+        .display-4 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            line-height: 1.2;
+            font-family: 'Saira', sans-serif;
+        }
+        .text-primary {
+            color: #0062cc !important;
+        }
+        .lead {
+            font-size: 1.25rem;
+            font-weight: 300;
+            line-height: 1.6;
+            color: #495057;
+        }
+        #standout {
+            color: #333 !important;
+        }
     </style>
 </head>
 
@@ -241,316 +315,162 @@
     </div>
     <!-- Topbar End -->
 
-    <!-- Navbar Start -->
-    <div class="container-fluid bg-primary">
-        <div class="container">
-            <nav class="navbar navbar-dark navbar-expand-lg py-0">
-                 <a href="index.html" class="navbar-brand">
-                    <img class="eonlogo" src="img/EonTech_Systems_Logo.png" alt="EonTech Systems Logo">
-                </a>
-                <button type="button" class="navbar-toggler me-0" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
-                    <span class="navbar-toggler-icon"></span>
-                </button>
-                <div class="collapse navbar-collapse bg-transparent" id="navbarCollapse">
-                    <div class="navbar-nav ms-auto mx-xl-auto p-0">
-                        <a href="index.html" class="nav-item nav-link">Home</a>
-                        <a href="about.html" class="nav-item nav-link">About</a>
-                        <div class="nav-item dropdown">
-                            <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Services</a>
-                            <div class="dropdown-menu rounded">
-                                <a href="services.html#webdev" class="dropdown-item"><i class="fas fa-code me-2"></i>Web & App Development</a>
-                                <a href="services.html#design" class="dropdown-item"><i class="fas fa-paint-brush me-2"></i>Web & UI/UX Design</a>
-                                <a href="services.html#dataai" class="dropdown-item"><i class="fas fa-brain me-2"></i>Data & AI Solutions</a>
-                                <a href="services.html#bulksms" class="dropdown-item"><i class="fas fa-sms me-2"></i>Bulk SMS</a>
-                                <a href="services.html#itsupport" class="dropdown-item"><i class="fas fa-headset me-2"></i>IT Support</a>
-                                <a href="services.html#itconsult" class="dropdown-item"><i class="fas fa-chart-line me-2"></i>IT Consultancy</a>
-                                <a href="services.html#cloud" class="dropdown-item"><i class="fas fa-cloud me-2"></i>Cloud Computing</a>
-                                <a href="services.html#cyber" class="dropdown-item"><i class="fas fa-shield-alt me-2"></i>Cyber Security</a>
-                                <a href="services.html#software" class="dropdown-item"><i class="fas fa-laptop-code me-2"></i>Custom Software</a>
-                                <a href="services.html#erp" class="dropdown-item"><i class="fas fa-cogs me-2"></i>ERP/CRM/POS Solutions</a>
-                            </div>
-                        </div>
-                        <a href="project.html" class="nav-item nav-link active">Projects</a>
-                        <a href="careers_eontech.html" class="nav-item nav-link">Careers</a>
-                        <a href="contact.html" class="nav-item nav-link">Contact</a>
-                    </div>
-                </div>
-                <div class="d-none d-xl-flex flex-shirink-0">
-                    <div id="phone-tada" class="d-flex align-items-center justify-content-center me-4">
-                        <a href="tel:+254768653509" class="position-relative animated tada infinite">
-                            <i class="fa fa-phone-alt text-white fa-2x"></i>
-                            <div class="position-absolute" style="top: -7px; left: 20px;">
-                                <span><i class="fa fa-comment-dots text-secondary"></i></span>
-                            </div>
+<!-- Navbar Start -->
+<div class="container-fluid bg-primary">
+    <div class="container">
+        <nav class="navbar navbar-dark navbar-expand-lg py-0">
+            <a href="index.html" class="navbar-brand">
+                <img class="eonlogo" src="img/EonTech_Systems_Logo.png" alt="EonTech Systems Logo">
+            </a>
+            <button type="button" class="navbar-toggler me-0" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse bg-transparent" id="navbarCollapse">
+                <div class="navbar-nav ms-auto mx-xl-auto p-0">
+                    <a href="index.html" class="nav-item nav-link">Home</a>
+                    
+                    <!-- Who We Are Dropdown -->
+                    <div class="nav-item dropdown">
+                        <a href="#" class="nav-link dropdown-toggle" id="whoWeAreDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Who We Are
                         </a>
+                        <ul class="dropdown-menu rounded" aria-labelledby="whoWeAreDropdown">
+                            <li><a href="about.html#who-we-are" class="dropdown-item"><i class="fas fa-info-circle me-2"></i>About Us</a></li>
+                            <li><a href="clients.html" class="dropdown-item"><i class="fas fa-users me-2"></i>Our Clients</a></li>
+                            <li><a href="process.html" class="dropdown-item"><i class="fas fa-cog me-2"></i>Development Process</a></li>
+                        </ul>
                     </div>
-                    <div class="d-flex flex-column pe-4 border-end">
-                        <span class="text-white-50">Need support?</span>
-                        <span class="text-secondary">Call: +254 768 653509</span>
+                    
+                    <!-- Services Dropdown -->
+                    <div class="nav-item dropdown">
+                        <a href="#" class="nav-link dropdown-toggle" id="servicesDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Services
+                        </a>
+                        <ul class="dropdown-menu rounded" aria-labelledby="servicesDropdown">
+                            <li><a href="service.html#web-dev" class="dropdown-item"><i class="fas fa-code me-2"></i>Websites & Mobile Apps Development</a></li>
+                            <li><a href="service.html#ui-ux" class="dropdown-item"><i class="fas fa-paint-brush me-2"></i>Logos, Graphics & UI/UX Design</a></li>
+                            <li><a href="service.html#data-ai" class="dropdown-item"><i class="fas fa-brain me-2"></i>Data & Artificial Intelligence Solutions</a></li>
+                            <li><a href="service.html#advertising" class="dropdown-item"><i class="fas fa-chart-line me-2"></i>Advertising and Digital Marketing</a></li>
+                            <li><a href="service.html#it-support" class="dropdown-item"><i class="fas fa-headset me-2"></i>IT Support and Consultancy</a></li>
+                            <li><a href="service.html#bulk-sms" class="dropdown-item"><i class="fas fa-sms me-2"></i>Bulk SMS</a></li>
+                            <li><a href="service.html#cloud" class="dropdown-item"><i class="fas fa-cloud me-2"></i>Cloud Computing</a></li>
+                            <li><a href="service.html#cyber" class="dropdown-item"><i class="fas fa-shield-alt me-2"></i>Cyber Security</a></li>
+                            <li><a href="service.html#custom-software" class="dropdown-item"><i class="fas fa-laptop-code me-2"></i>Custom Software Integrations</a></li>
+                            <li><a href="service.html#erp" class="dropdown-item"><i class="fas fa-cogs me-2"></i>ERP/CRM/MIS/POS Solutions</a></li>
+                        </ul>
                     </div>
-                    <div class="d-flex align-items-center justify-content-center ms-4 ">
-                        <a href="#"><i class="bi bi-search text-white fa-2x"></i> </a>
-                    </div>
+                    
+                    <a href="project.html" class="nav-item nav-link active">Projects</a>
+                    <a href="careers_eontech.html" class="nav-item nav-link">Careers</a>
+                    <a href="contact.html" class="nav-item nav-link">Contact</a>
                 </div>
+            </div>
+            
+            <!-- Desktop Contact Info -->
+            <div class="d-none d-xl-flex flex-shrink-0">
+                <div id="phone-tada" class="d-flex align-items-center justify-content-center me-4">
+                    <a href="tel:+254768653509" class="position-relative animated tada infinite">
+                        <i class="fa fa-phone-alt text-white fa-2x"></i>
+                        <div class="position-absolute" style="top: -7px; left: 20px;">
+                            <span><i class="fa fa-comment-dots text-secondary"></i></span>
+                        </div>
+                    </a>
+                </div>
+                <div class="d-flex flex-column pe-4 border-end">
+                    <span class="text-white-50">Have any question?</span>
+                    <span class="text-secondary">Call: +254 768 653509</span>
+                </div>
+                <div class="d-flex align-items-center justify-content-center ms-4">
+                    <a href="#"><i class="bi bi-search text-white fa-2x"></i></a>
+                </div>
+            </div>
+        </nav>
+    </div>
+</div>
+<!-- Navbar End -->
+
+    <!-- Page Header Start -->
+    <div class="container-fluid page-header py-5" style="background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('img/carousel-2.jpg') center/cover;">
+        <div class="container text-center py-5">
+            <h1 class="display-2 text-white mb-4">Our Projects</h1>
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb justify-content-center mb-0">
+                    <li class="breadcrumb-item"><a href="index.html" class="text-white">Home</a></li>
+                    <li class="breadcrumb-item"><a href="#" class="text-white">Pages</a></li>
+                    <li class="breadcrumb-item text-primary active" aria-current="page">Projects</li>
+                </ol>
             </nav>
         </div>
     </div>
-    <!-- Navbar End -->
-
-    
-    <!-- Page Header Start -->
-    <div class="container-fluid page-header py-5">
-        <div class="container text-center py-5">
-        
-<style>
-    /* Introduction Section Styles */
-.bg-light {
-    background-color: #f8f9fa !important;
-}
-
-.py-5 {
-    padding-top: 3rem;
-    padding-bottom: 3rem;
-}
-
-/* Heading Styles */
-.display-4 {
-    font-size: 2.5rem;
-    font-weight: 700;
-    line-height: 1.2;
-    margin-bottom: 1.5rem;
-    font-family: 'Saira', sans-serif;
-}
-
-.text-primary {
-    color: #0062cc !important;
-}
-
-/* Paragraph Styles */
-.lead {
-    font-size: 1.25rem;
-    font-weight: 300;
-    line-height: 1.6;
-    margin-bottom: 1.5rem;
-    color: #495057;
-}
-
-/* Button Styles */
-.btn {
-    display: inline-block;
-    font-weight: 600;
-    text-align: center;
-    vertical-align: middle;
-    user-select: none;
-    border: 1px solid transparent;
-    padding: 0.5rem 1rem;
-    font-size: 1rem;
-    line-height: 1.5;
-    border-radius: 0.3rem;
-    transition: all 0.3s ease;
-}
-
-.btn-lg {
-    padding: 0.75rem 1.5rem;
-    font-size: 1.125rem;
-    line-height: 1.5;
-    border-radius: 0.3rem;
-}
-
-.btn-primary {
-    color: #fff;
-    background-color: #0062cc;
-    border-color: #0062cc;
-}
-
-.btn-primary:hover {
-    background-color: #0056b3;
-    border-color: #004b9a;
-    transform: translateY(-2px);
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-}
-
-.btn-outline-primary {
-    color: #0062cc;
-    border-color: #0062cc;
-    background-color: transparent;
-}
-
-.btn-outline-primary:hover {
-    color: #fff;
-    background-color: #0062cc;
-    border-color: #0062cc;
-    transform: translateY(-2px);
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-}
-
-/* Image Styles */
-.img-fluid {
-    max-width: 100%;
-    height: auto;
-}
-
-.rounded {
-    border-radius: 0.375rem !important;
-}
-
-.shadow {
-    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15) !important;
-}
-
-/* Value Proposition Section */
-.fs-5 {
-    font-size: 1.25rem !important;
-    color: #6c757d;
-}
-
-/* Icon Styles */
-.fa-2x {
-    font-size: 2em;
-}
-
-/* Animation Classes */
-.wow {
-    visibility: hidden;
-}
-
-/* Responsive Adjustments */
-@media (max-width: 992px) {
-    .display-4 {
-        font-size: 2rem;
-    }
-    
-    .lead {
-        font-size: 1.1rem;
-    }
-    
-    .btn-lg {
-        padding: 0.5rem 1rem;
-        font-size: 1rem;
-    }
-}
-
-@media (max-width: 768px) {
-    .py-5 {
-        padding-top: 2rem;
-        padding-bottom: 2rem;
-    }
-    
-    .text-center-mobile {
-        text-align: center !important;
-    }
-    
-    .d-flex {
-        justify-content: center;
-    }
-    
-    .mb-4-mobile {
-        margin-bottom: 1.5rem !important;
-    }
-}
-
-/* Hover Effects */
-.d-flex:hover .fa-lightbulb,
-.d-flex:hover .fa-chart-line,
-.d-flex:hover .fa-users {
-    transform: scale(1.1);
-    transition: transform 0.3s ease;
-}
-
-/* Spacing Utilities */
-.mb-3 {
-    margin-bottom: 1rem !important;
-}
-
-.mb-4 {
-    margin-bottom: 1.5rem !important;
-}
-
-.mb-0 {
-    margin-bottom: 0 !important;
-}
-
-.me-3 {
-    margin-right: 1rem !important;
-}
-
-.me-4 {
-    margin-right: 1.5rem !important;
-}
-</style>
-            
-                    <!-- Introduction Start -->
-<div class="container-fluid py-5 bg-light">
-    <div class="container">
-        <div class="row align-items-center">
-            <div class="col-lg-6 wow fadeIn" data-wow-delay=".3s">
-                <h1 class="display-4 mb-4">Transforming Ideas Into <span class="text-primary">Digital Success</span></h1>
-                <p class="lead mb-4">At EonTech Systems, we don't just build projects - we craft digital experiences that drive business growth and innovation. Our portfolio showcases our commitment to excellence across industries.</p>
-                <div class="d-flex align-items-center">
-                    <a href="#projects" class="btn btn-primary btn-lg px-4 me-3">Explore Our Work</a>
-                    <a href="contact.html" class="btn btn-outline-primary btn-lg px-4">Start Your Project</a>
-                </div>
-            </div>
-            <div class="col-lg-6 wow fadeIn" data-wow-delay=".5s">
-                <img src="https://images.unsplash.com/photo-1579389083078-4e7018379f7e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="EonTech Systems Projects" class="img-fluid rounded shadow">
-            </div>
-        </div>
-    </div>
-</div>
-
-<!-- Value Proposition Start -->
-<div class="container-fluid py-5">
-    <div class="container">
-        <div class="text-center mx-auto mb-5 wow fadeIn" data-wow-delay=".3s" style="max-width: 800px;">
-            <h2 style="color:  #e5e9ec !important;" class="mb-4"> <span id="standout">Why Our Projects </span> <span style="color: #087df3 !important;" class="text-primary">Stand Out!</span></h2>
-            <p style="color:#e4ece8" class="fs-5"><span id="standout">Each solution we deliver combines cutting-edge technology with deep industry knowledge to solve real business challenges. Here's what makes our work exceptional:</span></p>
-        </div>
-        <div class="row g-4">
-            <div class="col-md-4 wow fadeIn" data-wow-delay=".3s">
-                <div class="d-flex">
-                    <div class="me-4 text-primary">
-                        <i class="fas fa-lightbulb fa-2x"></i>
-                    </div>
-                    <div >
-                        <h5 style="color:  #e5e9ec !important;" class="mb-3"> <span id="standout">Innovative Approach</span></h5>
-                        <p style="color:#11f176" class="mb-0">We leverage the latest technologies like AI, blockchain, and cloud computing to create future-ready solutions that give you a competitive edge.</p>
-                    </div>
-                </div>
-            </div>
-            <div class="col-md-4 wow fadeIn" data-wow-delay=".5s">
-                <div class="d-flex">
-                    <div class="me-4 text-primary">
-                        <i style="color:#087df3 !important;" class="fas fa-chart-line fa-2x"></i>
-                    </div>
-                    <div>
-                        <h5 style="color:  #e5e9ec !important;" class="mb-3"><span id="standout">Measurable Results</span> </h5>
-                        <p style="color:#11f176" class="mb-0">Our solutions are designed to deliver tangible business outcomes - from increased efficiency to revenue growth and enhanced customer experiences.</p>
-                    </div>
-                </div>
-            </div>
-            <div class="col-md-4 wow fadeIn" data-wow-delay=".7s">
-                <div class="d-flex">
-                    <div class="me-4 text-primary">
-                        <i class="fas fa-users fa-2x"></i>
-                    </div>
-                    <div>
-                        <h5 style="color:  #e5e9ec !important;" class="mb-3"><span id="standout">User-Centric Design</span> </h5>
-                        <p style="color:#11f176" class="mb-0">Every project begins with understanding end-user needs, ensuring intuitive interfaces and seamless experiences that drive adoption and satisfaction.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-</div>
-<!-- Introduction End -->
-        </div>
-
-    </div>
     <!-- Page Header End -->
 
-    <!-- Project Filter Start -->
-     <div class="our-work">
+    <!-- Introduction Start (synced with service page) -->
+    <div class="container-fluid py-5 bg-light">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 wow fadeIn" data-wow-delay=".3s">
+                    <h1 class="display-4 mb-4">Transforming Ideas Into <span class="text-primary">Digital Success</span></h1>
+                    <p class="lead mb-4">At EonTech Systems, we don't just build projects - we craft digital experiences that drive business growth and innovation. Our portfolio showcases our commitment to excellence across industries.</p>
+                    <div class="d-flex align-items-center">
+                        <a href="#projects" class="btn btn-primary btn-lg px-4 me-3">Explore Our Work</a>
+                        <a href="contact.html" class="btn btn-outline-primary btn-lg px-4">Start Your Project</a>
+                    </div>
+                </div>
+                <div class="col-lg-6 wow fadeIn" data-wow-delay=".5s">
+                    <img src="https://images.unsplash.com/photo-1579389083078-4e7018379f7e?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80" alt="EonTech Systems Projects" class="img-fluid rounded shadow">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Value Proposition Start -->
     <div class="container-fluid py-5">
+        <div class="container">
+            <div class="text-center mx-auto mb-5 wow fadeIn" data-wow-delay=".3s" style="max-width: 800px;">
+                <h2 class="mb-4"> <span id="standout">Why Our Projects </span> <span class="text-primary">Stand Out!</span></h2>
+                <p class="fs-5"><span id="standout">Each solution we deliver combines cutting-edge technology with deep industry knowledge to solve real business challenges. Here's what makes our work exceptional:</span></p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4 wow fadeIn" data-wow-delay=".3s">
+                    <div class="d-flex">
+                        <div class="me-4 text-primary">
+                            <i class="fas fa-lightbulb fa-2x"></i>
+                        </div>
+                        <div>
+                            <h5 class="mb-3">Innovative Approach</h5>
+                            <p class="mb-0">We leverage the latest technologies like AI, blockchain, and cloud computing to create future-ready solutions that give you a competitive edge.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 wow fadeIn" data-wow-delay=".5s">
+                    <div class="d-flex">
+                        <div class="me-4 text-primary">
+                            <i class="fas fa-chart-line fa-2x"></i>
+                        </div>
+                        <div>
+                            <h5 class="mb-3">Measurable Results</h5>
+                            <p class="mb-0">Our solutions are designed to deliver tangible business outcomes - from increased efficiency to revenue growth and enhanced customer experiences.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 wow fadeIn" data-wow-delay=".7s">
+                    <div class="d-flex">
+                        <div class="me-4 text-primary">
+                            <i class="fas fa-users fa-2x"></i>
+                        </div>
+                        <div>
+                            <h5 class="mb-3">User-Centric Design</h5>
+                            <p class="mb-0">Every project begins with understanding end-user needs, ensuring intuitive interfaces and seamless experiences that drive adoption and satisfaction.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Introduction End -->
+
+    <!-- Project Filter Start -->
+    <div class="container-fluid py-5 bg-light" id="projects">
         <div class="container">
             <div class="text-center mx-auto pb-5 wow fadeIn" data-wow-delay=".3s" style="max-width: 800px;">
                 <h5 class="text-primary">OUR WORK</h5>
@@ -558,60 +478,221 @@
                 <p class="mb-4">Explore our portfolio of transformative digital solutions that have helped businesses across industries achieve their goals through technology.</p>
             </div>
             
-            <div class="d-flex justify-content-center filter-buttons wow fadeInUp" data-wow-delay=".5s">
+            <div class="filter-buttons wow fadeInUp" data-wow-delay=".5s">
                 <button class="filter-btn active" data-filter="all">All Projects</button>
                 <button class="filter-btn" data-filter="web">Web Development</button>
                 <button class="filter-btn" data-filter="mobile">Mobile Apps</button>
-                <button class="filter-btn" data-filter="erp">ERP/CRM</button>
+                <button class="filter-btn" data-filter="erp">ERP/CRM/POS/MIS</button>
                 <button class="filter-btn" data-filter="ai">AI Solutions</button>
-                <button class="filter-btn" data-filter="cyber">Cyber Security</button>
+                <button class="filter-btn" data-filter="hospitality">Hospitality</button>
+                <button class="filter-btn" data-filter="health">Healthcare</button>
             </div>
         </div>
-    </div>
     </div>
     <!-- Project Filter End -->
 
     <!-- Projects Start -->
-    <div class="container-fluid pb-5">
+    <div class="container-fluid py-5">
         <div class="container">
             <div class="row g-4">
-                <!-- Project 1 -->
-                <div class="col-lg-4 col-md-6 project-item" data-category="web">
+                <!-- Extended Stays (hospitality) -->
+                <div class="col-lg-4 col-md-6 project-item" data-category="web hospitality">
                     <div class="project-card wow fadeInUp" data-wow-delay=".1s">
                         <div class="project-img">
-                            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" class="img-fluid" alt="Banking Portal Project">
+                            <img src="img/clients/extended-stays.png" class="img-fluid" alt="Extended Stays Kenya">
                             <div class="project-overlay">
-                                <a href="project-detail.html" class="btn btn-light btn-sm rounded-pill">View Details</a>
-                                <a href="https://examplebank.com" target="_blank" class="btn btn-outline-light btn-sm rounded-pill">Live Site</a>
+                                <a href="https://extendedstays.co.ke/" target="_blank" class="btn-light"><i class="fas fa-external-link-alt"></i></a>
+                                <a href="clients.html#case-study-extended" class="btn-light"><i class="fas fa-book-open"></i></a>
+                            </div>
+                            <div class="project-badge">Hospitality</div>
+                        </div>
+                        <div class="project-content">
+                            <h4 class="mb-2">Extended Stays Kenya</h4>
+                            <p class="text-muted mb-3">Luxury executive furnished apartments booking platform with M-PESA integration and AI chatbot.</p>
+                            <div class="d-flex flex-wrap">
+                                <span class="badge bg-light text-dark me-2 mb-2"><i class="fab fa-react me-1"></i> React</span>
+                                <span class="badge bg-light text-dark me-2 mb-2"><i class="fab fa-node me-1"></i> Node.js</span>
+                                <span class="badge bg-light text-dark mb-2"><i class="fas fa-database me-1"></i> PostgreSQL</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- DataUpskill (web/ai) -->
+                <div class="col-lg-4 col-md-6 project-item" data-category="web ai">
+                    <div class="project-card wow fadeInUp" data-wow-delay=".2s">
+                        <div class="project-img">
+                            <img src="img/clients/dataupskill.png" class="img-fluid" alt="DataUpskill">
+                            <div class="project-overlay">
+                                <a href="https://dataupskill.co.ke/" target="_blank" class="btn-light"><i class="fas fa-external-link-alt"></i></a>
+                                <a href="clients.html#case-study-dataupskill" class="btn-light"><i class="fas fa-book-open"></i></a>
+                            </div>
+                            <div class="project-badge">Education</div>
+                        </div>
+                        <div class="project-content">
+                            <h4 class="mb-2">DataUpskill</h4>
+                            <p class="text-muted mb-3">Data analytics training and research platform with interactive dashboards and e-learning.</p>
+                            <div class="d-flex flex-wrap">
+                                <span class="badge bg-light text-dark me-2 mb-2"><i class="fab fa-python me-1"></i> Django</span>
+                                <span class="badge bg-light text-dark me-2 mb-2"><i class="fab fa-react me-1"></i> React</span>
+                                <span class="badge bg-light text-dark mb-2"><i class="fas fa-brain me-1"></i> Vertex AI</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Think Doctor (health/ai) -->
+                <div class="col-lg-4 col-md-6 project-item" data-category="web health ai">
+                    <div class="project-card wow fadeInUp" data-wow-delay=".3s">
+                        <div class="project-img">
+                            <img src="img/clients/thinkdoctor.png" class="img-fluid" alt="Think Doctor">
+                            <div class="project-overlay">
+                                <a href="https://thinkdoctorspsychologicalassessments.netlify.app/" target="_blank" class="btn-light"><i class="fas fa-external-link-alt"></i></a>
+                                <a href="clients.html#case-study-thinkdoctor" class="btn-light"><i class="fas fa-book-open"></i></a>
+                            </div>
+                            <div class="project-badge">Healthcare</div>
+                        </div>
+                        <div class="project-content">
+                            <h4 class="mb-2">Think Doctor Assessments</h4>
+                            <p class="text-muted mb-3">AI-driven psychological wellbeing platform with OpenAI integration and secure assessments.</p>
+                            <div class="d-flex flex-wrap">
+                                <span class="badge bg-light text-dark me-2 mb-2"><i class="fab fa-react me-1"></i> React</span>
+                                <span class="badge bg-light text-dark me-2 mb-2"><i class="fab fa-node me-1"></i> Node.js</span>
+                                <span class="badge bg-light text-dark mb-2"><i class="fas fa-robot me-1"></i> OpenAI</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Disam Cleaning (web) -->
+                <div class="col-lg-4 col-md-6 project-item" data-category="web">
+                    <div class="project-card wow fadeInUp" data-wow-delay=".4s">
+                        <div class="project-img">
+                            <img src="img/clients/disam.png" class="img-fluid" alt="Disam Cleaning">
+                            <div class="project-overlay">
+                                <a href="https://disam-cleaning-and-pest-control.netlify.app/" target="_blank" class="btn-light"><i class="fas fa-external-link-alt"></i></a>
+                                <a href="clients.html#case-study-disam" class="btn-light"><i class="fas fa-book-open"></i></a>
+                            </div>
+                            <div class="project-badge">Services</div>
+                        </div>
+                        <div class="project-content">
+                            <h4 class="mb-2">Disam Cleaning Services</h4>
+                            <p class="text-muted mb-3">Professional cleaning and pest control website with lead generation and SEO optimization.</p>
+                            <div class="d-flex flex-wrap">
+                                <span class="badge bg-light text-dark me-2 mb-2"><i class="fab fa-html5 me-1"></i> HTML5</span>
+                                <span class="badge bg-light text-dark me-2 mb-2"><i class="fab fa-bootstrap me-1"></i> Bootstrap</span>
+                                <span class="badge bg-light text-dark mb-2"><i class="fab fa-js me-1"></i> JavaScript</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Wanderlust Fleet Safaris (web/hospitality) -->
+                <div class="col-lg-4 col-md-6 project-item" data-category="web hospitality">
+                    <div class="project-card wow fadeInUp" data-wow-delay=".5s">
+                        <div class="project-img">
+                            <img src="img/clients/wanderlust.png" class="img-fluid" alt="Wanderlust Fleet Safaris">
+                            <div class="project-overlay">
+                                <a href="https://wanderlustfleetsafaris.netlify.app/" target="_blank" class="btn-light"><i class="fas fa-external-link-alt"></i></a>
+                                <a href="clients.html#case-study-wanderlust" class="btn-light"><i class="fas fa-book-open"></i></a>
+                            </div>
+                            <div class="project-badge">Travel</div>
+                        </div>
+                        <div class="project-content">
+                            <h4 class="mb-2">Wanderlust Fleet Safaris</h4>
+                            <p class="text-muted mb-3">Car rental and safari booking platform with Stripe integration and map-based search.</p>
+                            <div class="d-flex flex-wrap">
+                                <span class="badge bg-light text-dark me-2 mb-2"><i class="fab fa-react me-1"></i> React</span>
+                                <span class="badge bg-light text-dark me-2 mb-2"><i class="fab fa-node me-1"></i> Node.js</span>
+                                <span class="badge bg-light text-dark mb-2"><i class="fas fa-map-marker-alt me-1"></i> Mapbox</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- MC Opudo WeldWorks (web) -->
+                <div class="col-lg-4 col-md-6 project-item" data-category="web">
+                    <div class="project-card wow fadeInUp" data-wow-delay=".6s">
+                        <div class="project-img">
+                            <img src="img/clients/opudo.png" class="img-fluid" alt="MC Opudo WeldWorks">
+                            <div class="project-overlay">
+                                <a href="https://kopudoweldworks.netlify.app/" target="_blank" class="btn-light"><i class="fas fa-external-link-alt"></i></a>
+                                <a href="clients.html#case-study-opudo" class="btn-light"><i class="fas fa-book-open"></i></a>
+                            </div>
+                            <div class="project-badge">Manufacturing</div>
+                        </div>
+                        <div class="project-content">
+                            <h4 class="mb-2">MC Opudo WeldWorks</h4>
+                            <p class="text-muted mb-3">Welding and metal fabrication portfolio with project gallery and contact forms.</p>
+                            <div class="d-flex flex-wrap">
+                                <span class="badge bg-light text-dark me-2 mb-2"><i class="fab fa-html5 me-1"></i> HTML5</span>
+                                <span class="badge bg-light text-dark me-2 mb-2"><i class="fab fa-css3 me-1"></i> CSS3</span>
+                                <span class="badge bg-light text-dark mb-2"><i class="fab fa-bootstrap me-1"></i> Bootstrap</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PulsePolicy (web/ai) -->
+                <div class="col-lg-4 col-md-6 project-item" data-category="web ai">
+                    <div class="project-card wow fadeInUp" data-wow-delay=".7s">
+                        <div class="project-img">
+                            <img src="img/clients/pulsepolicy.png" class="img-fluid" alt="PulsePolicy">
+                            <div class="project-overlay">
+                                <a href="https://pulsepoliciesv1.netlify.app/" target="_blank" class="btn-light"><i class="fas fa-external-link-alt"></i></a>
+                                <a href="clients.html#case-study-pulsepolicy" class="btn-light"><i class="fas fa-book-open"></i></a>
+                            </div>
+                            <div class="project-badge">Government</div>
+                        </div>
+                        <div class="project-content">
+                            <h4 class="mb-2">PulsePolicy</h4>
+                            <p class="text-muted mb-3">Data-driven policy solutions for governments and NGOs with interactive dashboards.</p>
+                            <div class="d-flex flex-wrap">
+                                <span class="badge bg-light text-dark me-2 mb-2"><i class="fab fa-react me-1"></i> React</span>
+                                <span class="badge bg-light text-dark me-2 mb-2"><i class="fas fa-chart-pie me-1"></i> D3.js</span>
+                                <span class="badge bg-light text-dark mb-2"><i class="fab fa-python me-1"></i> Django</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- NextGen Banking (banking) -->
+                <div class="col-lg-4 col-md-6 project-item" data-category="web">
+                    <div class="project-card wow fadeInUp" data-wow-delay=".8s">
+                        <div class="project-img">
+                            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80" class="img-fluid" alt="Banking Portal">
+                            <div class="project-overlay">
+                                <a href="#" class="btn-light"><i class="fas fa-external-link-alt"></i></a>
+                                <a href="#" class="btn-light"><i class="fas fa-book-open"></i></a>
                             </div>
                             <div class="project-badge">Banking</div>
                         </div>
                         <div class="project-content">
                             <h4 class="mb-2">NextGen Banking Portal</h4>
-                            <p class="text-muted mb-3">A secure online banking platform with AI-powered fraud detection and personalized financial insights.</p>
+                            <p class="text-muted mb-3">Secure online banking platform with AI-powered fraud detection and financial insights.</p>
                             <div class="d-flex flex-wrap">
-                                <span class="badge bg-light text-dark me-2 mb-2"><i class="fas fa-code me-1"></i> React</span>
-                                <span class="badge bg-light text-dark me-2 mb-2"><i class="fas fa-database me-1"></i> Node.js</span>
+                                <span class="badge bg-light text-dark me-2 mb-2"><i class="fab fa-react me-1"></i> React</span>
+                                <span class="badge bg-light text-dark me-2 mb-2"><i class="fab fa-node me-1"></i> Node.js</span>
                                 <span class="badge bg-light text-dark mb-2"><i class="fas fa-shield-alt me-1"></i> Security</span>
                             </div>
                         </div>
                     </div>
                 </div>
-                
-                <!-- Project 2 -->
-                <div class="col-lg-4 col-md-6 project-item" data-category="mobile">
-                    <div class="project-card wow fadeInUp" data-wow-delay=".2s">
+
+                <!-- MediConnect (mobile/health) -->
+                <div class="col-lg-4 col-md-6 project-item" data-category="mobile health">
+                    <div class="project-card wow fadeInUp" data-wow-delay=".9s">
                         <div class="project-img">
-                            <img src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" class="img-fluid" alt="Healthcare App">
+                            <img src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80" class="img-fluid" alt="MediConnect">
                             <div class="project-overlay">
-                                <a href="project-detail.html" class="btn btn-light btn-sm rounded-pill">View Details</a>
-                                <a href="#" class="btn btn-outline-light btn-sm rounded-pill">App Store</a>
+                                <a href="#" class="btn-light"><i class="fas fa-external-link-alt"></i></a>
+                                <a href="#" class="btn-light"><i class="fas fa-book-open"></i></a>
                             </div>
                             <div class="project-badge">Healthcare</div>
                         </div>
                         <div class="project-content">
                             <h4 class="mb-2">MediConnect Mobile App</h4>
-                            <p class="text-muted mb-3">A telemedicine solution connecting patients with healthcare providers through video consultations.</p>
+                            <p class="text-muted mb-3">Telemedicine solution connecting patients with healthcare providers through video consultations.</p>
                             <div class="d-flex flex-wrap">
                                 <span class="badge bg-light text-dark me-2 mb-2"><i class="fab fa-android me-1"></i> Android</span>
                                 <span class="badge bg-light text-dark me-2 mb-2"><i class="fab fa-apple me-1"></i> iOS</span>
@@ -620,90 +701,21 @@
                         </div>
                     </div>
                 </div>
-                
-                <!-- Project 3 -->
-                <div class="col-lg-4 col-md-6 project-item" data-category="erp">
-                    <div class="project-card wow fadeInUp" data-wow-delay=".3s">
-                        <div class="project-img">
-                            <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" class="img-fluid" alt="ERP System">
-                            <div class="project-overlay">
-                                <a href="project-detail.html" class="btn btn-light btn-sm rounded-pill">View Details</a>
-                                <a href="#" class="btn btn-outline-light btn-sm rounded-pill">Case Study</a>
-                            </div>
-                            <div class="project-badge">Manufacturing</div>
-                        </div>
-                        <div class="project-content">
-                            <h4 class="mb-2">Enterprise Resource Planning</h4>
-                            <p class="text-muted mb-3">Custom ERP solution integrating inventory, supply chain, and financial management for manufacturers.</p>
-                            <div class="d-flex flex-wrap">
-                                <span class="badge bg-light text-dark me-2 mb-2"><i class="fas fa-cogs me-1"></i> Odoo</span>
-                                <span class="badge bg-light text-dark me-2 mb-2"><i class="fas fa-chart-line me-1"></i> Analytics</span>
-                                <span class="badge bg-light text-dark mb-2"><i class="fas fa-robot me-1"></i> Automation</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                
-                <!-- Project 4 -->
-                <div class="col-lg-4 col-md-6 project-item" data-category="ai">
-                    <div class="project-card wow fadeInUp" data-wow-delay=".1s">
-                        <div class="project-img">
-                            <img src="https://images.unsplash.com/photo-1620712943543-bcc4688e7485?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=765&q=80" class="img-fluid" alt="AI Chatbot">
-                            <div class="project-overlay">
-                                <a href="project-detail.html" class="btn btn-light btn-sm rounded-pill">View Details</a>
-                                <a href="#" class="btn btn-outline-light btn-sm rounded-pill">Demo</a>
-                            </div>
-                            <div class="project-badge">Education</div>
-                        </div>
-                        <div class="project-content">
-                            <h4 class="mb-2">AI-Powered Learning Assistant</h4>
-                            <p class="text-muted mb-3">An intelligent chatbot that provides personalized learning recommendations for students.</p>
-                            <div class="d-flex flex-wrap">
-                                <span class="badge bg-light text-dark me-2 mb-2"><i class="fas fa-brain me-1"></i> NLP</span>
-                                <span class="badge bg-light text-dark me-2 mb-2"><i class="fas fa-robot me-1"></i> Machine Learning</span>
-                                <span class="badge bg-light text-dark mb-2"><i class="fas fa-graduation-cap me-1"></i> EdTech</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                
-                <!-- Project 5 -->
-                <div class="col-lg-4 col-md-6 project-item" data-category="cyber">
-                    <div class="project-card wow fadeInUp" data-wow-delay=".2s">
-                        <div class="project-img">
-                            <img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" class="img-fluid" alt="Security Dashboard">
-                            <div class="project-overlay">
-                                <a href="project-detail.html" class="btn btn-light btn-sm rounded-pill">View Details</a>
-                                <a href="#" class="btn btn-outline-light btn-sm rounded-pill">White Paper</a>
-                            </div>
-                            <div class="project-badge">Finance</div>
-                        </div>
-                        <div class="project-content">
-                            <h4 class="mb-2">Cyber Threat Intelligence</h4>
-                            <p class="text-muted mb-3">Real-time security monitoring system with predictive threat analysis for financial institutions.</p>
-                            <div class="d-flex flex-wrap">
-                                <span class="badge bg-light text-dark me-2 mb-2"><i class="fas fa-shield-alt me-1"></i> Security</span>
-                                <span class="badge bg-light text-dark me-2 mb-2"><i class="fas fa-chart-pie me-1"></i> Analytics</span>
-                                <span class="badge bg-light text-dark mb-2"><i class="fas fa-bell me-1"></i> Alerts</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                
-                <!-- Project 6 -->
+
+                <!-- Omnichannel E-commerce (web) -->
                 <div class="col-lg-4 col-md-6 project-item" data-category="web">
-                    <div class="project-card wow fadeInUp" data-wow-delay=".3s">
+                    <div class="project-card wow fadeInUp" data-wow-delay="1.0s">
                         <div class="project-img">
-                            <img src="https://images.unsplash.com/photo-1526628953301-3e589a6a8b74?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=735&q=80" class="img-fluid" alt="E-commerce Platform">
+                            <img src="https://images.unsplash.com/photo-1526628953301-3e589a6a8b74?ixlib=rb-4.0.3&auto=format&fit=crop&w=735&q=80" class="img-fluid" alt="E-commerce">
                             <div class="project-overlay">
-                                <a href="project-detail.html" class="btn btn-light btn-sm rounded-pill">View Details</a>
-                                <a href="#" class="btn btn-outline-light btn-sm rounded-pill">Live Site</a>
+                                <a href="#" class="btn-light"><i class="fas fa-external-link-alt"></i></a>
+                                <a href="#" class="btn-light"><i class="fas fa-book-open"></i></a>
                             </div>
                             <div class="project-badge">Retail</div>
                         </div>
                         <div class="project-content">
                             <h4 class="mb-2">Omnichannel E-commerce</h4>
-                            <p class="text-muted mb-3">A unified shopping experience across web, mobile, and physical stores with AI recommendations.</p>
+                            <p class="text-muted mb-3">Unified shopping experience across web, mobile, and physical stores with AI recommendations.</p>
                             <div class="d-flex flex-wrap">
                                 <span class="badge bg-light text-dark me-2 mb-2"><i class="fab fa-shopify me-1"></i> Shopify</span>
                                 <span class="badge bg-light text-dark me-2 mb-2"><i class="fas fa-mobile-alt me-1"></i> PWA</span>
@@ -758,142 +770,19 @@
     </div>
     <!-- Project Stats End -->
 
-     <!-- Partners Section -->
+    <!-- Partners Section -->
     <section class="partners-section">
         <div class="container">
-            <div class="section-header">
-                <h2>Companies We Collaborate With</h2>
+            <div class="section-header text-center mb-5">
+                <h2 class="text-primary">Companies We Collaborate With</h2>
                 <p>We're proud to partner with Kenya's leading organizations to deliver innovative technology solutions</p>
             </div>
             
             <div class="partners-container">
-                <div class="partners-track animate-track" id="partnersTrack">
-                    <!-- Partner logos will be added dynamically by JavaScript -->
-                </div>
+                <div class="partners-track" id="partnersTrack"></div>
             </div>
         </div>
     </section>
-
-    <script>
-        // List of Kenyan companies we collaborate with (with logo URLs)
-        const partners = [
-            {
-                name: "Safaricom",
-                logo: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLOUIdD98_bEPouAG3GgVNm_uuJSfEYTQyVA&s",
-                url: "https://www.safaricom.co.ke"
-            },
-            {
-                name: "KCB Bank",
-                logo: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRZArbjWYM9ZArApg1Rf8C8px6W_t9kCJMBQ&s",
-                url: "https://www.kcbbankgroup.com"
-            },
-            {
-                name: "Equity Bank",
-                logo: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl4Ve3Y3kPNrmkQc6XVVxQyZchG83YMfjuTg&s",
-                url: "https://www.equitybank.co.ke"
-            },
-            {
-                name: "Co-operative Bank",
-                logo: "https://images.africanfinancials.com/ke-coop-logo-min.png",
-                url: "https://www.co-opbank.co.ke"
-            },
-            {
-                name: "Nation Media Group",
-                logo: "https://tanzania.mom-gmr.org/uploads/_processed_/8/f/csm_14553-1508_company_import_b4a6409cb1.jpg",
-                url: "https://www.nation.co.ke"
-            },
-            {
-                name: "Kenya Airways",
-                logo: "https://d5xydlzdo08s0.cloudfront.net/media/celebrities/17325/kqredlogo_300x300__L.jpg",
-                url: "https://www.kenya-airways.com"
-            },
-            {
-                name: "Bamburi Cement",
-                logo: "https://pbs.twimg.com/profile_images/1565361791135371268/_LXlK79W_400x400.jpg",
-                url: "https://www.bamburicement.com"
-            },
-            {
-                name: "East African Breweries",
-                logo: "https://upload.wikimedia.org/wikipedia/commons/1/1b/East_African_Breweries_EABL_2022_Logo.png",
-                url: "https://www.eabl.com"
-            },
-            {
-                name: "Kenya Power",
-                logo: "https://play-lh.googleusercontent.com/wA_25a_jz6e2cFm5LNcoSariARCYtJ1cUSWmTfpaE0KLwuk0-kZfZbz3Y4wccZPTyDo",
-                url: "https://www.kplc.co.ke"
-            },
-            {
-                name: "Jumia Kenya",
-                logo: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWon-aiQBGg70eHB8GiY8r7xuBN1Vp4OutDQQHbXi_tMZv3f0fVUAZtAFGCvRTwVs32EM&usqp=CAU",
-                url: "https://www.jumia.co.ke"
-            },
-            {
-                name: "Naivas Supermarket",
-                logo: "https://upload.wikimedia.org/wikipedia/en/thumb/a/a5/Naivas_Supermarket_Logo.svg/1200px-Naivas_Supermarket_Logo.svg.png",
-                url: "https://www.naivas.com"
-            },
-            {
-                name: "Twiga Foods",
-                logo: "https://images.squarespace-cdn.com/content/v1/5d416c78e8c5750001775fe5/1564679912713-ZBVYB768P0AAACDPHPXX/Twiga_Portfolio.png",
-                url: "https://www.twiga.com"
-            },
-            {
-                name: "M-Kopa",
-                logo: "https://techafricanews.com/wp-content/uploads/2024/09/MKOPA-PR.jpg",
-                url: "https://www.m-kopa.com"
-            },
-            {
-                name: "Tala Kenya",
-                logo: "https://miro.medium.com/v2/resize:fit:1000/1*iVvofIGrNdEzu9YtTnb4Xg.png",
-                url: "https://www.tala.co.ke"
-            },
-            {
-                name: "Zuku Fiber",
-                logo: "https://i0.wp.com/tech-ish.com/wp-content/uploads/2019/12/Zuku-Lost-to-Safaricom.png?resize=390%2C220&ssl=1",
-                url: "https://www.zuku.co.ke"
-            }
-        ];
-
-        // Function to initialize the partners carousel
-        function initPartnersCarousel() {
-            const partnersTrack = document.getElementById('partnersTrack');
-            
-            // Duplicate partners to create infinite loop effect
-            const duplicatedPartners = [...partners, ...partners];
-            
-            // Create logo elements
-            duplicatedPartners.forEach(partner => {
-                const logoDiv = document.createElement('div');
-                logoDiv.className = 'partner-logo';
-                
-                const logoLink = document.createElement('a');
-                logoLink.href = partner.url;
-                logoLink.target = "_blank";
-                logoLink.rel = "noopener noreferrer";
-                logoLink.title = partner.name;
-                
-                const logoImg = document.createElement('img');
-                logoImg.src = partner.logo;
-                logoImg.alt = `${partner.name} Logo`;
-                
-                logoLink.appendChild(logoImg);
-                logoDiv.appendChild(logoLink);
-                partnersTrack.appendChild(logoDiv);
-            });
-            
-            // Pause animation on hover
-            partnersTrack.addEventListener('mouseenter', () => {
-                partnersTrack.style.animationPlayState = 'paused';
-            });
-            
-            partnersTrack.addEventListener('mouseleave', () => {
-                partnersTrack.style.animationPlayState = 'running';
-            });
-        }
-
-        // Initialize when DOM is loaded
-        document.addEventListener('DOMContentLoaded', initPartnersCarousel);
-    </script>
 
     <!-- Testimonial Start -->
     <div class="container-fluid py-5">
@@ -905,109 +794,66 @@
             
             <div class="owl-carousel testimonial-carousel wow fadeIn" data-wow-delay=".5s">
                 <div class="testimonial-card">
-                
-                      <div class="d-flex align-items-center">
+                    <div class="d-flex align-items-center">
                         <div class="">
-                            <img src="img/testimonial-3.jpg" alt="Client 1">
+                            <img src="img/testimonial-3.jpg" class="client-img" alt="Client 1">
                         </div>
                         <div class="ms-4">
-                            <h4 class="text-secondary">James Kariuki</h4>
-                            <p class="m-0 pb-3">CEO, Retail Solutions Ltd</p>
-                          
+                            <h4 class="text-secondary">Francis Njega</h4>
+                            <p class="m-0 pb-3">Founder, Extended Stays Kenya</p>
                         </div>
                     </div>
-                    <p class="mb-4">"EonTech transformed our digital banking platform with their secure, user-friendly solution. Their team's expertise in financial technology is unmatched, and the system has reduced fraud incidents by 65%."</p>
+                    <p class="mb-4">"EonTech transformed our vacation homes business with a seamless booking platform. The M-PESA integration and AI chatbot have significantly improved our guest experience."</p>
                     <div class="text-warning">
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
                     </div>
                 </div>
                 
                 <div class="testimonial-card">
-                    <div class=" d-flex align-items-center">
+                    <div class="d-flex align-items-center">
                         <div class="">
-                            <img src="img/testimonial-2.jpg" alt="Client 2">
+                            <img src="img/testimonial-2.jpg" class="client-img" alt="Client 2">
                         </div>
                         <div class="ms-4">
-                            <h4 class="text-secondary">Sarah Mwangi</h4>
-                            <p class="m-0 pb-3">Director, Green Farms</p>
-                           
+                            <h4 class="text-secondary">Delroy M.</h4>
+                            <p class="m-0 pb-3">CEO, Think Doctor Assessments</p>
                         </div>
                     </div>
-                    <p class="mb-4">"The telemedicine app developed by EonTech has revolutionized patient care across our hospital network. Their understanding of healthcare compliance requirements was particularly impressive."</p>
+                    <p class="mb-4">"The AI-driven psychological assessment platform is world-class. They handled sensitive data with utmost security and created an intuitive user experience our global clients love."</p>
                     <div class="text-warning">
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
                     </div>
                 </div>
 
                 <div class="testimonial-card">
-                    <div class=" d-flex align-items-center">
+                    <div class="d-flex align-items-center">
                         <div class="">
-                            <img src="img/testimonial-1.jpg" alt="Client 2">
+                            <img src="img/testimonial-1.jpg" class="client-img" alt="Client 3">
                         </div>
                         <div class="ms-4">
-                             <h4 class="text-secondary">Dr.John Kiprotich</h4>
-                            <p class="m-0 pb-3">CEO, Nova Retail Solutions Ltd</p>
-                           
+                            <h4 class="text-secondary">Seth Odoyo</h4>
+                            <p class="m-0 pb-3">CEO, Disam Cleaning Services</p>
                         </div>
                     </div>
-                     <p class="mb-0">"EonTech transformed our e-commerce platform, resulting in a 40% increase in online sales within the first quarter. Their team was professional, knowledgeable, and delivered beyond our expectations."</p>
-                 
+                    <p class="mb-4">"Our new website has brought in 40% more inquiries. The team delivered a beautiful, fast-loading site that perfectly represents our brand and ranks #1 for cleaning services in Nairobi."</p>
                     <div class="text-warning">
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star-half-alt"></i>
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
                     </div>
                 </div>
                 
                 <div class="testimonial-card">
-                     <div class=" d-flex align-items-center">
+                    <div class="d-flex align-items-center">
                         <div class="">
-                            <img src="img/testimonial-7.jpg" alt="Client 3">
+                            <img src="img/testimonial-7.jpg" class="client-img" alt="Client 4">
                         </div>
                         <div class="ms-4">
-                            <h4 class="text-secondary">Rajat Kumar</h4>
-                            <p class="m-0 pb-3">IT Specialist, Medanta Hospital</p>
-                          
+                            <h4 class="text-secondary">Churchill Opudo</h4>
+                            <p class="m-0 pb-3">Founder, MC Opudo WeldWorks</p>
                         </div>
                     </div>
-                     <p class="mb-0">"Their cybersecurity team implemented robust protection for our patient data systems. We've had zero breaches since implementation, and their 24/7 monitoring gives us peace of mind."</p>
+                    <p class="mb-4">"The welding portfolio website they built for us has tripled our leads. Professional, fast, and exactly what we needed to showcase our work to potential clients."</p>
                     <div class="text-warning">
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                    </div>
-                </div>
-
-                 <div class="testimonial-card">
-                    <div class=" d-flex align-items-center">
-                        <div class="">
-                            <img src="img/testimonial-5.jpg" alt="Client 2">
-                        </div>
-                        <div class="ms-4">
-                            <h4 class="text-secondary">Sarah Mwangi</h4>
-                            <p class="m-0 pb-3">Director, Green Farms</p>
-                           
-                        </div>
-                    </div>
-                    <p class="mb-4">"The telemedicine app developed by EonTech has revolutionized patient care across our hospital network. Their understanding of healthcare compliance requirements was particularly impressive."</p>
-                    <div class="text-warning">
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star-half-alt"></i>
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
                     </div>
                 </div>
             </div>
@@ -1031,88 +877,59 @@
     </div>
     <!-- CTA End -->
 
-        <!-- Trust Badges Start -->
-<div class="container-fluid py-5 bg-light">
-    <div class="container">
-        <div class="text-center mx-auto mb-5 wow fadeIn" data-wow-delay="0.1s" style="max-width: 800px;">
-            <h5 class="text-primary">Trust & Recognition</h5>
-            <h1>Certified & Accredited By</h1>
-            <p class="mb-4">We maintain the highest standards of quality and service, recognized by leading industry organizations.</p>
-        </div>
-        
-        <div class="row g-4 justify-content-center align-items-center">
-            <!-- BBB Accredited -->
-            <div class="col-lg-2 col-md-4 col-6 wow fadeIn" data-wow-delay="0.1s">
-                <div class="trust-badge bg-white p-4 rounded shadow text-center h-100">
-                    <img src="img/bbb-accredited.png" alt="BBB Accredited Business" class="img-fluid mb-3" style="max-height: 70px;">
-                    <h6 class="mb-0">BBB Accredited A+</h6>
-                    <div class="d-flex justify-content-center mt-2">
-                        <i class="fas fa-star text-warning"></i>
-                        <i class="fas fa-star text-warning"></i>
-                        <i class="fas fa-star text-warning"></i>
-                        <i class="fas fa-star text-warning"></i>
-                        <i class="fas fa-star text-warning"></i>
+    <!-- Trust Badges Start -->
+    <div class="container-fluid py-5 bg-light">
+        <div class="container">
+            <div class="text-center mx-auto mb-5 wow fadeIn" data-wow-delay="0.1s" style="max-width: 800px;">
+                <h5 class="text-primary">Trust & Recognition</h5>
+                <h1>Certified & Accredited By</h1>
+                <p class="mb-4">We maintain the highest standards of quality and service, recognized by leading industry organizations.</p>
+            </div>
+            
+            <div class="row g-4 justify-content-center align-items-center">
+                <div class="col-lg-2 col-md-4 col-6 wow fadeIn" data-wow-delay="0.1s">
+                    <div class="trust-badge bg-white p-4 rounded shadow text-center h-100">
+                        <img src="img/bbb-accredited.png" alt="BBB Accredited Business" class="img-fluid mb-3" style="max-height: 70px;">
+                        <h6 class="mb-0">BBB Accredited A+</h6>
                     </div>
                 </div>
-            </div>
-            
-            <!-- Trustpilot -->
-            <div class="col-lg-2 col-md-4 col-6 wow fadeIn" data-wow-delay="0.2s">
-                <div class="trust-badge bg-white p-4 rounded shadow text-center h-100">
-                    <img src="img/trustpilot-logo.png" alt="Trustpilot" class="img-fluid mb-3" style="max-height: 50px;">
-                    <h6 class="mb-0">4.8/5 Stars</h6>
-                    <div class="d-flex justify-content-center mt-2">
-                        <i class="fas fa-star text-warning"></i>
-                        <i class="fas fa-star text-warning"></i>
-                        <i class="fas fa-star text-warning"></i>
-                        <i class="fas fa-star text-warning"></i>
-                        <i class="fas fa-star-half-alt text-warning"></i>
+                <div class="col-lg-2 col-md-4 col-6 wow fadeIn" data-wow-delay="0.2s">
+                    <div class="trust-badge bg-white p-4 rounded shadow text-center h-100">
+                        <img src="img/trustpilot-logo.png" alt="Trustpilot" class="img-fluid mb-3" style="max-height: 50px;">
+                        <h6 class="mb-0">4.8/5 Stars</h6>
+                        <small class="text-muted">150+ Reviews</small>
                     </div>
-                    <small class="text-muted">150+ Reviews</small>
                 </div>
-            </div>
-            
-            <!-- ISO Certified -->
-            <div class="col-lg-2 col-md-4 col-6 wow fadeIn" data-wow-delay="0.3s">
-                <div class="trust-badge bg-white p-4 rounded shadow text-center h-100">
-                    <img src="img/iso-certified.png" alt="ISO 9001 Certified" class="img-fluid mb-3" style="max-height: 70px;">
-                    <h6 class="mb-0">ISO 9001 Certified</h6>
-                    <small class="text-muted">Quality Management</small>
+                <div class="col-lg-2 col-md-4 col-6 wow fadeIn" data-wow-delay="0.3s">
+                    <div class="trust-badge bg-white p-4 rounded shadow text-center h-100">
+                        <img src="img/iso-certified.png" alt="ISO 9001 Certified" class="img-fluid mb-3" style="max-height: 70px;">
+                        <h6 class="mb-0">ISO 9001 Certified</h6>
+                    </div>
                 </div>
-            </div>
-            
-            <!-- Kenya Bureau of Standards -->
-            <div class="col-lg-2 col-md-4 col-6 wow fadeIn" data-wow-delay="0.4s">
-                <div class="trust-badge bg-white p-4 rounded shadow text-center h-100">
-                    <img src="img/kebs-logo.png" alt="KEBS Certified" class="img-fluid mb-3" style="max-height: 60px;">
-                    <h6 class="mb-0">KEBS Certified</h6>
-                    <small class="text-muted">Quality Standards</small>
+                <div class="col-lg-2 col-md-4 col-6 wow fadeIn" data-wow-delay="0.4s">
+                    <div class="trust-badge bg-white p-4 rounded shadow text-center h-100">
+                        <img src="img/kebs-logo.png" alt="KEBS Certified" class="img-fluid mb-3" style="max-height: 60px;">
+                        <h6 class="mb-0">KEBS Certified</h6>
+                    </div>
                 </div>
-            </div>
-            
-            <!-- Microsoft Partner -->
-            <div class="col-lg-2 col-md-4 col-6 wow fadeIn" data-wow-delay="0.5s">
-                <div class="trust-badge bg-white p-4 rounded shadow text-center h-100">
-                    <img src="img/microsoft-partner.png" alt="Microsoft Partner" class="img-fluid mb-3" style="max-height: 50px;">
-                    <h6 class="mb-0">Microsoft Partner</h6>
-                    <small class="text-muted">Gold Competency</small>
+                <div class="col-lg-2 col-md-4 col-6 wow fadeIn" data-wow-delay="0.5s">
+                    <div class="trust-badge bg-white p-4 rounded shadow text-center h-100">
+                        <img src="img/microsoft-partner.png" alt="Microsoft Partner" class="img-fluid mb-3" style="max-height: 50px;">
+                        <h6 class="mb-0">Microsoft Partner</h6>
+                    </div>
                 </div>
             </div>
         </div>
     </div>
-</div>
-<!-- Trust Badges End -->
+    <!-- Trust Badges End -->
 
-
-        <!-- Footer Start -->
+      <!-- Footer Start -->
     <div class="container-fluid footer bg-dark wow fadeIn" data-wow-delay=".3s">
-        
         <div class="container pt-5 pb-4">
             <div class="row g-5">
                 <div class="col-lg-3 col-md-6">
-                    
                     <a href="index.html">
-                        <img src="img/EonTech_Systems_Logo.png" alt="EonTech Systems" style="height: 60px; margin-bottom: 15px;">
+                        <img src="img/EonTech_Systems_Footer_Logo.png" alt="EonTech Systems" style="height: 60px; margin-bottom: 15px;">
                     </a>
                     <p class="mt-4 text-light">Empowering businesses with innovative IT solutions and digital transformation strategies since 2022.</p>
                     <div class="d-flex hightech-link">
@@ -1159,10 +976,10 @@
             <hr class="text-light mt-5 mb-4">
             <div class="row">
                 <div class="col-md-6 text-center text-md-start">
-                    <span class="text-light"><a href="#" class="text-secondary"><i class="fas fa-copyright text-secondary me-2"></i>EonTech Systems</a>, All right reserved.</span>
+                    <span class="text-light"><a href="#" class="text-secondary"><i class="fas fa-copyright text-secondary me-2"></i>EonTech Systems</a>,@2026 All rights reserved.</span>
                 </div>
                 <div class="col-md-6 text-center text-md-end">
-                    <span class="text-light">Designed By <a href="index.html" class="text-secondary">EonTech Systems</a></span>
+                    <span class="text-light">By Management<a href="#" class="text-secondary"> EonTech Systems</a></span>
                 </div>
             </div>
         </div>
@@ -1172,20 +989,20 @@
     <!-- Back to Top -->
     <a href="#" class="btn btn-secondary btn-square rounded-circle back-to-top"><i class="fa fa-arrow-up text-white"></i></a>
 
-<!-- WhatsApp Community Links - Now positioned on the left -->
-<div class="whatsapp-links" style="position: fixed; bottom: 120px; left: 40px; z-index: 99; display: none;">
-    <div class="card shadow" style="width: 220px;">
-        <div class="card-body p-3">
-            <h6 class="mb-3 text-dark">Join Our Community</h6>
-            <a href="https://whatsapp.com/channel/0029Vb5r6Wz5vKA4sceL3D1v" class="d-block mb-2 text-dark" target="_blank">
-                <i class="fab fa-whatsapp me-2 text-success"></i> WhatsApp Channel
-            </a>
-            <a href="https://chat.whatsapp.com/DqhnVVfOILPLidz3JubFVZ" class="d-block text-dark" target="_blank">
-                <i class="fab fa-whatsapp me-2 text-success"></i> WhatsApp Group
-            </a>
+    <!-- WhatsApp Community Links -->
+    <div class="whatsapp-links" style="position: fixed; bottom: 120px; left: 40px; z-index: 99; display: none;">
+        <div class="card shadow" style="width: 220px;">
+            <div class="card-body p-3">
+                <h6 class="mb-3 text-dark">Join Our Community</h6>
+                <a href="https://whatsapp.com/channel/0029Vb5r6Wz5vKA4sceL3D1v" class="d-block mb-2 text-dark" target="_blank">
+                    <i class="fab fa-whatsapp me-2 text-success"></i> WhatsApp Channel
+                </a>
+                <a href="https://chat.whatsapp.com/DqhnVVfOILPLidz3JubFVZ" class="d-block text-dark" target="_blank">
+                    <i class="fab fa-whatsapp me-2 text-success"></i> WhatsApp Group
+                </a>
+            </div>
         </div>
     </div>
-</div>
 
     <!-- JavaScript Libraries -->
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.4/jquery.min.js"></script>
@@ -1201,78 +1018,71 @@
     <!-- Template Javascript -->
     <script src="js/main.js"></script>
     
-    <!-- Services Page Custom Script -->
-<script>
-    $(document).ready(function(){
-        // Initialize wow.js
-        new WOW().init();
-        
-        // Case Studies Filter - Enhanced version
-        $('.filter-btn').click(function(){
-            // Remove active class from all buttons
-            $('.filter-btn').removeClass('active');
-            // Add active class to clicked button
-            $(this).addClass('active');
+    <script>
+        $(document).ready(function(){
+            // Initialize wow.js
+            new WOW().init();
             
-            var filter = $(this).data('filter');
+            // Partners carousel
+            const partners = [
+                {name:"Safaricom",logo:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLOUIdD98_bEPouAG3GgVNm_uuJSfEYTQyVA&s"},
+                {name:"KCB Bank",logo:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRZArbjWYM9ZArApg1Rf8C8px6W_t9kCJMBQ&s"},
+                {name:"Equity Bank",logo:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl4Ve3Y3kPNrmkQc6XVVxQyZchG83YMfjuTg&s"},
+                {name:"Co-operative Bank",logo:"https://images.africanfinancials.com/ke-coop-logo-min.png"},
+                {name:"Nation Media",logo:"https://tanzania.mom-gmr.org/uploads/_processed_/8/f/csm_14553-1508_company_import_b4a6409cb1.jpg"},
+                {name:"Kenya Airways",logo:"https://d5xydlzdo08s0.cloudfront.net/media/celebrities/17325/kqredlogo_300x300__L.jpg"}
+            ];
+            let html = '';
+            [...partners, ...partners].forEach(p => { 
+                html += `<div class="partner-logo"><img src="${p.logo}" alt="${p.name}" title="${p.name}"></div>`; 
+            });
+            $('#partnersTrack').html(html);
             
-            // Show all case studies first
-            $('.case-study-card').parent().show().addClass('wow fadeIn');
-            
-            if(filter !== 'all') {
-                // Hide all case studies
-                $('.case-study-card').parent().hide();
-                // Show only matching case studies with animation
-                $('.case-study-card[data-category="'+filter+'"]').parent().show().addClass('wow fadeIn');
+            // Project Filter
+            $('.filter-btn').click(function(){
+                $('.filter-btn').removeClass('active');
+                $(this).addClass('active');
                 
-                // Reinitialize wow.js for the newly shown elements
-                new WOW().init();
-            }
+                var filter = $(this).data('filter');
+                
+                if(filter === 'all') {
+                    $('.project-item').show();
+                } else {
+                    $('.project-item').hide();
+                    $('.project-item[data-category*="' + filter + '"]').show();
+                }
+            });
+            
+            // Testimonial carousel
+            $('.testimonial-carousel').owlCarousel({
+                loop: true,
+                margin: 30,
+                nav: false,
+                dots: true,
+                autoplay: true,
+                autoplayTimeout: 5000,
+                responsive: {
+                    0: { items: 1 },
+                    768: { items: 2 },
+                    992: { items: 2 }
+                }
+            });
+            
+            // Back to top
+            $(window).scroll(function() {
+                if ($(this).scrollTop() > 300) {
+                    $('.back-to-top').fadeIn('slow');
+                } else {
+                    $('.back-to-top').fadeOut('slow');
+                }
+            });
+            
+            $('.back-to-top').click(function(e) {
+                e.preventDefault();
+                $('html, body').animate({scrollTop: 0}, 800);
+                return false;
+            });
         });
-        
-        // WhatsApp Links Toggle - Improved with better positioning
-        $('.whatsapp-float').hover(function(){
-            $('.whatsapp-links').stop(true, true).fadeIn(200);
-        }, function(){
-            $('.whatsapp-links').stop(true, true).fadeOut(200);
-        });
-        
-        // Close WhatsApp links when clicking outside
-        $(document).mouseup(function(e) {
-            var container = $(".whatsapp-links");
-            if (!container.is(e.target) && container.has(e.target).length === 0 && !$('.whatsapp-float').is(e.target)) {
-                container.fadeOut(200);
-            }
-        });
-        
-        // Smooth scrolling for anchor links
-        $('a[href^="#"]').on('click', function(event) {
-            if (this.hash !== "") {
-                event.preventDefault();
-                var hash = this.hash;
-                $('html, body').animate({
-                    scrollTop: $(hash).offset().top - 100
-                }, 800, function(){
-                    window.location.hash = hash;
-                });
-            }
-        });
-        
-        // Back to top button
-        $(window).scroll(function() {
-            if ($(this).scrollTop() > 300) {
-                $('.back-to-top').fadeIn('slow');
-            } else {
-                $('.back-to-top').fadeOut('slow');
-            }
-        });
-        
-        $('.back-to-top').click(function(e) {
-            e.preventDefault();
-            $('html, body').animate({scrollTop: 0}, 800);
-            return false;
-        });
-    });
-</script>
+    </script>
 </body>
 </html>

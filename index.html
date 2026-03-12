@@ -26,7 +26,7 @@
     <link rel="shortcut icon" href="img/favicon logo.png" type="image/x-icon">
     
    <!--Start of Tawk.to Script-->
-<script type="text/javascript">
+<!-- <script type="text/javascript">
 var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
 (function(){
 var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
@@ -36,10 +36,10 @@ s1.charset='UTF-8';
 s1.setAttribute('crossorigin','*');
 s0.parentNode.insertBefore(s1,s0);
 })();
-</script>
+</script> -->
 <!--End of Tawk.to Script-->
     
-    <!-- Template Stylesheet -->
+    <!-- EonTech Systems Stylesheet-->
     <link href="css/style.css" rel="stylesheet">
 </head>
 
@@ -70,61 +70,79 @@ s0.parentNode.insertBefore(s1,s0);
     </div>
     <!-- Topbar End -->
 
-    <!-- Navbar Start -->
-    <div class="container-fluid bg-primary">
-        <div class="container">
-            <nav class="navbar navbar-dark navbar-expand-lg py-0">
-                <a href="index.html" class="navbar-brand">
-                    <img class="eonlogo" src="img/EonTech_Systems_Logo.png" alt="EonTech Systems Logo">
-                </a>
-                <button type="button" class="navbar-toggler me-0" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
-                    <span class="navbar-toggler-icon"></span>
-                </button>
-                <div class="collapse navbar-collapse bg-transparent" id="navbarCollapse">
-                    <div class="navbar-nav ms-auto mx-xl-auto p-0">
-                        <a href="index.html" class="nav-item nav-link active text-secondary">Home</a>
-                        <a href="about.html" class="nav-item nav-link">About</a>
-                        <div class="nav-item dropdown">
-                            <a href="service.html" class="nav-link dropdown-toggle">Services</a>
-                            <div class="dropdown-menu rounded">
-                                <a href="service.html#web-dev" class="dropdown-item"><i class="fas fa-code me-2"></i>Web & App Development</a>
-                                <a href="service.html#ui-ux" class="dropdown-item"><i class="fas fa-paint-brush me-2"></i>Web & UI/UX Design</a>
-                                <a href="service.html#data-ai" class="dropdown-item"><i class="fas fa-brain me-2"></i>Data & AI Solutions</a>
-                                <a href="service.html#bulk-sms" class="dropdown-item"><i class="fas fa-sms me-2"></i>Bulk SMS</a>
-                                <a href="service.html#it-support" class="dropdown-item"><i class="fas fa-headset me-2"></i>IT Support</a>
-                                <a href="service.html#it-consultancy" class="dropdown-item"><i class="fas fa-chart-line me-2"></i>IT Consultancy</a>
-                                <a href="service.html#cloud" class="dropdown-item"><i class="fas fa-cloud me-2"></i>Cloud Computing</a>
-                                <a href="service.html#cyber" class="dropdown-item"><i class="fas fa-shield-alt me-2"></i>Cyber Security</a>
-                                <a href="service.html#custom-software" class="dropdown-item"><i class="fas fa-laptop-code me-2"></i>Custom Software</a>
-                                <a href="service.html#erp" class="dropdown-item"><i class="fas fa-cogs me-2"></i>ERP/CRM/POS Solutions</a>
-                            </div>
-                        </div>
-                        <a href="project.html" class="nav-item nav-link">Projects</a>
-                        <a href="careers_eontech.html" class="nav-item nav-link">Careers</a>
-                        <a href="contact.html" class="nav-item nav-link">Contact</a>
-                    </div>
-                </div>
-                <div class="d-none d-xl-flex flex-shirink-0">
-                    <div id="phone-tada" class="d-flex align-items-center justify-content-center me-4">
-                        <a href="tel:+254768653509" class="position-relative animated tada infinite">
-                            <i class="fa fa-phone-alt text-white fa-2x"></i>
-                            <div class="position-absolute" style="top: -7px; left: 20px;">
-                                <span><i class="fa fa-comment-dots text-secondary"></i></span>
-                            </div>
+<!-- Navbar Start -->
+<div class="container-fluid bg-primary">
+    <div class="container">
+        <nav class="navbar navbar-dark navbar-expand-lg py-0">
+            <a href="index.html" class="navbar-brand">
+                <img class="eonlogo" src="img/EonTech_Systems_Logo.png" alt="EonTech Systems Logo">
+            </a>
+            <button type="button" class="navbar-toggler me-0" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse bg-transparent" id="navbarCollapse">
+                <div class="navbar-nav ms-auto mx-xl-auto p-0">
+                    <a href="index.html" class="nav-item nav-link active text-secondary">Home</a>
+                    
+                    <!-- Who We Are Dropdown -->
+                    <div class="nav-item dropdown">
+                        <a href="#" class="nav-link dropdown-toggle" id="whoWeAreDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Who We Are
                         </a>
+                        <ul class="dropdown-menu rounded" aria-labelledby="whoWeAreDropdown">
+                            <li><a href="about.html#who-we-are" class="dropdown-item"><i class="fas fa-info-circle me-2"></i>About Us</a></li>
+                            <li><a href="clients.html" class="dropdown-item"><i class="fas fa-users me-2"></i>Our Clients</a></li>
+                            <li><a href="process.html" class="dropdown-item"><i class="fas fa-cog me-2"></i>Development Process</a></li>
+                        </ul>
                     </div>
-                    <div class="d-flex flex-column pe-4 border-end">
-                        <span class="text-white-50">Have any question?</span>
-                        <span class="text-secondary">Call: +254 768 653509</span>
+                    
+                    <!-- Services Dropdown -->
+                    <div class="nav-item dropdown">
+                        <a href="#" class="nav-link dropdown-toggle" id="servicesDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Services
+                        </a>
+                        <ul class="dropdown-menu rounded" aria-labelledby="servicesDropdown">
+                            <li><a href="service.html#web-dev" class="dropdown-item"><i class="fas fa-code me-2"></i>Websites & Mobile Apps Development</a></li>
+                            <li><a href="service.html#ui-ux" class="dropdown-item"><i class="fas fa-paint-brush me-2"></i>Logos, Graphics & UI/UX Design</a></li>
+                            <li><a href="service.html#data-ai" class="dropdown-item"><i class="fas fa-brain me-2"></i>Data & Artificial Intelligence Solutions</a></li>
+                            <li><a href="service.html#advertising" class="dropdown-item"><i class="fas fa-chart-line me-2"></i>Advertising and Digital Marketing</a></li>
+                            <li><a href="service.html#it-support" class="dropdown-item"><i class="fas fa-headset me-2"></i>IT Support and Consultancy</a></li>
+                            <li><a href="service.html#bulk-sms" class="dropdown-item"><i class="fas fa-sms me-2"></i>Bulk SMS</a></li>
+                            <li><a href="service.html#cloud" class="dropdown-item"><i class="fas fa-cloud me-2"></i>Cloud Computing</a></li>
+                            <li><a href="service.html#cyber" class="dropdown-item"><i class="fas fa-shield-alt me-2"></i>Cyber Security</a></li>
+                            <li><a href="service.html#custom-software" class="dropdown-item"><i class="fas fa-laptop-code me-2"></i>Custom Software Integrations</a></li>
+                            <li><a href="service.html#erp" class="dropdown-item"><i class="fas fa-cogs me-2"></i>ERP/CRM/MIS/POS Solutions</a></li>
+                        </ul>
                     </div>
-                    <div class="d-flex align-items-center justify-content-center ms-4 ">
-                        <a href="#"><i class="bi bi-search text-white fa-2x"></i> </a>
-                    </div>
+                    
+                    <a href="project.html" class="nav-item nav-link">Projects</a>
+                    <a href="careers_eontech.html" class="nav-item nav-link">Careers</a>
+                    <a href="contact.html" class="nav-item nav-link">Contact</a>
                 </div>
-            </nav>
-        </div>
+            </div>
+            
+            <!-- Desktop Contact Info -->
+            <div class="d-none d-xl-flex flex-shrink-0">
+                <div id="phone-tada" class="d-flex align-items-center justify-content-center me-4">
+                    <a href="tel:+254768653509" class="position-relative animated tada infinite">
+                        <i class="fa fa-phone-alt text-white fa-2x"></i>
+                        <div class="position-absolute" style="top: -7px; left: 20px;">
+                            <span><i class="fa fa-comment-dots text-secondary"></i></span>
+                        </div>
+                    </a>
+                </div>
+                <div class="d-flex flex-column pe-4 border-end">
+                    <span class="text-white-50">Have any question?</span>
+                    <span class="text-secondary">Call: +254 768 653509</span>
+                </div>
+                <div class="d-flex align-items-center justify-content-center ms-4">
+                    <a href="#"><i class="bi bi-search text-white fa-2x"></i></a>
+                </div>
+            </div>
+        </nav>
     </div>
-    <!-- Navbar End -->
+</div>
+<!-- Navbar End -->
 
     <!-- Carousel Start -->
     <div class="container-fluid px-0">
@@ -213,12 +231,13 @@ s0.parentNode.insertBefore(s1,s0);
     <div class="container pt-5">
         <div class="row g-5 align-items-center">
             <div class="col-lg-5 col-md-6 col-sm-12 wow fadeIn" data-wow-delay=".3s">
-                <div class="h-100 position-relative">
-                    <img src="img/about-1.jpg" class="img-fluid w-75 rounded shadow" alt="Startup Collaboration" style="margin-bottom: 25%;">
+                <div class="h-100 position-relative">   
+                    <img src="img/project-3.jpg" class="img-fluid w-75 rounded shadow" alt="Startup Collaboration" style="margin-bottom: 25%;">
                     <div class="position-absolute w-75" style="top: 25%; left: 25%;">
                         <img src="img/about-2.jpg" class="img-fluid w-100 rounded shadow" alt="Creative Workspace">
                     </div>
                 </div>
+                 <img src="img/about-1.jpg" class="img-fluid w-75 rounded shadow" alt="Startup Collaboration" style="margin-bottom: 25%;">
             </div>
             <div class="col-lg-7 col-md-6 col-sm-12 wow fadeIn" data-wow-delay=".5s">
 
@@ -249,12 +268,11 @@ s0.parentNode.insertBefore(s1,s0);
 
                 <div class="mt-4">
                     <a href="#contact" class="btn btn-primary px-4 py-2 me-3"><i class="fas fa-handshake me-2"></i>Let’s Collaborate</a>
-                    <a href="#services" class="btn btn-outline-dark px-4 py-2"><i class="fas fa-info-circle me-2"></i>Our Services</a>
+                    <a href="#services" class="btn btn-outline-dark px-4 py-2" id="services" ><i class="fas fa-info-circle me-2" ></i>See Our Services</a>
                 </div>
             </div>
         </div>
-   
-<!-- About End -->
+        <!-- About End -->
 
                     <div class="industries mt-4">
                         <h4>Industries We Serve</h4>
@@ -834,7 +852,7 @@ s0.parentNode.insertBefore(s1,s0);
             <div class="row g-5">
                 <div class="col-lg-3 col-md-6">
                     <a href="index.html">
-                        <img src="img/EonTech_Systems_Logo.png" alt="EonTech Systems" style="height: 60px; margin-bottom: 15px;">
+                        <img src="img/EonTech_Systems_Footer_Logo.png" alt="EonTech Systems" style="height: 60px; margin-bottom: 15px;">
                     </a>
                     <p class="mt-4 text-light">Empowering businesses with innovative IT solutions and digital transformation strategies since 2022.</p>
                     <div class="d-flex hightech-link">
@@ -881,10 +899,10 @@ s0.parentNode.insertBefore(s1,s0);
             <hr class="text-light mt-5 mb-4">
             <div class="row">
                 <div class="col-md-6 text-center text-md-start">
-                    <span class="text-light"><a href="#" class="text-secondary"><i class="fas fa-copyright text-secondary me-2"></i>EonTech Systems</a>, All right reserved.</span>
+                    <span class="text-light"><a href="#" class="text-secondary"><i class="fas fa-copyright text-secondary me-2"></i>EonTech Systems</a>,@2026 All rights reserved.</span>
                 </div>
                 <div class="col-md-6 text-center text-md-end">
-                    <span class="text-light">Designed By <a href="#" class="text-secondary">EonTech Systems</a></span>
+                    <span class="text-light">By Management<a href="#" class="text-secondary"> EonTech Systems</a></span>
                 </div>
             </div>
         </div>
@@ -895,9 +913,9 @@ s0.parentNode.insertBefore(s1,s0);
     <a href="#" class="btn btn-secondary btn-square rounded-circle back-to-top"><i class="fa fa-arrow-up text-white"></i></a>
 
     <!-- WhatsApp Floating Button -->
-    <!-- <a href="https://wa.me/254768653509" class="whatsapp-float" target="_blank">
+    <a href="https://wa.me/254768653509" class="whatsapp-float" target="_blank">
         <i class="fab fa-whatsapp whatsapp-icon"></i>
-    </a> -->
+    </a>
 
     <!-- JavaScript Libraries -->
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.4/jquery.min.js"></script>

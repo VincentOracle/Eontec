@@ -26,7 +26,7 @@
     <link rel="shortcut icon" href="img/favicon logo.png" type="image/x-icon">
     
     <!-- Tawk.to Chat -->
-    <script type="text/javascript">
+    <!-- <script type="text/javascript">
         var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
         (function(){
         var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
@@ -37,8 +37,8 @@
         s0.parentNode.insertBefore(s1,s0);
         })();
     </script>
-    
-    <!-- Template Stylesheet -->
+     -->
+    <!-- EonTech Systems Stylesheet-->
     <link href="css/style.css" rel="stylesheet">
     
     <!-- Custom About Page Styles -->
@@ -192,6 +192,73 @@
         .team-member:hover .team-overlay {
             bottom: 0;
         }
+
+        /* 4-Step Process Styles */
+        .process-step {
+            text-align: center;
+            padding: 30px 20px;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            height: 100%;
+            transition: transform 0.3s ease;
+            border: 1px solid rgba(0,0,0,0.05);
+        }
+        
+        .process-step:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+        }
+        
+        .step-number {
+            width: 60px;
+            height: 60px;
+            background: #0d6efd;
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            font-weight: bold;
+            margin: 0 auto 20px auto;
+            box-shadow: 0 5px 15px rgba(13, 110, 253, 0.3);
+        }
+        
+        /* CEO Message Styles */
+        .ceo-message {
+            background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%);
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            margin-bottom: 50px;
+        }
+        
+        .ceo-photo {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid white;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        
+        .ceo-quote {
+            font-size: 1.2rem;
+            font-style: italic;
+            color: #555;
+            line-height: 1.8;
+            position: relative;
+            padding-left: 20px;
+            border-left: 4px solid #0d6efd;
+        }
+        
+        .ceo-signature {
+            font-family: 'Dancing Script', cursive;
+            font-size: 2rem;
+            color: #0d6efd;
+            margin-top: 20px;
+        }
         
         /* Responsive Timeline */
         @media screen and (max-width: 768px) {
@@ -287,92 +354,108 @@
     </div>
     <!-- Topbar End -->
 
-    <!-- Navbar Start -->
-    <div class="container-fluid bg-primary">
-        <div class="container">
-            <nav class="navbar navbar-dark navbar-expand-lg py-0">
-                <a href="index.html" class="navbar-brand">
-                    <img class="eonlogo" src="img/EonTech_Systems_Logo.png" alt="EonTech Systems Logo">
-                </a>
-                <button type="button" class="navbar-toggler me-0" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
-                    <span class="navbar-toggler-icon"></span>
-                </button>
-                <div class="collapse navbar-collapse bg-transparent" id="navbarCollapse">
-                    <div class="navbar-nav ms-auto mx-xl-auto p-0">
-                        <a href="index.html" class="nav-item nav-link">Home</a>
-                        <a href="about.html" class="nav-item nav-link active text-secondary">About</a>
-                        <div class="nav-item dropdown">
-                            <a href="service.html" class="nav-link dropdown-toggle">Services</a>
-                            <div class="dropdown-menu rounded">
-                                <a href="service.html#web-dev" class="dropdown-item"><i class="fas fa-code me-2"></i>Web & App Development</a>
-                                <a href="service.html#ui-ux" class="dropdown-item"><i class="fas fa-paint-brush me-2"></i>Web & UI/UX Design</a>
-                                <a href="service.html#data-ai" class="dropdown-item"><i class="fas fa-brain me-2"></i>Data & AI Solutions</a>
-                                <a href="service.html#bulk-sms" class="dropdown-item"><i class="fas fa-sms me-2"></i>Bulk SMS</a>
-                                <a href="service.html#it-support" class="dropdown-item"><i class="fas fa-headset me-2"></i>IT Support</a>
-                                <a href="service.html#it-consultancy" class="dropdown-item"><i class="fas fa-chart-line me-2"></i>IT Consultancy</a>
-                                <a href="service.html#cloud" class="dropdown-item"><i class="fas fa-cloud me-2"></i>Cloud Computing</a>
-                                <a href="service.html#cyber" class="dropdown-item"><i class="fas fa-shield-alt me-2"></i>Cyber Security</a>
-                                <a href="service.html#custom-software" class="dropdown-item"><i class="fas fa-laptop-code me-2"></i>Custom Software</a>
-                                <a href="service.html#erp" class="dropdown-item"><i class="fas fa-cogs me-2"></i>ERP/CRM/POS Solutions</a>
-                            </div>
-                        </div>
-                        <a href="project.html" class="nav-item nav-link">Projects</a>
-                        <a href="careers_eontech.html" class="nav-item nav-link">Careers</a>
-                        <a href="contact.html" class="nav-item nav-link">Contact</a>
-                    </div>
-                </div>
-                <div class="d-none d-xl-flex flex-shirink-0">
-                    <div id="phone-tada" class="d-flex align-items-center justify-content-center me-4">
-                        <a href="tel:+254768653509" class="position-relative animated tada infinite">
-                            <i class="fa fa-phone-alt text-white fa-2x"></i>
-                            <div class="position-absolute" style="top: -7px; left: 20px;">
-                                <span><i class="fa fa-comment-dots text-secondary"></i></span>
-                            </div>
+   <!-- Navbar Start -->
+<div class="container-fluid bg-primary">
+    <div class="container">
+        <nav class="navbar navbar-dark navbar-expand-lg py-0">
+            <a href="index.html" class="navbar-brand">
+                <img class="eonlogo" src="img/EonTech_Systems_Logo.png" alt="EonTech Systems Logo">
+            </a>
+            <button type="button" class="navbar-toggler me-0" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse bg-transparent" id="navbarCollapse">
+                <div class="navbar-nav ms-auto mx-xl-auto p-0">
+                    <a href="index.html" class="nav-item nav-link">Home</a>
+                    
+                    <!-- Who We Are Dropdown -->
+                    <div class="nav-item dropdown">
+                        <a href="#" class="nav-link active dropdown-toggle" id="whoWeAreDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Who We Are
                         </a>
+                        <ul class="dropdown-menu rounded" aria-labelledby="whoWeAreDropdown">
+                            <li><a href="about.html#who-we-are" class="dropdown-item active"><i class="fas fa-info-circle me-2"></i>About Us</a></li>
+                            <li><a href="clients.html" class="dropdown-item"><i class="fas fa-users me-2"></i>Our Clients</a></li>
+                            <li><a href="process.html" class="dropdown-item"><i class="fas fa-cog me-2"></i>Development Process</a></li>
+                        </ul>
                     </div>
-                    <div class="d-flex flex-column pe-4 border-end">
-                        <span class="text-white-50">Have any question?</span>
-                        <span class="text-secondary">Call: +254 768 653509</span>
+                    
+                    <!-- Services Dropdown -->
+                    <div class="nav-item dropdown">
+                        <a href="#" class="nav-link dropdown-toggle" id="servicesDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Services
+                        </a>
+                        <ul class="dropdown-menu rounded" aria-labelledby="servicesDropdown">
+                            <li><a href="service.html#web-dev" class="dropdown-item"><i class="fas fa-code me-2"></i>Websites & Mobile Apps Development</a></li>
+                            <li><a href="service.html#ui-ux" class="dropdown-item"><i class="fas fa-paint-brush me-2"></i>Logos, Graphics & UI/UX Design</a></li>
+                            <li><a href="service.html#data-ai" class="dropdown-item"><i class="fas fa-brain me-2"></i>Data & Artificial Intelligence Solutions</a></li>
+                            <li><a href="service.html#advertising" class="dropdown-item"><i class="fas fa-chart-line me-2"></i>Advertising and Digital Marketing</a></li>
+                            <li><a href="service.html#it-support" class="dropdown-item"><i class="fas fa-headset me-2"></i>IT Support and Consultancy</a></li>
+                            <li><a href="service.html#bulk-sms" class="dropdown-item"><i class="fas fa-sms me-2"></i>Bulk SMS</a></li>
+                            <li><a href="service.html#cloud" class="dropdown-item"><i class="fas fa-cloud me-2"></i>Cloud Computing</a></li>
+                            <li><a href="service.html#cyber" class="dropdown-item"><i class="fas fa-shield-alt me-2"></i>Cyber Security</a></li>
+                            <li><a href="service.html#custom-software" class="dropdown-item"><i class="fas fa-laptop-code me-2"></i>Custom Software Integrations</a></li>
+                            <li><a href="service.html#erp" class="dropdown-item"><i class="fas fa-cogs me-2"></i>ERP/CRM/MIS/POS Solutions</a></li>
+                        </ul>
                     </div>
-                    <div class="d-flex align-items-center justify-content-center ms-4 ">
-                        <a href="#"><i class="bi bi-search text-white fa-2x"></i> </a>
-                    </div>
+                    
+                    <a href="project.html" class="nav-item nav-link">Projects</a>
+                    <a href="careers_eontech.html" class="nav-item nav-link">Careers</a>
+                    <a href="contact.html" class="nav-item nav-link">Contact</a>
                 </div>
-            </nav>
-        </div>
+            </div>
+            
+            <!-- Desktop Contact Info -->
+            <div class="d-none d-xl-flex flex-shrink-0">
+                <div id="phone-tada" class="d-flex align-items-center justify-content-center me-4">
+                    <a href="tel:+254768653509" class="position-relative animated tada infinite">
+                        <i class="fa fa-phone-alt text-white fa-2x"></i>
+                        <div class="position-absolute" style="top: -7px; left: 20px;">
+                            <span><i class="fa fa-comment-dots text-secondary"></i></span>
+                        </div>
+                    </a>
+                </div>
+                <div class="d-flex flex-column pe-4 border-end">
+                    <span class="text-white-50">Have any question?</span>
+                    <span class="text-secondary">Call: +254 768 653509</span>
+                </div>
+                <div class="d-flex align-items-center justify-content-center ms-4">
+                    <a href="#"><i class="bi bi-search text-white fa-2x"></i></a>
+                </div>
+            </div>
+        </nav>
     </div>
-    <!-- Navbar End -->
+</div>
+<!-- Navbar End -->
 
     <!-- Page Header Start -->
     <div class="container-fluid page-header py-5 mb-5">
         <div class="container text-center py-5">
             <h1 class="display-2 text-white mb-4 animated slideInDown">Who Are We?</h1>
             <!-- About Us Section -->
-<div class="container-fluid py-5">
-    <div class="container">
-        <div class="row g-5 align-items-center">
-            <div class="col-lg-12 wow fadeIn" data-wow-delay="0.3s">
-             
-                <p class="text-white display-1 mb-4 animated fadeInRight" style="font-size: 1.1rem; line-height: 1.8; color: #d7e0ec; text-align: justify; padding: 0 15px;">
-                    <span class="abt-us"> At <strong style="color: #e1e7f0;">EonTech Systems</strong>, we combine <span style=" padding: 2px 5px; border-radius: 3px; font-weight: 600;">expertise in diverse technology domains</span> with a passion for digital transformation to deliver exceptional solutions tailored to your business needs. With a <span style=" font-weight: 600;">proven track record of successful projects</span> across multiple industries, we've established ourselves as a trusted partner for organizations seeking to leverage technology for growth and efficiency.</span>
-                </p>
-                <p style="font-size: 1.1rem; line-height: 1.8; color: #eee4e4; text-align: justify; padding: 0 15px; margin-top: 20px;">
-                    <span class="abt-us-2">Our <span style="color: #daecd7; font-weight: 600;">dedicated team of professionals</span> brings together years of experience in web development, enterprise software, cloud computing, and emerging technologies. We take pride in our <span style="color: #daecd7; font-style: italic;">customer-centric approach</span>, working closely with each client to understand their unique challenges and deliver customized solutions that drive measurable results.</span>
-                </p>
-                <p class="text-white display-1 mb-4 animated fadeInRight" style="font-size: 1.1rem; line-height: 1.8; color: #333; text-align: justify; padding: 0 15px; margin-top: 20px;">
-                     <span class="abt-us-2"> What sets us apart is our unwavering <span style="background: linear-gradient(to right, #daecd7, #daecd7); -webkit-background-clip: text; -webkit-text-fill-color: transparent; font-weight: 700;">commitment to quality and innovation</span>. From small businesses to large enterprises, we maintain the highest standards in every project, combining technical excellence with creative problem-solving. Whether you need a cutting-edge web application, robust ERP system, or strategic IT consultation, EonTech Systems delivers reliable, scalable solutions designed to future-proof your business in an ever-evolving digital landscape.</span>
-                </p>
-                <div class="text-center mt-5">
-                    <a href="contact.html" class="btn btn-primary py-3 px-5" style="font-weight: 600; letter-spacing: 0.5px;">Contact Us Today</a>
+            <div class="container-fluid py-5">
+                <div class="container">
+                    <div class="row g-5 align-items-center">
+                        <div class="col-lg-12 wow fadeIn" data-wow-delay="0.3s">
+                        
+                            <p class="text-white display-1 mb-4 animated fadeInRight" style="font-size: 1.1rem; line-height: 1.8; color: #d7e0ec; text-align: justify; padding: 0 15px;">
+                                <span class="abt-us"> At <strong style="color: #e1e7f0;">EonTech Systems</strong>, we combine <span style=" padding: 2px 5px; border-radius: 3px; font-weight: 600;">expertise in diverse technology domains</span> with a passion for digital transformation to deliver exceptional solutions tailored to your business needs. With a <span style=" font-weight: 600;">proven track record of successful projects</span> across multiple industries, we've established ourselves as a trusted partner for organizations seeking to leverage technology for growth and efficiency.</span>
+                            </p>
+                            <p style="font-size: 1.1rem; line-height: 1.8; color: #eee4e4; text-align: justify; padding: 0 15px; margin-top: 20px;">
+                                <span class="abt-us-2">Our <span style="color: #daecd7; font-weight: 600;">dedicated team of professionals</span> brings together years of experience in web development, enterprise software, cloud computing, and emerging technologies. We take pride in our <span style="color: #daecd7; font-style: italic;">customer-centric approach</span>, working closely with each client to understand their unique challenges and deliver customized solutions that drive measurable results.</span>
+                            </p>
+                            <p class="text-white display-1 mb-4 animated fadeInRight" style="font-size: 1.1rem; line-height: 1.8; color: #333; text-align: justify; padding: 0 15px; margin-top: 20px;">
+                                <span class="abt-us-2"> What sets us apart is our unwavering <span style="background: linear-gradient(to right, #daecd7, #daecd7); -webkit-background-clip: text; -webkit-text-fill-color: transparent; font-weight: 700;">commitment to quality and innovation</span>. From small businesses to large enterprises, we maintain the highest standards in every project, combining technical excellence with creative problem-solving. Whether you need a cutting-edge web application, robust ERP system, or strategic IT consultation, EonTech Systems delivers reliable, scalable solutions designed to future-proof your business in an ever-evolving digital landscape.</span>
+                            </p>
+                            <div class="text-center mt-5">
+                                <a href="contact.html" class="btn btn-primary py-3 px-5" style="font-weight: 600; letter-spacing: 0.5px;">Contact Us Today</a>
+                            </div>
+                        
+                        </div>
+                    </div>
                 </div>
-               
             </div>
-        </div>
-    </div>
-</div>
             <nav aria-label="breadcrumb animated slideInDown">
-               
-                
             </nav>
         </div>
     </div>
@@ -464,6 +547,37 @@
         </div>
     </div>
     <!-- Mission & Vision End -->
+
+       <!-- CEO Message Start -->
+    <div class="container-fluid py-5 section-padding">
+        <div class="container">
+            <div class="row g-5 align-items-center">
+                <div class="col-lg-12">
+                    <div class="ceo-message fade-in-up">
+                        <div class="row align-items-center">
+                            <div class="col-lg-3 col-md-4 text-center mb-4 mb-md-0">
+                                <img src="img/ceo-vincent.jpg" alt="Vincent Were - CEO, EonTech Systems" class="ceo-photo">
+                                <h4 class="mt-3 mb-0">Vincent Were</h4>
+                                <p class="text-primary">CEO & Co-Founder</p>
+                            </div>
+                            <div class="col-lg-9 col-md-8">
+                                <div class="mb-4">
+                                    <h3 class="text-primary mb-3">A Message From Our CEO</h3>
+                                    <div class="ceo-quote">
+                                        <p>"At EonTech Systems, we believe that technology should empower, not complicate. Our mission is to transform your business challenges into innovative solutions that drive growth and efficiency. With over a decade of experience and a team of dedicated professionals, we're committed to delivering excellence in every project."</p>
+                                    </div>
+                                    <div class="ceo-signature text-end mt-4">
+                                        Vincent W.O
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- CEO Message End -->
 
     <!-- Core Values Start -->
     <div class="container-fluid py-5">
@@ -745,7 +859,7 @@
     <!-- Industries We Serve End -->
 
  <!-- Team Start -->
-        <div class="container-fluid pb-5 mb-5 team">
+        <!-- <div class="container-fluid pb-5 mb-5 team">
             <div class="container pb-5">
                 <div class="text-center mx-auto pb-5 wow fadeIn" data-wow-delay=".3s" style="max-width: 600px;">
                     <h5 class="text-primary">Our Team</h5>
@@ -830,8 +944,53 @@
                     </div>
                 </div>
             </div>
-        </div>
+        </div> -->
         <!-- Team End -->
+
+
+    <!-- 4-Step Process Start -->
+    <div class="container-fluid bg-light py-5 section-padding">
+        <div class="container">
+            <div class="text-center mx-auto mb-5 wow fadeIn" data-wow-delay="0.1s" style="max-width: 600px;">
+                <h5 class="text-primary">Our Process</h5>
+                <h1>Our Simple 4-Step Process</h1>
+                <p class="mb-4">We transform your business in 4 proven steps</p>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-lg-3 col-md-6">
+                    <div class="process-step animate-on-scroll">
+                        <div class="step-number">1</div>
+                        <h4 class="mb-3">We Understand Your Business</h4>
+                        <p class="mb-0">Our team analyzes your current processes and pain points to fully understand your unique business needs and objectives.</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="process-step animate-on-scroll">
+                        <div class="step-number">2</div>
+                        <h4 class="mb-3">We Design Your Solution</h4>
+                        <p class="mb-0">We create a custom software blueprint tailored to your specific requirements, ensuring it aligns perfectly with your business goals.</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="process-step animate-on-scroll">
+                        <div class="step-number">3</div>
+                        <h4 class="mb-3">We Build & Integrate</h4>
+                        <p class="mb-0">Our expert developers create your solution with seamless M-Pesa and system integrations for maximum efficiency.</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="process-step animate-on-scroll">
+                        <div class="step-number">4</div>
+                        <h4 class="mb-3">We Train & Support</h4>
+                        <p class="mb-0">We provide comprehensive training and ongoing support in English/Swahili to ensure smooth implementation and adoption.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- 4-Step Process End -->
+
 
          <!-- Partners Section -->
     <section class="partners-section">
@@ -984,8 +1143,8 @@
                             <img src="img/testimonial-1.jpg" alt="Client 1">
                         </div>
                         <div class="ms-4">
-                            <h4 class="text-secondary">James Kariuki</h4>
-                            <p class="m-0 pb-3">CEO, Retail Solutions Ltd</p>
+                            <h4 class="text-secondary">Francis Njega</h4>
+                            <p class="m-0 pb-3">CEO, Extended Stays</p>
                             <div class="d-flex pe-5">
                                 <i class="fas fa-star me-1 text-primary"></i>
                                 <i class="fas fa-star me-1 text-primary"></i>
@@ -996,7 +1155,7 @@
                         </div>
                     </div>
                     <div class="border-top mt-4 pt-3">
-                        <p class="mb-0">"EonTech transformed our e-commerce platform, resulting in a 40% increase in online sales within the first quarter. Their team was professional, knowledgeable, and delivered beyond our expectations."</p>
+                        <p class="mb-0">"EonTech Systems transformed our vacation homes and hotel management operations with their innovative booking and management system. The solution streamlined our reservations, improved guest experiences, and increased our occupancy rates by 35%."</p>
                     </div>
                 </div>
                 <div class="testimonial-item border p-4">
@@ -1191,15 +1350,13 @@
     </div>
     <!-- Call to Action End -->
 
-    
-
-    <!-- Footer Start -->
+     <!-- Footer Start -->
     <div class="container-fluid footer bg-dark wow fadeIn" data-wow-delay=".3s">
         <div class="container pt-5 pb-4">
             <div class="row g-5">
                 <div class="col-lg-3 col-md-6">
                     <a href="index.html">
-                        <img src="img/EonTech_Systems_Logo.png" alt="EonTech Systems" style="height: 60px; margin-bottom: 15px;">
+                        <img src="img/EonTech_Systems_Footer_Logo.png" alt="EonTech Systems" style="height: 60px; margin-bottom: 15px;">
                     </a>
                     <p class="mt-4 text-light">Empowering businesses with innovative IT solutions and digital transformation strategies since 2022.</p>
                     <div class="d-flex hightech-link">
@@ -1217,7 +1374,7 @@
                         <a href="project.html" class="mb-2 text-white"><i class="fas fa-angle-right text-secondary me-2"></i>Our Projects</a>
                         <a href="careers_eontech.html" class="mb-2 text-white"><i class="fas fa-angle-right text-secondary me-2"></i>Careers</a>
                         <a href="contact.html" class="mb-2 text-white"><i class="fas fa-angle-right text-secondary me-2"></i>Contact Us</a>
-                            <a href="pricing.html" class="mb-2 text-white"><i class="fas fa-angle-right text-secondary me-2"></i>Pricing & Plans</a>
+                        <a href="pricing.html" class="mb-2 text-white"><i class="fas fa-angle-right text-secondary me-2"></i>Pricing & Plans</a>
                     </div>
                 </div>
                 <div class="col-lg-3 col-md-6">
@@ -1246,10 +1403,10 @@
             <hr class="text-light mt-5 mb-4">
             <div class="row">
                 <div class="col-md-6 text-center text-md-start">
-                    <span class="text-light"><a href="#" class="text-secondary"><i class="fas fa-copyright text-secondary me-2"></i>EonTech Systems</a>, All right reserved.</span>
+                    <span class="text-light"><a href="#" class="text-secondary"><i class="fas fa-copyright text-secondary me-2"></i>EonTech Systems</a>,@2026 All rights reserved.</span>
                 </div>
                 <div class="col-md-6 text-center text-md-end">
-                    <span class="text-light">Designed By <a href="#" class="text-secondary">EonTech Systems</a></span>
+                    <span class="text-light">By Management<a href="#" class="text-secondary"> EonTech Systems</a></span>
                 </div>
             </div>
         </div>
@@ -1257,7 +1414,7 @@
     <!-- Footer End -->
 
     <!-- Back to Top -->
-    <a href="#" class="btn btn-secondary btn-square rounded-circle back-to-top"><i class="fa fa-arrow-up text-white"></i></a>
+    <!-- <a href="#" class="btn btn-secondary btn-square rounded-circle back-to-top"><i class="fa fa-arrow-up text-white"></i></a> -->
 
     <!-- WhatsApp Floating Button -->
     <a href="https://wa.me/254768653509" class="whatsapp-float" target="_blank">
