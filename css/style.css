@@ -912,6 +912,10 @@ body.navbar-padding {
         width: 150px;
         height: 150px;
     }
+
+    #couresel {
+        height: 300px;
+    }
 }
 
 /* Hover effects */
@@ -988,21 +992,6 @@ body.navbar-padding {
 }
 
 /*** Contact End ***/
-
-/* Fixed Navbar Styles */
-.navbar {
-    /* position: fixed; */
-    /* top: 0;
-    left: 0;
-    right: 0;
-    width: 100%;
-    z-index: 9999;
-    transition: all 0.3s ease;
-    background: var(--bs-primary) !important;
-    box-shadow: 0 2px 20px rgba(0, 0, 0, 0.1); */
-}
-
-
 
 /*** Footer Start ***/
 .footer .short-link a,

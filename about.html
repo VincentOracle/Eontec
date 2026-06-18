@@ -1,30 +1,44 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
-<head>
-    <meta charset="utf-8">
+  <head>
+    <meta charset="utf-8" />
     <title>About EonTech Systems - Innovative IT Solutions Provider</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="keywords" content="IT solutions, web development, digital marketing, ERP systems, cloud computing, cybersecurity, Kenya IT company">
-    <meta name="description" content="Learn about EonTech Systems - our mission, vision, history, and why we're the preferred IT solutions provider for businesses across multiple industries.">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="keywords"
+      content="IT solutions, web development, digital marketing, ERP systems, cloud computing, cybersecurity, Kenya IT company"
+    />
+    <meta
+      name="description"
+      content="Learn about EonTech Systems - our mission, vision, history, and why we're the preferred IT solutions provider for businesses across multiple industries."
+    />
 
     <!-- Google Web Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Saira:wght@500;600;700&display=swap" rel="stylesheet"> 
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Saira:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
 
     <!-- Icon Font Stylesheet -->
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css"
+      rel="stylesheet"
+    />
 
     <!-- Libraries Stylesheet -->
-    <link href="lib/animate/animate.min.css" rel="stylesheet">
-    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+    <link href="lib/animate/animate.min.css" rel="stylesheet" />
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet" />
 
     <!-- Customized Bootstrap Stylesheet -->
-    <link href="css/bootstrap.min.css" rel="stylesheet">
-    <link rel="shortcut icon" href="img/favicon logo.png" type="image/x-icon">
-    
+    <link href="css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="shortcut icon" href="img/favicon logo.png" type="image/x-icon" />
+
     <!-- Tawk.to Chat -->
     <!-- <script type="text/javascript">
         var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
@@ -39,827 +53,1241 @@
     </script>
      -->
     <!-- EonTech Systems Stylesheet-->
-    <link href="css/style.css" rel="stylesheet">
-    
+    <link href="css/style.css" rel="stylesheet" />
+
     <!-- Custom About Page Styles -->
     <style>
-        /* Timeline Style */
-        .timeline {
-            position: relative;
-            max-width: 1200px;
-            margin: 0 auto;
-        }
-        
+      /* Timeline Style */
+      .timeline {
+        position: relative;
+        max-width: 1200px;
+        margin: 0 auto;
+      }
+
+      .timeline::after {
+        content: "";
+        position: absolute;
+        width: 6px;
+        background-color: #0d6efd;
+        top: 0;
+        bottom: 0;
+        left: 50%;
+        margin-left: -3px;
+        border-radius: 10px;
+      }
+
+      .timeline-container {
+        padding: 10px 40px;
+        position: relative;
+        background-color: inherit;
+        width: 50%;
+      }
+
+      .timeline-container::after {
+        content: "";
+        position: absolute;
+        width: 25px;
+        height: 25px;
+        right: -17px;
+        background-color: white;
+        border: 4px solid #0d6efd;
+        top: 15px;
+        border-radius: 50%;
+        z-index: 1;
+      }
+
+      .left {
+        left: 0;
+      }
+
+      .right {
+        left: 50%;
+      }
+
+      .left::before {
+        content: " ";
+        height: 0;
+        position: absolute;
+        top: 22px;
+        width: 0;
+        z-index: 1;
+        right: 30px;
+        border: medium solid #f8f9fa;
+        border-width: 10px 0 10px 10px;
+        border-color: transparent transparent transparent #f8f9fa;
+      }
+
+      .right::before {
+        content: " ";
+        height: 0;
+        position: absolute;
+        top: 22px;
+        width: 0;
+        z-index: 1;
+        left: 30px;
+        border: medium solid #f8f9fa;
+        border-width: 10px 10px 10px 0;
+        border-color: transparent #f8f9fa transparent transparent;
+      }
+
+      .right::after {
+        left: -16px;
+      }
+
+      .timeline-content {
+        padding: 20px 30px;
+        background-color: #f8f9fa;
+        position: relative;
+        border-radius: 6px;
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+      }
+
+      /* Core Values Style */
+      .core-values {
+        background: linear-gradient(135deg, #0d6efd 0%, #6610f2 100%);
+        color: white;
+        border-radius: 15px;
+        padding: 30px;
+        box-shadow: 0 10px 30px rgba(13, 110, 253, 0.2);
+      }
+
+      .core-value-item {
+        transition: transform 0.3s;
+      }
+
+      .core-value-item:hover {
+        transform: translateY(-5px);
+      }
+
+      /* Industries Style */
+      .industry-card {
+        transition: all 0.3s ease;
+        border: none;
+        border-radius: 10px;
+        overflow: hidden;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+      }
+
+      .industry-card:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+      }
+
+      .industry-icon {
+        font-size: 2.5rem;
+        margin-bottom: 15px;
+        color: #0d6efd;
+      }
+
+      /* Team Style */
+      .team-member {
+        position: relative;
+        overflow: hidden;
+        border-radius: 15px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        transition: all 0.3s ease;
+      }
+
+      .team-member:hover {
+        transform: translateY(-10px);
+      }
+
+      .team-overlay {
+        position: absolute;
+        bottom: -100%;
+        left: 0;
+        width: 100%;
+        background: rgba(13, 110, 253, 0.9);
+        color: white;
+        padding: 20px;
+        transition: all 0.3s ease;
+      }
+
+      .team-member:hover .team-overlay {
+        bottom: 0;
+      }
+
+      /* 4-Step Process Styles */
+      .process-step {
+        text-align: center;
+        padding: 30px 20px;
+        background: white;
+        border-radius: 15px;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        height: 100%;
+        transition: transform 0.3s ease;
+        border: 1px solid rgba(0, 0, 0, 0.05);
+      }
+
+      .process-step:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+      }
+
+      .step-number {
+        width: 60px;
+        height: 60px;
+        background: #0d6efd;
+        color: white;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.5rem;
+        font-weight: bold;
+        margin: 0 auto 20px auto;
+        box-shadow: 0 5px 15px rgba(13, 110, 253, 0.3);
+      }
+
+      /* CEO Message Styles */
+      .ceo-message {
+        background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%);
+        border-radius: 15px;
+        padding: 30px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+        margin-bottom: 50px;
+      }
+
+      .ceo-photo {
+        width: 180px;
+        height: 180px;
+        border-radius: 50%;
+        object-fit: cover;
+        border: 5px solid white;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+      }
+
+      .ceo-quote {
+        font-size: 1.2rem;
+        font-style: italic;
+        color: #555;
+        line-height: 1.8;
+        position: relative;
+        padding-left: 20px;
+        border-left: 4px solid #0d6efd;
+      }
+
+      .ceo-signature {
+        font-family: "Dancing Script", cursive;
+        font-size: 2rem;
+        color: #0d6efd;
+        margin-top: 20px;
+      }
+
+      /* Responsive Timeline */
+      @media screen and (max-width: 768px) {
         .timeline::after {
-            content: '';
-            position: absolute;
-            width: 6px;
-            background-color: #0d6efd;
-            top: 0;
-            bottom: 0;
-            left: 50%;
-            margin-left: -3px;
-            border-radius: 10px;
+          left: 31px;
         }
-        
+
         .timeline-container {
-            padding: 10px 40px;
-            position: relative;
-            background-color: inherit;
-            width: 50%;
+          width: 100%;
+          padding-left: 70px;
+          padding-right: 25px;
         }
-        
-        .timeline-container::after {
-            content: '';
-            position: absolute;
-            width: 25px;
-            height: 25px;
-            right: -17px;
-            background-color: white;
-            border: 4px solid #0d6efd;
-            top: 15px;
-            border-radius: 50%;
-            z-index: 1;
+
+        .timeline-container::before {
+          left: 60px;
+          border: medium solid #f8f9fa;
+          border-width: 10px 10px 10px 0;
+          border-color: transparent #f8f9fa transparent transparent;
         }
-        
-        .left {
-            left: 0;
-        }
-        
-        .right {
-            left: 50%;
-        }
-        
-        .left::before {
-            content: " ";
-            height: 0;
-            position: absolute;
-            top: 22px;
-            width: 0;
-            z-index: 1;
-            right: 30px;
-            border: medium solid #f8f9fa;
-            border-width: 10px 0 10px 10px;
-            border-color: transparent transparent transparent #f8f9fa;
-        }
-        
-        .right::before {
-            content: " ";
-            height: 0;
-            position: absolute;
-            top: 22px;
-            width: 0;
-            z-index: 1;
-            left: 30px;
-            border: medium solid #f8f9fa;
-            border-width: 10px 10px 10px 0;
-            border-color: transparent #f8f9fa transparent transparent;
-        }
-        
+
+        .left::after,
         .right::after {
-            left: -16px;
-        }
-        
-        .timeline-content {
-            padding: 20px 30px;
-            background-color: #f8f9fa;
-            position: relative;
-            border-radius: 6px;
-            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
-        }
-        
-        /* Core Values Style */
-        .core-values {
-            background: linear-gradient(135deg, #0d6efd 0%, #6610f2 100%);
-            color: white;
-            border-radius: 15px;
-            padding: 30px;
-            box-shadow: 0 10px 30px rgba(13, 110, 253, 0.2);
-        }
-        
-        .core-value-item {
-            transition: transform 0.3s;
-        }
-        
-        .core-value-item:hover {
-            transform: translateY(-5px);
-        }
-        
-        /* Industries Style */
-        .industry-card {
-            transition: all 0.3s ease;
-            border: none;
-            border-radius: 10px;
-            overflow: hidden;
-            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
-        }
-        
-        .industry-card:hover {
-            transform: translateY(-10px);
-            box-shadow: 0 15px 30px rgba(0,0,0,0.1);
-        }
-        
-        .industry-icon {
-            font-size: 2.5rem;
-            margin-bottom: 15px;
-            color: #0d6efd;
-        }
-        
-        /* Team Style */
-        .team-member {
-            position: relative;
-            overflow: hidden;
-            border-radius: 15px;
-            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
-            transition: all 0.3s ease;
-        }
-        
-        .team-member:hover {
-            transform: translateY(-10px);
-        }
-        
-        .team-overlay {
-            position: absolute;
-            bottom: -100%;
-            left: 0;
-            width: 100%;
-            background: rgba(13, 110, 253, 0.9);
-            color: white;
-            padding: 20px;
-            transition: all 0.3s ease;
-        }
-        
-        .team-member:hover .team-overlay {
-            bottom: 0;
+          left: 15px;
         }
 
-        /* 4-Step Process Styles */
-        .process-step {
-            text-align: center;
-            padding: 30px 20px;
-            background: white;
-            border-radius: 15px;
-            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
-            height: 100%;
-            transition: transform 0.3s ease;
-            border: 1px solid rgba(0,0,0,0.05);
+        .right {
+          left: 0%;
         }
-        
-        .process-step:hover {
-            transform: translateY(-10px);
-            box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+      }
+
+      /* Floating WhatsApp Button */
+      .whatsapp-float {
+        position: fixed;
+        width: 60px;
+        height: 60px;
+        bottom: 40px;
+        right: 40px;
+        background-color: #25d366;
+        color: #fff;
+        border-radius: 50px;
+        text-align: center;
+        font-size: 30px;
+        box-shadow: 2px 2px 3px #999;
+        z-index: 100;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-decoration: none;
+        animation: pulse 2s infinite;
+      }
+
+      @keyframes pulse {
+        0% {
+          box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7);
         }
-        
-        .step-number {
-            width: 60px;
-            height: 60px;
-            background: #0d6efd;
-            color: white;
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 1.5rem;
-            font-weight: bold;
-            margin: 0 auto 20px auto;
-            box-shadow: 0 5px 15px rgba(13, 110, 253, 0.3);
+        70% {
+          box-shadow: 0 0 0 15px rgba(37, 211, 102, 0);
         }
-        
-        /* CEO Message Styles */
-        .ceo-message {
-            background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%);
-            border-radius: 15px;
-            padding: 30px;
-            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
-            margin-bottom: 50px;
+        100% {
+          box-shadow: 0 0 0 0 rgba(37, 211, 102, 0);
         }
-        
-        .ceo-photo {
-            width: 180px;
-            height: 180px;
-            border-radius: 50%;
-            object-fit: cover;
-            border: 5px solid white;
-            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
-        }
-        
-        .ceo-quote {
-            font-size: 1.2rem;
-            font-style: italic;
-            color: #555;
-            line-height: 1.8;
-            position: relative;
-            padding-left: 20px;
-            border-left: 4px solid #0d6efd;
-        }
-        
-        .ceo-signature {
-            font-family: 'Dancing Script', cursive;
-            font-size: 2rem;
-            color: #0d6efd;
-            margin-top: 20px;
-        }
-        
-        /* Responsive Timeline */
-        @media screen and (max-width: 768px) {
-            .timeline::after {
-                left: 31px;
-            }
-            
-            .timeline-container {
-                width: 100%;
-                padding-left: 70px;
-                padding-right: 25px;
-            }
-            
-            .timeline-container::before {
-                left: 60px;
-                border: medium solid #f8f9fa;
-                border-width: 10px 10px 10px 0;
-                border-color: transparent #f8f9fa transparent transparent;
-            }
-            
-            .left::after, .right::after {
-                left: 15px;
-            }
-            
-            .right {
-                left: 0%;
-            }
-        }
-        
-        /* Floating WhatsApp Button */
-        .whatsapp-float {
-            position: fixed;
-            width: 60px;
-            height: 60px;
-            bottom: 40px;
-            right: 40px;
-            background-color: #25d366;
-            color: #FFF;
-            border-radius: 50px;
-            text-align: center;
-            font-size: 30px;
-            box-shadow: 2px 2px 3px #999;
-            z-index: 100;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            text-decoration: none;
-            animation: pulse 2s infinite;
-        }
-        
-        @keyframes pulse {
-            0% {
-                box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7);
-            }
-            70% {
-                box-shadow: 0 0 0 15px rgba(37, 211, 102, 0);
-            }
-            100% {
-                box-shadow: 0 0 0 0 rgba(37, 211, 102, 0);
-            }
-        }
-        
-        .whatsapp-icon {
-            margin-top: 5px;
-        }
+      }
+
+      .whatsapp-icon {
+        margin-top: 5px;
+      }
     </style>
-</head>
 
-<body>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "EonTech Systems",
+        "url": "https://eontechsystems.com",
+        "logo": "https://eontechsystems.com/img/EonTech_Systems_Logo.png",
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "telephone": "+254768653509",
+          "contactType": "customer support",
+          "areaServed": "KE"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Nairobi",
+          "postalCode": "00100",
+          "addressCountry": "KE"
+        },
+        "sameAs": [
+          "https://facebook.com/eontechsystems",
+          "https://twitter.com/eontechsystems",
+          "https://linkedin.com/company/eontechsystems"
+        ]
+      }
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "EonTech Systems",
+        "url": "https://eontechsystems.com/",
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": "https://eontechsystems.com/?s={search_term_string}",
+          "query-input": "required name=search_term_string"
+        }
+      }
+    </script>
+  </head>
+
+  <body>
     <!-- Spinner Start -->
-    <div id="spinner" class="show position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
-        <div class="spinner-grow text-primary" role="status"></div>
+    <div
+      id="spinner"
+      class="show position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center"
+    >
+      <div class="spinner-grow text-primary" role="status"></div>
     </div>
     <!-- Spinner End -->
 
     <!-- Topbar Start -->
     <div class="container-fluid bg-dark py-2 d-none d-md-flex">
-        <div class="container">
-            <div class="d-flex justify-content-between topbar">
-                <div class="top-info">
-                    <small class="me-3 text-white-50"><a href="#"><i class="fas fa-map-marker-alt me-2 text-secondary"></i></a>00100, Nairobi, Kenya</small>
-                    <small class="me-3 text-white-50"><a href="mailto:info@eontechsystems.com"><i class="fas fa-envelope me-2 text-secondary"></i></a>info@eontechsystems.com</small>
-                </div>
-                <div id="note" class="text-secondary d-none d-xl-flex"><small>Note: Empowering Businesses with Digital Excellence</small></div>
-                <div class="top-link">
-                    <a href="https://wa.me/254768653509" class="bg-light nav-fill btn btn-sm-square rounded-circle"><i class="fab fa-whatsapp text-primary"></i></a>
-                    <a href="https://facebook.com/eontechsystems" class="bg-light nav-fill btn btn-sm-square rounded-circle"><i class="fab fa-facebook-f text-primary"></i></a>
-                    <a href="https://twitter.com/eontechsystems" class="bg-light nav-fill btn btn-sm-square rounded-circle"><i class="fab fa-twitter text-primary"></i></a>
-                    <a href="https://linkedin.com/company/eontechsystems" class="bg-light nav-fill btn btn-sm-square rounded-circle me-0"><i class="fab fa-linkedin-in text-primary"></i></a>
-                </div>
-            </div>
+      <div class="container">
+        <div class="d-flex justify-content-between topbar">
+          <div class="top-info">
+            <small class="me-3 text-white-50"
+              ><a href="#"
+                ><i class="fas fa-map-marker-alt me-2 text-secondary"></i></a
+              >00100, Nairobi, Kenya</small
+            >
+            <small class="me-3 text-white-50"
+              ><a href="mailto:info@eontechsystems.com"
+                ><i class="fas fa-envelope me-2 text-secondary"></i></a
+              >info@eontechsystems.com</small
+            >
+          </div>
+          <div id="note" class="text-secondary d-none d-xl-flex">
+            <small>Note: Empowering Businesses with Digital Excellence</small>
+          </div>
+          <div class="top-link">
+            <a
+              href="https://wa.me/254768653509"
+              class="bg-light nav-fill btn btn-sm-square rounded-circle"
+              ><i class="fab fa-whatsapp text-primary"></i
+            ></a>
+            <a
+              href="https://facebook.com/eontechsystems"
+              class="bg-light nav-fill btn btn-sm-square rounded-circle"
+              ><i class="fab fa-facebook-f text-primary"></i
+            ></a>
+            <a
+              href="https://twitter.com/eontechsystems"
+              class="bg-light nav-fill btn btn-sm-square rounded-circle"
+              ><i class="fab fa-twitter text-primary"></i
+            ></a>
+            <a
+              href="https://linkedin.com/company/eontechsystems"
+              class="bg-light nav-fill btn btn-sm-square rounded-circle me-0"
+              ><i class="fab fa-linkedin-in text-primary"></i
+            ></a>
+          </div>
         </div>
+      </div>
     </div>
     <!-- Topbar End -->
 
-   <!-- Navbar Start -->
-<div class="container-fluid bg-primary">
-    <div class="container">
+    <!-- Navbar Start -->
+    <div class="container-fluid bg-primary">
+      <div class="container">
         <nav class="navbar navbar-dark navbar-expand-lg py-0">
-            <a href="index.html" class="navbar-brand">
-                <img class="eonlogo" src="img/EonTech_Systems_Logo.png" alt="EonTech Systems Logo">
-            </a>
-            <button type="button" class="navbar-toggler me-0" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse bg-transparent" id="navbarCollapse">
-                <div class="navbar-nav ms-auto mx-xl-auto p-0">
-                    <a href="index.html" class="nav-item nav-link">Home</a>
-                    
-                    <!-- Who We Are Dropdown -->
-                    <div class="nav-item dropdown">
-                        <a href="#" class="nav-link active dropdown-toggle" id="whoWeAreDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-                            Who We Are
-                        </a>
-                        <ul class="dropdown-menu rounded" aria-labelledby="whoWeAreDropdown">
-                            <li><a href="about.html#who-we-are" class="dropdown-item active"><i class="fas fa-info-circle me-2"></i>About Us</a></li>
-                            <li><a href="clients.html" class="dropdown-item"><i class="fas fa-users me-2"></i>Our Clients</a></li>
-                            <li><a href="process.html" class="dropdown-item"><i class="fas fa-cog me-2"></i>Development Process</a></li>
-                        </ul>
-                    </div>
-                    
-                    <!-- Services Dropdown -->
-                    <div class="nav-item dropdown">
-                        <a href="#" class="nav-link dropdown-toggle" id="servicesDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-                            Services
-                        </a>
-                        <ul class="dropdown-menu rounded" aria-labelledby="servicesDropdown">
-                            <li><a href="service.html#web-dev" class="dropdown-item"><i class="fas fa-code me-2"></i>Websites & Mobile Apps Development</a></li>
-                            <li><a href="service.html#ui-ux" class="dropdown-item"><i class="fas fa-paint-brush me-2"></i>Logos, Graphics & UI/UX Design</a></li>
-                            <li><a href="service.html#data-ai" class="dropdown-item"><i class="fas fa-brain me-2"></i>Data & Artificial Intelligence Solutions</a></li>
-                            <li><a href="service.html#advertising" class="dropdown-item"><i class="fas fa-chart-line me-2"></i>Advertising and Digital Marketing</a></li>
-                            <li><a href="service.html#it-support" class="dropdown-item"><i class="fas fa-headset me-2"></i>IT Support and Consultancy</a></li>
-                            <li><a href="service.html#bulk-sms" class="dropdown-item"><i class="fas fa-sms me-2"></i>Bulk SMS</a></li>
-                            <li><a href="service.html#cloud" class="dropdown-item"><i class="fas fa-cloud me-2"></i>Cloud Computing</a></li>
-                            <li><a href="service.html#cyber" class="dropdown-item"><i class="fas fa-shield-alt me-2"></i>Cyber Security</a></li>
-                            <li><a href="service.html#custom-software" class="dropdown-item"><i class="fas fa-laptop-code me-2"></i>Custom Software Integrations</a></li>
-                            <li><a href="service.html#erp" class="dropdown-item"><i class="fas fa-cogs me-2"></i>ERP/CRM/MIS/POS Solutions</a></li>
-                        </ul>
-                    </div>
-                    
-                    <a href="project.html" class="nav-item nav-link">Projects</a>
-                    <a href="careers_eontech.html" class="nav-item nav-link">Careers</a>
-                    <a href="contact.html" class="nav-item nav-link">Contact</a>
-                </div>
+          <a href="index.html" class="navbar-brand">
+            <img
+              class="eonlogo"
+              src="img/EonTech_Systems_Logo.png"
+              alt="EonTech Systems Logo"
+            />
+          </a>
+          <button
+            type="button"
+            class="navbar-toggler me-0"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarCollapse"
+            aria-controls="navbarCollapse"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div
+            class="collapse navbar-collapse bg-transparent"
+            id="navbarCollapse"
+          >
+            <div class="navbar-nav ms-auto mx-xl-auto p-0">
+              <a href="index.html" class="nav-item nav-link">Home</a>
+
+              <!-- Who We Are Dropdown -->
+              <div class="nav-item dropdown">
+                <a
+                  href="#"
+                  class="nav-link active dropdown-toggle"
+                  id="whoWeAreDropdown"
+                  role="button"
+                  data-bs-toggle="dropdown"
+                  aria-expanded="false"
+                >
+                  Who We Are
+                </a>
+                <ul
+                  class="dropdown-menu rounded"
+                  aria-labelledby="whoWeAreDropdown"
+                >
+                  <li>
+                    <a href="about.html#who-we-are" class="dropdown-item active"
+                      ><i class="fas fa-info-circle me-2"></i>About Us</a
+                    >
+                  </li>
+                  <li>
+                    <a href="clients.html" class="dropdown-item"
+                      ><i class="fas fa-users me-2"></i>Our Clients</a
+                    >
+                  </li>
+                  <li>
+                    <a href="process.html" class="dropdown-item"
+                      ><i class="fas fa-cog me-2"></i>Development Process</a
+                    >
+                  </li>
+                </ul>
+              </div>
+
+              <!-- Services Dropdown -->
+              <div class="nav-item dropdown">
+                <a
+                  href="#"
+                  class="nav-link dropdown-toggle"
+                  id="servicesDropdown"
+                  role="button"
+                  data-bs-toggle="dropdown"
+                  aria-expanded="false"
+                >
+                  Services
+                </a>
+                <ul
+                  class="dropdown-menu rounded"
+                  aria-labelledby="servicesDropdown"
+                >
+                  <li>
+                    <a href="service.html#web-dev" class="dropdown-item"
+                      ><i class="fas fa-code me-2"></i>Websites & Mobile Apps
+                      Development</a
+                    >
+                  </li>
+                  <li>
+                    <a href="service.html#ui-ux" class="dropdown-item"
+                      ><i class="fas fa-paint-brush me-2"></i>Logos, Graphics &
+                      UI/UX Design</a
+                    >
+                  </li>
+                  <li>
+                    <a href="service.html#data-ai" class="dropdown-item"
+                      ><i class="fas fa-brain me-2"></i>Data & Artificial
+                      Intelligence Solutions</a
+                    >
+                  </li>
+                  <li>
+                    <a href="service.html#advertising" class="dropdown-item"
+                      ><i class="fas fa-chart-line me-2"></i>Advertising and
+                      Digital Marketing</a
+                    >
+                  </li>
+                  <li>
+                    <a href="service.html#it-support" class="dropdown-item"
+                      ><i class="fas fa-headset me-2"></i>IT Support and
+                      Consultancy</a
+                    >
+                  </li>
+                  <li>
+                    <a href="service.html#bulk-sms" class="dropdown-item"
+                      ><i class="fas fa-sms me-2"></i>Bulk SMS</a
+                    >
+                  </li>
+                  <li>
+                    <a href="service.html#cloud" class="dropdown-item"
+                      ><i class="fas fa-cloud me-2"></i>Cloud Computing</a
+                    >
+                  </li>
+                  <li>
+                    <a href="service.html#cyber" class="dropdown-item"
+                      ><i class="fas fa-shield-alt me-2"></i>Cyber Security</a
+                    >
+                  </li>
+                  <li>
+                    <a href="service.html#custom-software" class="dropdown-item"
+                      ><i class="fas fa-laptop-code me-2"></i>Custom Software
+                      Integrations</a
+                    >
+                  </li>
+                  <li>
+                    <a href="service.html#erp" class="dropdown-item"
+                      ><i class="fas fa-cogs me-2"></i>ERP/CRM/MIS/POS
+                      Solutions</a
+                    >
+                  </li>
+                </ul>
+              </div>
+
+              <a href="project.html" class="nav-item nav-link">Projects</a>
+              <a href="careers_eontech.html" class="nav-item nav-link"
+                >Careers</a
+              >
+              <a href="contact.html" class="nav-item nav-link">Contact</a>
             </div>
-            
-            <!-- Desktop Contact Info -->
-            <div class="d-none d-xl-flex flex-shrink-0">
-                <div id="phone-tada" class="d-flex align-items-center justify-content-center me-4">
-                    <a href="tel:+254768653509" class="position-relative animated tada infinite">
-                        <i class="fa fa-phone-alt text-white fa-2x"></i>
-                        <div class="position-absolute" style="top: -7px; left: 20px;">
-                            <span><i class="fa fa-comment-dots text-secondary"></i></span>
-                        </div>
-                    </a>
+          </div>
+
+          <!-- Desktop Contact Info -->
+          <div class="d-none d-xl-flex flex-shrink-0">
+            <div
+              id="phone-tada"
+              class="d-flex align-items-center justify-content-center me-4"
+            >
+              <a
+                href="tel:+254768653509"
+                class="position-relative animated tada infinite"
+              >
+                <i class="fa fa-phone-alt text-white fa-2x"></i>
+                <div class="position-absolute" style="top: -7px; left: 20px">
+                  <span><i class="fa fa-comment-dots text-secondary"></i></span>
                 </div>
-                <div class="d-flex flex-column pe-4 border-end">
-                    <span class="text-white-50">Have any question?</span>
-                    <span class="text-secondary">Call: +254 768 653509</span>
-                </div>
-                <div class="d-flex align-items-center justify-content-center ms-4">
-                    <a href="#"><i class="bi bi-search text-white fa-2x"></i></a>
-                </div>
+              </a>
             </div>
+            <div class="d-flex flex-column pe-4 border-end">
+              <span class="text-white-50">Have any question?</span>
+              <span class="text-secondary">Call: +254 768 653509</span>
+            </div>
+            <div class="d-flex align-items-center justify-content-center ms-4">
+              <a href="#"><i class="bi bi-search text-white fa-2x"></i></a>
+            </div>
+          </div>
         </nav>
+      </div>
     </div>
-</div>
-<!-- Navbar End -->
+    <!-- Navbar End -->
 
     <!-- Page Header Start -->
     <div class="container-fluid page-header py-5 mb-5">
-        <div class="container text-center py-5">
-            <h1 class="display-2 text-white mb-4 animated slideInDown">Who Are We?</h1>
-            <!-- About Us Section -->
-            <div class="container-fluid py-5">
-                <div class="container">
-                    <div class="row g-5 align-items-center">
-                        <div class="col-lg-12 wow fadeIn" data-wow-delay="0.3s">
-                        
-                            <p class="text-white display-1 mb-4 animated fadeInRight" style="font-size: 1.1rem; line-height: 1.8; color: #d7e0ec; text-align: justify; padding: 0 15px;">
-                                <span class="abt-us"> At <strong style="color: #e1e7f0;">EonTech Systems</strong>, we combine <span style=" padding: 2px 5px; border-radius: 3px; font-weight: 600;">expertise in diverse technology domains</span> with a passion for digital transformation to deliver exceptional solutions tailored to your business needs. With a <span style=" font-weight: 600;">proven track record of successful projects</span> across multiple industries, we've established ourselves as a trusted partner for organizations seeking to leverage technology for growth and efficiency.</span>
-                            </p>
-                            <p style="font-size: 1.1rem; line-height: 1.8; color: #eee4e4; text-align: justify; padding: 0 15px; margin-top: 20px;">
-                                <span class="abt-us-2">Our <span style="color: #daecd7; font-weight: 600;">dedicated team of professionals</span> brings together years of experience in web development, enterprise software, cloud computing, and emerging technologies. We take pride in our <span style="color: #daecd7; font-style: italic;">customer-centric approach</span>, working closely with each client to understand their unique challenges and deliver customized solutions that drive measurable results.</span>
-                            </p>
-                            <p class="text-white display-1 mb-4 animated fadeInRight" style="font-size: 1.1rem; line-height: 1.8; color: #333; text-align: justify; padding: 0 15px; margin-top: 20px;">
-                                <span class="abt-us-2"> What sets us apart is our unwavering <span style="background: linear-gradient(to right, #daecd7, #daecd7); -webkit-background-clip: text; -webkit-text-fill-color: transparent; font-weight: 700;">commitment to quality and innovation</span>. From small businesses to large enterprises, we maintain the highest standards in every project, combining technical excellence with creative problem-solving. Whether you need a cutting-edge web application, robust ERP system, or strategic IT consultation, EonTech Systems delivers reliable, scalable solutions designed to future-proof your business in an ever-evolving digital landscape.</span>
-                            </p>
-                            <div class="text-center mt-5">
-                                <a href="contact.html" class="btn btn-primary py-3 px-5" style="font-weight: 600; letter-spacing: 0.5px;">Contact Us Today</a>
-                            </div>
-                        
-                        </div>
-                    </div>
+      <div class="container text-center py-5">
+        <h1 class="display-2 text-white mb-4 animated slideInDown">
+          Who Are We?
+        </h1>
+        <!-- About Us Section -->
+        <div class="container-fluid py-5">
+          <div class="container">
+            <div class="row g-5 align-items-center">
+              <div class="col-lg-12 wow fadeIn" data-wow-delay="0.3s">
+                <p
+                  class="text-white display-1 mb-4 animated fadeInRight"
+                  style="
+                    font-size: 1.1rem;
+                    line-height: 1.8;
+                    color: #d7e0ec;
+                    padding: 0 15px;
+                  "
+                >
+                  <span class="abt-us">
+                    At <strong style="color: #e1e7f0">EonTech Systems</strong>,
+                    we combine
+                    <span
+                      style="
+                        padding: 2px 5px;
+                        border-radius: 3px;
+                        font-weight: 600;
+                      "
+                      >expertise in diverse technology domains</span
+                    >
+                    with a passion for digital transformation to deliver
+                    exceptional solutions tailored to your business needs. With
+                    a
+                    <span style="font-weight: 600"
+                      >proven track record of successful projects</span
+                    >
+                    across multiple industries, we've established ourselves as a
+                    trusted partner for organizations seeking to leverage
+                    technology for growth and efficiency.</span
+                  >
+                </p>
+                <p
+                  style="
+                    font-size: 1.1rem;
+                    line-height: 1.8;
+                    color: #eee4e4;
+                    text-align: justify;
+                    padding: 0 15px;
+                    margin-top: 20px;
+                  "
+                >
+                  <span class="abt-us-2"
+                    >Our
+                    <span style="color: #daecd7; font-weight: 600"
+                      >dedicated team of professionals</span
+                    >
+                    brings together years of experience in web development,
+                    enterprise software, cloud computing, and emerging
+                    technologies. We take pride in our
+                    <span style="color: #daecd7; font-style: italic"
+                      >customer-centric approach</span
+                    >, working closely with each client to understand their
+                    unique challenges and deliver customized solutions that
+                    drive measurable results.</span
+                  >
+                </p>
+                <p
+                  class="text-white display-1 mb-4 animated fadeInRight"
+                  style="
+                    font-size: 1.1rem;
+                    line-height: 1.8;
+                    color: #333;
+                    text-align: justify;
+                    padding: 0 15px;
+                    margin-top: 20px;
+                  "
+                >
+                  <span class="abt-us-2">
+                    What sets us apart is our unwavering
+                    <span
+                      style="
+                        background: linear-gradient(to right, #daecd7, #daecd7);
+                        -webkit-background-clip: text;
+                        -webkit-text-fill-color: transparent;
+                        font-weight: 700;
+                      "
+                      >commitment to quality and innovation</span
+                    >. From small businesses to large enterprises, we maintain
+                    the highest standards in every project, combining technical
+                    excellence with creative problem-solving. Whether you need a
+                    cutting-edge web application, robust ERP system, or
+                    strategic IT consultation, EonTech Systems delivers
+                    reliable, scalable solutions designed to future-proof your
+                    business in an ever-evolving digital landscape.</span
+                  >
+                </p>
+                <div class="text-center mt-5">
+                  <a
+                    href="contact.html"
+                    class="btn btn-primary py-3 px-5"
+                    style="font-weight: 600; letter-spacing: 0.5px"
+                    >Contact Us Today</a
+                  >
                 </div>
+              </div>
             </div>
-            <nav aria-label="breadcrumb animated slideInDown">
-            </nav>
+          </div>
         </div>
+        <nav aria-label="breadcrumb animated slideInDown"></nav>
+      </div>
     </div>
     <!-- Page Header End -->
 
     <!-- About Company Start -->
     <div class="container-fluid py-5">
-        <div class="container">
-            <div class="row g-5 align-items-center">
-                <div class="col-lg-5 col-md-6 wow fadeIn" data-wow-delay="0.3s">
-                    <div class="h-100 position-relative">
-                        <img src="img/about-1.jpg" class="img-fluid w-75 rounded shadow" alt="EonTech Team" style="margin-bottom: 25%;">
-                        <div class="position-absolute w-75" style="top: 25%; left: 25%;">
-                            <img src="img/about-2.jpg" class="img-fluid w-100 rounded shadow" alt="Office Environment">
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-7 col-md-6 wow fadeIn" data-wow-delay="0.5s">
-                    <h5 class="text-primary">Who We Are</h5>
-                    <h1 class="mb-4">EonTech Systems: Your Trusted IT Partner</h1>
-                    <p class="mb-4">At EonTech Systems, we combine innovation and expertise to deliver exceptional web solutions, digital marketing strategies, and scalable ERP systems that drive your success. We are committed to delivering innovative technology solutions that drive business growth and efficiency.</p>
-                    <p class="mb-4">With years of experience in the industry, we specialize in providing custom software, IT infrastructure, and consulting services to help organizations achieve their goals. Our team of experts brings together diverse skills and perspectives to create solutions that make a real difference.</p>
-                    
-                    <div class="row g-4 mb-4">
-                        <div class="col-sm-6">
-                            <div class="d-flex align-items-center">
-                                <i class="fas fa-check-circle fa-2x text-primary me-3"></i>
-                                <h5 class="mb-0">10+ Years Experience</h5>
-                            </div>
-                        </div>
-                        <div class="col-sm-6">
-                            <div class="d-flex align-items-center">
-                                <i class="fas fa-users fa-2x text-primary me-3"></i>
-                                <h5 class="mb-0">Dedicated Team</h5>
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <a href="contact.html" class="btn btn-primary py-3 px-5">Get Started</a>
-                </div>
+      <div class="container">
+        <div class="row g-5 align-items-center">
+          <div class="col-lg-5 col-md-6 wow fadeIn" data-wow-delay="0.3s">
+            <div class="h-100 position-relative">
+              <img
+                src="img/about-1.jpg"
+                class="img-fluid w-75 rounded shadow"
+                alt="EonTech Team"
+                style="margin-bottom: 25%"
+              />
+              <div class="position-absolute w-75" style="top: 25%; left: 25%">
+                <img
+                  src="img/about-2.jpg"
+                  class="img-fluid w-100 rounded shadow"
+                  alt="Office Environment"
+                />
+              </div>
+              <div style="margin-top: 40px"></div>
             </div>
+          </div>
+
+          <div class="col-lg-7 col-md-6 wow fadeIn" data-wow-delay="0.5s">
+            <h5 class="text-primary">Who We Are</h5>
+            <h1 class="mb-4">EonTech Systems: Your Trusted IT Partner</h1>
+            <p class="mb-4">
+              At EonTech Systems, we combine innovation and expertise to deliver
+              exceptional web solutions, digital marketing strategies, and
+              scalable ERP systems that drive your success. We are committed to
+              delivering innovative technology solutions that drive business
+              growth and efficiency.
+            </p>
+            <p class="mb-4">
+              With years of experience in the industry, we specialize in
+              providing custom software, IT infrastructure, and consulting
+              services to help organizations achieve their goals. Our team of
+              experts brings together diverse skills and perspectives to create
+              solutions that make a real difference.
+            </p>
+
+            <div class="row g-4 mb-4">
+              <div class="col-sm-6">
+                <div class="d-flex align-items-center">
+                  <i class="fas fa-check-circle fa-2x text-primary me-3"></i>
+                  <h5 class="mb-0">10+ Years Experience</h5>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="d-flex align-items-center">
+                  <i class="fas fa-users fa-2x text-primary me-3"></i>
+                  <h5 class="mb-0">Dedicated Team</h5>
+                </div>
+              </div>
+            </div>
+
+            <a href="contact.html" class="btn btn-primary py-3 px-5"
+              >Get Started</a
+            >
+          </div>
         </div>
+      </div>
     </div>
     <!-- About Company End -->
 
     <!-- Mission & Vision Start -->
     <div class="container-fluid bg-light py-5">
-        <div class="container">
-            <div class="row g-5">
-                <div class="col-lg-6 wow fadeIn" data-wow-delay="0.3s">
-                    <div class="h-100 bg-white p-5 rounded shadow">
-                        <div class="d-flex align-items-center mb-4">
-                            <div class="flex-shrink-0 bg-primary rounded-circle p-3">
-                                <i class="fas fa-bullseye fa-2x text-white"></i>
-                            </div>
-                            <div class="ms-4">
-                                <h2 class="mb-0">Our Mission</h2>
-                            </div>
-                        </div>
-                        <p class="mb-4">Our mission is to empower businesses with cutting-edge technology, ensuring seamless operations and unmatched performance. We strive to bridge the gap between technology and business needs by delivering solutions that are both scalable and sustainable.</p>
-                        <ul class="list-unstyled">
-                            <li class="mb-2"><i class="fas fa-check-circle text-primary me-2"></i> Deliver innovative IT solutions</li>
-                            <li class="mb-2"><i class="fas fa-check-circle text-primary me-2"></i> Enhance business efficiency</li>
-                            <li class="mb-2"><i class="fas fa-check-circle text-primary me-2"></i> Provide exceptional customer service</li>
-                            <li class="mb-2"><i class="fas fa-check-circle text-primary me-2"></i> Foster long-term partnerships</li>
-                        </ul>
-                    </div>
+      <div class="container">
+        <div class="row g-5">
+          <div class="col-lg-6 wow fadeIn" data-wow-delay="0.3s">
+            <div class="h-100 bg-white p-5 rounded shadow">
+              <div class="d-flex align-items-center mb-4">
+                <div class="flex-shrink-0 bg-primary rounded-circle p-3">
+                  <i class="fas fa-bullseye fa-2x text-white"></i>
                 </div>
-                <div class="col-lg-6 wow fadeIn" data-wow-delay="0.5s">
-                    <div class="h-100 bg-white p-5 rounded shadow">
-                        <div class="d-flex align-items-center mb-4">
-                            <div class="flex-shrink-0 bg-primary rounded-circle p-3">
-                                <i class="fas fa-eye fa-2x text-white"></i>
-                            </div>
-                            <div class="ms-4">
-                                <h2 class="mb-0">Our Vision</h2>
-                            </div>
-                        </div>
-                        <p class="mb-4">To become a global leader in technological innovation, creating solutions that transform industries and improve lives. We envision a future where technology serves as a bridge to a more connected, sustainable, and equitable world.</p>
-                        <ul class="list-unstyled">
-                            <li class="mb-2"><i class="fas fa-check-circle text-primary me-2"></i> Lead in technological innovation</li>
-                            <li class="mb-2"><i class="fas fa-check-circle text-primary me-2"></i> Transform industries through technology</li>
-                            <li class="mb-2"><i class="fas fa-check-circle text-primary me-2"></i> Create positive societal impact</li>
-                            <li class="mb-2"><i class="fas fa-check-circle text-primary me-2"></i> Expand global presence</li>
-                        </ul>
-                    </div>
+                <div class="ms-4">
+                  <h2 class="mb-0">Our Mission</h2>
                 </div>
+              </div>
+              <p class="mb-4">
+                Our mission is to empower businesses with cutting-edge
+                technology, ensuring seamless operations and unmatched
+                performance. We strive to bridge the gap between technology and
+                business needs by delivering solutions that are both scalable
+                and sustainable.
+              </p>
+              <ul class="list-unstyled">
+                <li class="mb-2">
+                  <i class="fas fa-check-circle text-primary me-2"></i> Deliver
+                  innovative IT solutions
+                </li>
+                <li class="mb-2">
+                  <i class="fas fa-check-circle text-primary me-2"></i> Enhance
+                  business efficiency
+                </li>
+                <li class="mb-2">
+                  <i class="fas fa-check-circle text-primary me-2"></i> Provide
+                  exceptional customer service
+                </li>
+                <li class="mb-2">
+                  <i class="fas fa-check-circle text-primary me-2"></i> Foster
+                  long-term partnerships
+                </li>
+              </ul>
             </div>
+          </div>
+          <div class="col-lg-6 wow fadeIn" data-wow-delay="0.5s">
+            <div class="h-100 bg-white p-5 rounded shadow">
+              <div class="d-flex align-items-center mb-4">
+                <div class="flex-shrink-0 bg-primary rounded-circle p-3">
+                  <i class="fas fa-eye fa-2x text-white"></i>
+                </div>
+                <div class="ms-4">
+                  <h2 class="mb-0">Our Vision</h2>
+                </div>
+              </div>
+              <p class="mb-4">
+                To become a global leader in technological innovation, creating
+                solutions that transform industries and improve lives. We
+                envision a future where technology serves as a bridge to a more
+                connected, sustainable, and equitable world.
+              </p>
+              <ul class="list-unstyled">
+                <li class="mb-2">
+                  <i class="fas fa-check-circle text-primary me-2"></i> Lead in
+                  technological innovation
+                </li>
+                <li class="mb-2">
+                  <i class="fas fa-check-circle text-primary me-2"></i>
+                  Transform industries through technology
+                </li>
+                <li class="mb-2">
+                  <i class="fas fa-check-circle text-primary me-2"></i> Create
+                  positive societal impact
+                </li>
+                <li class="mb-2">
+                  <i class="fas fa-check-circle text-primary me-2"></i> Expand
+                  global presence
+                </li>
+              </ul>
+            </div>
+          </div>
         </div>
+      </div>
     </div>
     <!-- Mission & Vision End -->
 
-       <!-- CEO Message Start -->
+    <!-- CEO Message Start -->
     <div class="container-fluid py-5 section-padding">
-        <div class="container">
-            <div class="row g-5 align-items-center">
-                <div class="col-lg-12">
-                    <div class="ceo-message fade-in-up">
-                        <div class="row align-items-center">
-                            <div class="col-lg-3 col-md-4 text-center mb-4 mb-md-0">
-                                <img src="img/ceo-vincent.jpg" alt="Vincent Were - CEO, EonTech Systems" class="ceo-photo">
-                                <h4 class="mt-3 mb-0">Vincent Were</h4>
-                                <p class="text-primary">CEO & Co-Founder</p>
-                            </div>
-                            <div class="col-lg-9 col-md-8">
-                                <div class="mb-4">
-                                    <h3 class="text-primary mb-3">A Message From Our CEO</h3>
-                                    <div class="ceo-quote">
-                                        <p>"At EonTech Systems, we believe that technology should empower, not complicate. Our mission is to transform your business challenges into innovative solutions that drive growth and efficiency. With over a decade of experience and a team of dedicated professionals, we're committed to delivering excellence in every project."</p>
-                                    </div>
-                                    <div class="ceo-signature text-end mt-4">
-                                        Vincent W.O
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
+      <div class="container">
+        <div class="row g-5 align-items-center">
+          <div class="col-lg-12">
+            <div class="ceo-message fade-in-up">
+              <div class="row align-items-center">
+                <div class="col-lg-3 col-md-4 text-center mb-4 mb-md-0">
+                  <img
+                    src="img/ceo-vincent.jpg"
+                    alt="Vincent Were - CEO, EonTech Systems"
+                    class="ceo-photo"
+                  />
+                  <h4 class="mt-3 mb-0">Vincent Were</h4>
+                  <p class="text-primary">CEO & Co-Founder</p>
                 </div>
+                <div class="col-lg-9 col-md-8">
+                  <div class="mb-4">
+                    <h3 class="text-primary mb-3">A Message From Our CEO</h3>
+                    <div class="ceo-quote">
+                      <p>
+                        "At EonTech Systems, we believe that technology should
+                        empower, not complicate. Our mission is to transform
+                        your business challenges into innovative solutions that
+                        drive growth and efficiency. With over a decade of
+                        experience and a team of dedicated professionals, we're
+                        committed to delivering excellence in every project."
+                      </p>
+                    </div>
+                    <div class="ceo-signature text-end mt-4">Vincent W.O</div>
+                  </div>
+                </div>
+              </div>
             </div>
+          </div>
         </div>
+      </div>
     </div>
     <!-- CEO Message End -->
 
     <!-- Core Values Start -->
     <div class="container-fluid py-5">
-        <div class="container">
-            <div class="text-center mx-auto mb-5 wow fadeIn" data-wow-delay="0.1s" style="max-width: 600px;">
-                <h5 class="text-primary">Our Foundation</h5>
-                <h1>Core Values That Define Us</h1>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-3 col-md-6 wow fadeIn" data-wow-delay="0.1s">
-                    <div class="core-value-item text-center p-4 rounded">
-                        <div class="icon-box bg-white rounded-circle p-3 mb-4 mx-auto">
-                            <i class="fas fa-lightbulb fa-3x text-primary"></i>
-                        </div>
-                        <h4 class="mb-3">Innovation</h4>
-                        <p>We constantly push boundaries to develop cutting-edge solutions that drive progress and transformation.</p>
-                    </div>
-                </div>
-                <div class="col-lg-3 col-md-6 wow fadeIn" data-wow-delay="0.3s">
-                    <div class="core-value-item text-center p-4 rounded">
-                        <div class="icon-box bg-white rounded-circle p-3 mb-4 mx-auto">
-                            <i class="fas fa-handshake fa-3x text-primary"></i>
-                        </div>
-                        <h4 class="mb-3">Integrity</h4>
-                        <p>We conduct business with honesty, transparency, and ethical practices in all our engagements.</p>
-                    </div>
-                </div>
-                <div class="col-lg-3 col-md-6 wow fadeIn" data-wow-delay="0.5s">
-                    <div class="core-value-item text-center p-4 rounded">
-                        <div class="icon-box bg-white rounded-circle p-3 mb-4 mx-auto">
-                            <i class="fas fa-users fa-3x text-primary"></i>
-                        </div>
-                        <h4 class="mb-3">Collaboration</h4>
-                        <p>We believe in teamwork and partnerships to achieve shared success with our clients and colleagues.</p>
-                    </div>
-                </div>
-                <div class="col-lg-3 col-md-6 wow fadeIn" data-wow-delay="0.7s">
-                    <div class="core-value-item text-center p-4 rounded">
-                        <div class="icon-box bg-white rounded-circle p-3 mb-4 mx-auto">
-                            <i class="fas fa-trophy fa-3x text-primary"></i>
-                        </div>
-                        <h4 class="mb-3">Excellence</h4>
-                        <p>We strive for the highest quality in everything we do, delivering superior results that exceed expectations.</p>
-                    </div>
-                </div>
-            </div>
+      <div class="container">
+        <div
+          class="text-center mx-auto mb-5 wow fadeIn"
+          data-wow-delay="0.1s"
+          style="max-width: 600px"
+        >
+          <h5 class="text-primary">Our Foundation</h5>
+          <h1>Core Values That Define Us</h1>
         </div>
+        <div class="row g-4">
+          <div class="col-lg-3 col-md-6 wow fadeIn" data-wow-delay="0.1s">
+            <div class="core-value-item text-center p-4 rounded">
+              <div class="icon-box bg-white rounded-circle p-3 mb-4 mx-auto">
+                <i class="fas fa-lightbulb fa-3x text-primary"></i>
+              </div>
+              <h4 class="mb-3">Innovation</h4>
+              <p>
+                We constantly push boundaries to develop cutting-edge solutions
+                that drive progress and transformation.
+              </p>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6 wow fadeIn" data-wow-delay="0.3s">
+            <div class="core-value-item text-center p-4 rounded">
+              <div class="icon-box bg-white rounded-circle p-3 mb-4 mx-auto">
+                <i class="fas fa-handshake fa-3x text-primary"></i>
+              </div>
+              <h4 class="mb-3">Integrity</h4>
+              <p>
+                We conduct business with honesty, transparency, and ethical
+                practices in all our engagements.
+              </p>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6 wow fadeIn" data-wow-delay="0.5s">
+            <div class="core-value-item text-center p-4 rounded">
+              <div class="icon-box bg-white rounded-circle p-3 mb-4 mx-auto">
+                <i class="fas fa-users fa-3x text-primary"></i>
+              </div>
+              <h4 class="mb-3">Collaboration</h4>
+              <p>
+                We believe in teamwork and partnerships to achieve shared
+                success with our clients and colleagues.
+              </p>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6 wow fadeIn" data-wow-delay="0.7s">
+            <div class="core-value-item text-center p-4 rounded">
+              <div class="icon-box bg-white rounded-circle p-3 mb-4 mx-auto">
+                <i class="fas fa-trophy fa-3x text-primary"></i>
+              </div>
+              <h4 class="mb-3">Excellence</h4>
+              <p>
+                We strive for the highest quality in everything we do,
+                delivering superior results that exceed expectations.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
     </div>
     <!-- Core Values End -->
 
     <!-- Our History Start -->
     <div class="container-fluid bg-light py-5">
-        <div class="container">
-            <div class="text-center mx-auto mb-5 wow fadeIn" data-wow-delay="0.1s" style="max-width: 600px;">
-                <h5 class="text-primary">Our Journey</h5>
-                <h1>Company History & Milestones</h1>
-            </div>
-            
-            <div class="timeline">
-                <div class="timeline-container left wow fadeIn" data-wow-delay="0.1s">
-                    <div class="timeline-content">
-                        <h3>2022 - Foundation</h3>
-                        <div class="d-flex mb-3">
-                            <div class="flex-shrink-0">
-                                <i class="fas fa-rocket text-primary fa-2x"></i>
-                            </div>
-                            <div class="ms-3">
-                                <p>EonTech Systems was founded with a vision to revolutionize the IT services landscape in Kenya. Started with a small team of 5 passionate technologists.</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="timeline-container right wow fadeIn" data-wow-delay="0.2s">
-                    <div class="timeline-content">
-                        <h3>2023 - Expansion</h3>
-                        <div class="d-flex mb-3">
-                            <div class="flex-shrink-0">
-                                <i class="fas fa-expand text-primary fa-2x"></i>
-                            </div>
-                            <div class="ms-3">
-                                <p>Expanded our service offerings and team to 15 members. Secured our first major clients in the banking and healthcare sectors.</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="timeline-container left wow fadeIn" data-wow-delay="0.3s">
-                    <div class="timeline-content">
-                        <h3>2024 - Recognition</h3>
-                        <div class="d-flex mb-3">
-                            <div class="flex-shrink-0">
-                                <i class="fas fa-award text-primary fa-2x"></i>
-                            </div>
-                            <div class="ms-3">
-                                <p>Received the "Emerging IT Company of the Year" award. Expanded operations to serve clients across East Africa with a team of 25 professionals.</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="timeline-container right wow fadeIn" data-wow-delay="0.4s">
-                    <div class="timeline-content">
-                        <h3>2025 - Innovation</h3>
-                        <div class="d-flex mb-3">
-                            <div class="flex-shrink-0">
-                                <i class="fas fa-brain text-primary fa-2x"></i>
-                            </div>
-                            <div class="ms-3">
-                                <p>Launched our AI and Data Science division. Currently serving 150+ clients with a team of 30+ experts, continuing to innovate and expand our service portfolio.</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
+      <div class="container">
+        <div
+          class="text-center mx-auto mb-5 wow fadeIn"
+          data-wow-delay="0.1s"
+          style="max-width: 600px"
+        >
+          <h5 class="text-primary">Our Journey</h5>
+          <h1>Company History & Milestones</h1>
         </div>
+
+        <div class="timeline">
+          <div class="timeline-container left wow fadeIn" data-wow-delay="0.1s">
+            <div class="timeline-content">
+              <h3>2022 - Foundation</h3>
+              <div class="d-flex mb-3">
+                <div class="flex-shrink-0">
+                  <i class="fas fa-rocket text-primary fa-2x"></i>
+                </div>
+                <div class="ms-3">
+                  <p>
+                    EonTech Systems was founded with a vision to revolutionize
+                    the IT services landscape in Kenya. Started with a small
+                    team of 5 passionate technologists.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div
+            class="timeline-container right wow fadeIn"
+            data-wow-delay="0.2s"
+          >
+            <div class="timeline-content">
+              <h3>2023 - Expansion</h3>
+              <div class="d-flex mb-3">
+                <div class="flex-shrink-0">
+                  <i class="fas fa-expand text-primary fa-2x"></i>
+                </div>
+                <div class="ms-3">
+                  <p>
+                    Expanded our service offerings and team to 15 members.
+                    Secured our first major clients in the banking and
+                    healthcare sectors.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="timeline-container left wow fadeIn" data-wow-delay="0.3s">
+            <div class="timeline-content">
+              <h3>2024 - Recognition</h3>
+              <div class="d-flex mb-3">
+                <div class="flex-shrink-0">
+                  <i class="fas fa-award text-primary fa-2x"></i>
+                </div>
+                <div class="ms-3">
+                  <p>
+                    Received the "Emerging IT Company of the Year" award.
+                    Expanded operations to serve clients across East Africa with
+                    a team of 25 professionals.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div
+            class="timeline-container right wow fadeIn"
+            data-wow-delay="0.4s"
+          >
+            <div class="timeline-content">
+              <h3>2025 - Innovation</h3>
+              <div class="d-flex mb-3">
+                <div class="flex-shrink-0">
+                  <i class="fas fa-brain text-primary fa-2x"></i>
+                </div>
+                <div class="ms-3">
+                  <p>
+                    Launched our AI and Data Science division. Currently serving
+                    150+ clients with a team of 30+ experts, continuing to
+                    innovate and expand our service portfolio.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
     </div>
     <!-- Our History End -->
 
     <!-- Why Choose Us Start -->
     <div class="container-fluid py-5">
-        <div class="container">
-            <div class="text-center mx-auto mb-5 wow fadeIn" data-wow-delay="0.1s" style="max-width: 600px;">
-                <h5 class="text-primary">Why Choose Us</h5>
-                <h1>Our Competitive Advantages</h1>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-4 col-md-6 wow fadeIn" data-wow-delay="0.1s">
-                    <div class="d-flex align-items-start bg-light p-4 rounded">
-                        <div class="flex-shrink-0 bg-white rounded-circle p-3">
-                            <i class="fas fa-star fa-2x text-primary"></i>
-                        </div>
-                        <div class="ms-4">
-                            <h4>Proven Expertise</h4>
-                            <p class="mb-0">With over 10 years in the industry, we've successfully delivered hundreds of projects across various sectors.</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-6 wow fadeIn" data-wow-delay="0.3s">
-                    <div class="d-flex align-items-start bg-light p-4 rounded">
-                        <div class="flex-shrink-0 bg-white rounded-circle p-3">
-                            <i class="fas fa-users fa-2x text-primary"></i>
-                        </div>
-                        <div class="ms-4">
-                            <h4>Client-Centric Approach</h4>
-                            <p class="mb-0">We prioritize your business needs and work closely with you to deliver customized solutions.</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-6 wow fadeIn" data-wow-delay="0.5s">
-                    <div class="d-flex align-items-start bg-light p-4 rounded">
-                        <div class="flex-shrink-0 bg-white rounded-circle p-3">
-                            <i class="fas fa-shield-alt fa-2x text-primary"></i>
-                        </div>
-                        <div class="ms-4">
-                            <h4>Quality Assurance</h4>
-                            <p class="mb-0">Rigorous testing procedures ensure our solutions are reliable, secure, and perform at their best.</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-6 wow fadeIn" data-wow-delay="0.1s">
-                    <div class="d-flex align-items-start bg-light p-4 rounded">
-                        <div class="flex-shrink-0 bg-white rounded-circle p-3">
-                            <i class="fas fa-lightbulb fa-2x text-primary"></i>
-                        </div>
-                        <div class="ms-4">
-                            <h4>Innovative Solutions</h4>
-                            <p class="mb-0">We stay ahead of technology trends to provide you with cutting-edge solutions.</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-6 wow fadeIn" data-wow-delay="0.3s">
-                    <div class="d-flex align-items-start bg-light p-4 rounded">
-                        <div class="flex-shrink-0 bg-white rounded-circle p-3">
-                            <i class="fas fa-headset fa-2x text-primary"></i>
-                        </div>
-                        <div class="ms-4">
-                            <h4>24/7 Support</h4>
-                            <p class="mb-0">Our dedicated support team is always available to address your technical needs.</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-6 wow fadeIn" data-wow-delay="0.5s">
-                    <div class="d-flex align-items-start bg-light p-4 rounded">
-                        <div class="flex-shrink-0 bg-white rounded-circle p-3">
-                            <i class="fas fa-handshake fa-2x text-primary"></i>
-                        </div>
-                        <div class="ms-4">
-                            <h4>Long-term Partnership</h4>
-                            <p class="mb-0">We build lasting relationships, growing and evolving with your business.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
+      <div class="container">
+        <div
+          class="text-center mx-auto mb-5 wow fadeIn"
+          data-wow-delay="0.1s"
+          style="max-width: 600px"
+        >
+          <h5 class="text-primary">Why Choose Us</h5>
+          <h1>Our Competitive Advantages</h1>
         </div>
+        <div class="row g-4">
+          <div class="col-lg-4 col-md-6 wow fadeIn" data-wow-delay="0.1s">
+            <div class="d-flex align-items-start bg-light p-4 rounded">
+              <div class="flex-shrink-0 bg-white rounded-circle p-3">
+                <i class="fas fa-star fa-2x text-primary"></i>
+              </div>
+              <div class="ms-4">
+                <h4>Proven Expertise</h4>
+                <p class="mb-0">
+                  With over 10 years in the industry, we've successfully
+                  delivered hundreds of projects across various sectors.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6 wow fadeIn" data-wow-delay="0.3s">
+            <div class="d-flex align-items-start bg-light p-4 rounded">
+              <div class="flex-shrink-0 bg-white rounded-circle p-3">
+                <i class="fas fa-users fa-2x text-primary"></i>
+              </div>
+              <div class="ms-4">
+                <h4>Client-Centric Approach</h4>
+                <p class="mb-0">
+                  We prioritize your business needs and work closely with you to
+                  deliver customized solutions.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6 wow fadeIn" data-wow-delay="0.5s">
+            <div class="d-flex align-items-start bg-light p-4 rounded">
+              <div class="flex-shrink-0 bg-white rounded-circle p-3">
+                <i class="fas fa-shield-alt fa-2x text-primary"></i>
+              </div>
+              <div class="ms-4">
+                <h4>Quality Assurance</h4>
+                <p class="mb-0">
+                  Rigorous testing procedures ensure our solutions are reliable,
+                  secure, and perform at their best.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6 wow fadeIn" data-wow-delay="0.1s">
+            <div class="d-flex align-items-start bg-light p-4 rounded">
+              <div class="flex-shrink-0 bg-white rounded-circle p-3">
+                <i class="fas fa-lightbulb fa-2x text-primary"></i>
+              </div>
+              <div class="ms-4">
+                <h4>Innovative Solutions</h4>
+                <p class="mb-0">
+                  We stay ahead of technology trends to provide you with
+                  cutting-edge solutions.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6 wow fadeIn" data-wow-delay="0.3s">
+            <div class="d-flex align-items-start bg-light p-4 rounded">
+              <div class="flex-shrink-0 bg-white rounded-circle p-3">
+                <i class="fas fa-headset fa-2x text-primary"></i>
+              </div>
+              <div class="ms-4">
+                <h4>24/7 Support</h4>
+                <p class="mb-0">
+                  Our dedicated support team is always available to address your
+                  technical needs.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6 wow fadeIn" data-wow-delay="0.5s">
+            <div class="d-flex align-items-start bg-light p-4 rounded">
+              <div class="flex-shrink-0 bg-white rounded-circle p-3">
+                <i class="fas fa-handshake fa-2x text-primary"></i>
+              </div>
+              <div class="ms-4">
+                <h4>Long-term Partnership</h4>
+                <p class="mb-0">
+                  We build lasting relationships, growing and evolving with your
+                  business.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
     </div>
     <!-- Why Choose Us End -->
 
     <!-- Industries We Serve Start -->
     <div class="container-fluid bg-light py-5">
-        <div class="container">
-            <div class="text-center mx-auto mb-5 wow fadeIn" data-wow-delay="0.1s" style="max-width: 600px;">
-                <h5 class="text-primary">Our Expertise</h5>
-                <h1>Industries We Serve</h1>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-3 col-md-6 wow fadeIn" data-wow-delay="0.1s">
-                    <div class="industry-card bg-white text-center p-4 h-100">
-                        <div class="industry-icon">
-                            <i class="fas fa-university"></i>
-                        </div>
-                        <h4>Banking & Finance</h4>
-                        <p>Secure, compliant solutions for financial institutions to enhance operations and customer experience.</p>
-                    </div>
-                </div>
-                <div class="col-lg-3 col-md-6 wow fadeIn" data-wow-delay="0.3s">
-                    <div class="industry-card bg-white text-center p-4 h-100">
-                        <div class="industry-icon">
-                            <i class="fas fa-graduation-cap"></i>
-                        </div>
-                        <h4>Education</h4>
-                        <p>Innovative learning management systems and educational platforms for institutions.</p>
-                    </div>
-                </div>
-                <div class="col-lg-3 col-md-6 wow fadeIn" data-wow-delay="0.5s">
-                    <div class="industry-card bg-white text-center p-4 h-100">
-                        <div class="industry-icon">
-                            <i class="fas fa-hospital"></i>
-                        </div>
-                        <h4>Healthcare</h4>
-                        <p>HIPAA-compliant solutions for hospitals, clinics, and healthcare providers.</p>
-                    </div>
-                </div>
-                <div class="col-lg-3 col-md-6 wow fadeIn" data-wow-delay="0.7s">
-                    <div class="industry-card bg-white text-center p-4 h-100">
-                        <div class="industry-icon">
-                            <i class="fas fa-industry"></i>
-                        </div>
-                        <h4>Manufacturing</h4>
-                        <p>Industry 4.0 solutions including IoT, automation, and supply chain optimization.</p>
-                    </div>
-                </div>
-                <div class="col-lg-3 col-md-6 wow fadeIn" data-wow-delay="0.1s">
-                    <div class="industry-card bg-white text-center p-4 h-100">
-                        <div class="industry-icon">
-                            <i class="fas fa-tractor"></i>
-                        </div>
-                        <h4>Agriculture</h4>
-                        <p>Agri-tech solutions for precision farming, supply chain, and market access.</p>
-                    </div>
-                </div>
-                <div class="col-lg-3 col-md-6 wow fadeIn" data-wow-delay="0.3s">
-                    <div class="industry-card bg-white text-center p-4 h-100">
-                        <div class="industry-icon">
-                            <i class="fas fa-server"></i>
-                        </div>
-                        <h4>Enterprise Technology</h4>
-                        <p>Scalable solutions for large enterprises to transform their digital landscape.</p>
-                    </div>
-                </div>
-                <div class="col-lg-3 col-md-6 wow fadeIn" data-wow-delay="0.5s">
-                    <div class="industry-card bg-white text-center p-4 h-100">
-                        <div class="industry-icon">
-                            <i class="fas fa-chart-line"></i>
-                        </div>
-                        <h4>Capital Markets</h4>
-                        <p>High-performance trading platforms and financial analytics solutions.</p>
-                    </div>
-                </div>
-                <div class="col-lg-3 col-md-6 wow fadeIn" data-wow-delay="0.7s">
-                    <div class="industry-card bg-white text-center p-4 h-100">
-                        <div class="industry-icon">
-                            <i class="fas fa-truck"></i>
-                        </div>
-                        <h4>Logistics</h4>
-                        <p>End-to-end logistics management systems for efficient operations.</p>
-                    </div>
-                </div>
-            </div>
+      <div class="container">
+        <div
+          class="text-center mx-auto mb-5 wow fadeIn"
+          data-wow-delay="0.1s"
+          style="max-width: 600px"
+        >
+          <h5 class="text-primary">Our Expertise</h5>
+          <h1>Industries We Serve</h1>
         </div>
+        <div class="row g-4">
+          <div class="col-lg-3 col-md-6 wow fadeIn" data-wow-delay="0.1s">
+            <div class="industry-card bg-white text-center p-4 h-100">
+              <div class="industry-icon">
+                <i class="fas fa-university"></i>
+              </div>
+              <h4>Banking & Finance</h4>
+              <p>
+                Secure, compliant solutions for financial institutions to
+                enhance operations and customer experience.
+              </p>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6 wow fadeIn" data-wow-delay="0.3s">
+            <div class="industry-card bg-white text-center p-4 h-100">
+              <div class="industry-icon">
+                <i class="fas fa-graduation-cap"></i>
+              </div>
+              <h4>Education</h4>
+              <p>
+                Innovative learning management systems and educational platforms
+                for institutions.
+              </p>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6 wow fadeIn" data-wow-delay="0.5s">
+            <div class="industry-card bg-white text-center p-4 h-100">
+              <div class="industry-icon">
+                <i class="fas fa-hospital"></i>
+              </div>
+              <h4>Healthcare</h4>
+              <p>
+                HIPAA-compliant solutions for hospitals, clinics, and healthcare
+                providers.
+              </p>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6 wow fadeIn" data-wow-delay="0.7s">
+            <div class="industry-card bg-white text-center p-4 h-100">
+              <div class="industry-icon">
+                <i class="fas fa-industry"></i>
+              </div>
+              <h4>Manufacturing</h4>
+              <p>
+                Industry 4.0 solutions including IoT, automation, and supply
+                chain optimization.
+              </p>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6 wow fadeIn" data-wow-delay="0.1s">
+            <div class="industry-card bg-white text-center p-4 h-100">
+              <div class="industry-icon">
+                <i class="fas fa-tractor"></i>
+              </div>
+              <h4>Agriculture</h4>
+              <p>
+                Agri-tech solutions for precision farming, supply chain, and
+                market access.
+              </p>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6 wow fadeIn" data-wow-delay="0.3s">
+            <div class="industry-card bg-white text-center p-4 h-100">
+              <div class="industry-icon">
+                <i class="fas fa-server"></i>
+              </div>
+              <h4>Enterprise Technology</h4>
+              <p>
+                Scalable solutions for large enterprises to transform their
+                digital landscape.
+              </p>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6 wow fadeIn" data-wow-delay="0.5s">
+            <div class="industry-card bg-white text-center p-4 h-100">
+              <div class="industry-icon">
+                <i class="fas fa-chart-line"></i>
+              </div>
+              <h4>Capital Markets</h4>
+              <p>
+                High-performance trading platforms and financial analytics
+                solutions.
+              </p>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6 wow fadeIn" data-wow-delay="0.7s">
+            <div class="industry-card bg-white text-center p-4 h-100">
+              <div class="industry-icon">
+                <i class="fas fa-truck"></i>
+              </div>
+              <h4>Logistics</h4>
+              <p>
+                End-to-end logistics management systems for efficient
+                operations.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
     </div>
     <!-- Industries We Serve End -->
 
- <!-- Team Start -->
-        <!-- <div class="container-fluid pb-5 mb-5 team">
+    <!-- Team Start -->
+    <!-- <div class="container-fluid pb-5 mb-5 team">
             <div class="container pb-5">
                 <div class="text-center mx-auto pb-5 wow fadeIn" data-wow-delay=".3s" style="max-width: 600px;">
                     <h5 class="text-primary">Our Team</h5>
@@ -945,363 +1373,445 @@
                 </div>
             </div>
         </div> -->
-        <!-- Team End -->
-
+    <!-- Team End -->
 
     <!-- 4-Step Process Start -->
     <div class="container-fluid bg-light py-5 section-padding">
-        <div class="container">
-            <div class="text-center mx-auto mb-5 wow fadeIn" data-wow-delay="0.1s" style="max-width: 600px;">
-                <h5 class="text-primary">Our Process</h5>
-                <h1>Our Simple 4-Step Process</h1>
-                <p class="mb-4">We transform your business in 4 proven steps</p>
-            </div>
-            
-            <div class="row g-4">
-                <div class="col-lg-3 col-md-6">
-                    <div class="process-step animate-on-scroll">
-                        <div class="step-number">1</div>
-                        <h4 class="mb-3">We Understand Your Business</h4>
-                        <p class="mb-0">Our team analyzes your current processes and pain points to fully understand your unique business needs and objectives.</p>
-                    </div>
-                </div>
-                <div class="col-lg-3 col-md-6">
-                    <div class="process-step animate-on-scroll">
-                        <div class="step-number">2</div>
-                        <h4 class="mb-3">We Design Your Solution</h4>
-                        <p class="mb-0">We create a custom software blueprint tailored to your specific requirements, ensuring it aligns perfectly with your business goals.</p>
-                    </div>
-                </div>
-                <div class="col-lg-3 col-md-6">
-                    <div class="process-step animate-on-scroll">
-                        <div class="step-number">3</div>
-                        <h4 class="mb-3">We Build & Integrate</h4>
-                        <p class="mb-0">Our expert developers create your solution with seamless M-Pesa and system integrations for maximum efficiency.</p>
-                    </div>
-                </div>
-                <div class="col-lg-3 col-md-6">
-                    <div class="process-step animate-on-scroll">
-                        <div class="step-number">4</div>
-                        <h4 class="mb-3">We Train & Support</h4>
-                        <p class="mb-0">We provide comprehensive training and ongoing support in English/Swahili to ensure smooth implementation and adoption.</p>
-                    </div>
-                </div>
-            </div>
+      <div class="container">
+        <div
+          class="text-center mx-auto mb-5 wow fadeIn"
+          data-wow-delay="0.1s"
+          style="max-width: 600px"
+        >
+          <h5 class="text-primary">Our Process</h5>
+          <h1>Our Simple 4-Step Process</h1>
+          <p class="mb-4">We transform your business in 4 proven steps</p>
         </div>
+
+        <div class="row g-4">
+          <div class="col-lg-3 col-md-6">
+            <div class="process-step animate-on-scroll">
+              <div class="step-number">1</div>
+              <h4 class="mb-3">We Understand Your Business</h4>
+              <p class="mb-0">
+                Our team analyzes your current processes and pain points to
+                fully understand your unique business needs and objectives.
+              </p>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6">
+            <div class="process-step animate-on-scroll">
+              <div class="step-number">2</div>
+              <h4 class="mb-3">We Design Your Solution</h4>
+              <p class="mb-0">
+                We create a custom software blueprint tailored to your specific
+                requirements, ensuring it aligns perfectly with your business
+                goals.
+              </p>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6">
+            <div class="process-step animate-on-scroll">
+              <div class="step-number">3</div>
+              <h4 class="mb-3">We Build & Integrate</h4>
+              <p class="mb-0">
+                Our expert developers create your solution with seamless M-Pesa
+                and system integrations for maximum efficiency.
+              </p>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6">
+            <div class="process-step animate-on-scroll">
+              <div class="step-number">4</div>
+              <h4 class="mb-3">We Train & Support</h4>
+              <p class="mb-0">
+                We provide comprehensive training and ongoing support in
+                English/Swahili to ensure smooth implementation and adoption.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
     </div>
     <!-- 4-Step Process End -->
 
-
-         <!-- Partners Section -->
+    <!-- Partners Section -->
     <section class="partners-section">
-        <div class="container">
-            <div class="section-header">
-                <h2>Companies We Collaborate With</h2>
-                <p>We're proud to partner with Kenya's leading organizations to deliver innovative technology solutions</p>
-            </div>
-            
-            <div class="partners-container">
-                <div class="partners-track animate-track" id="partnersTrack">
-                    <!-- Partner logos will be added dynamically by JavaScript -->
-                </div>
-            </div>
+      <div class="container">
+        <div class="section-header">
+          <h2>Companies We Collaborate With</h2>
+          <p>
+            We're proud to partner with Kenya's leading organizations to deliver
+            innovative technology solutions
+          </p>
         </div>
+
+        <div class="partners-container">
+          <div class="partners-track animate-track" id="partnersTrack">
+            <!-- Partner logos will be added dynamically by JavaScript -->
+          </div>
+        </div>
+      </div>
     </section>
 
     <script>
-        // List of Kenyan companies we collaborate with (with logo URLs)
-        const partners = [
-            {
-                name: "Safaricom",
-                logo: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLOUIdD98_bEPouAG3GgVNm_uuJSfEYTQyVA&s",
-                url: "https://www.safaricom.co.ke"
-            },
-            {
-                name: "KCB Bank",
-                logo: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRZArbjWYM9ZArApg1Rf8C8px6W_t9kCJMBQ&s",
-                url: "https://www.kcbbankgroup.com"
-            },
-            {
-                name: "Equity Bank",
-                logo: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl4Ve3Y3kPNrmkQc6XVVxQyZchG83YMfjuTg&s",
-                url: "https://www.equitybank.co.ke"
-            },
-            {
-                name: "Co-operative Bank",
-                logo: "https://images.africanfinancials.com/ke-coop-logo-min.png",
-                url: "https://www.co-opbank.co.ke"
-            },
-            {
-                name: "Nation Media Group",
-                logo: "https://tanzania.mom-gmr.org/uploads/_processed_/8/f/csm_14553-1508_company_import_b4a6409cb1.jpg",
-                url: "https://www.nation.co.ke"
-            },
-            {
-                name: "Kenya Airways",
-                logo: "https://d5xydlzdo08s0.cloudfront.net/media/celebrities/17325/kqredlogo_300x300__L.jpg",
-                url: "https://www.kenya-airways.com"
-            },
-            {
-                name: "Bamburi Cement",
-                logo: "https://pbs.twimg.com/profile_images/1565361791135371268/_LXlK79W_400x400.jpg",
-                url: "https://www.bamburicement.com"
-            },
-            {
-                name: "East African Breweries",
-                logo: "https://upload.wikimedia.org/wikipedia/commons/1/1b/East_African_Breweries_EABL_2022_Logo.png",
-                url: "https://www.eabl.com"
-            },
-            {
-                name: "Kenya Power",
-                logo: "https://play-lh.googleusercontent.com/wA_25a_jz6e2cFm5LNcoSariARCYtJ1cUSWmTfpaE0KLwuk0-kZfZbz3Y4wccZPTyDo",
-                url: "https://www.kplc.co.ke"
-            },
-            {
-                name: "Jumia Kenya",
-                logo: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWon-aiQBGg70eHB8GiY8r7xuBN1Vp4OutDQQHbXi_tMZv3f0fVUAZtAFGCvRTwVs32EM&usqp=CAU",
-                url: "https://www.jumia.co.ke"
-            },
-            {
-                name: "Naivas Supermarket",
-                logo: "https://upload.wikimedia.org/wikipedia/en/thumb/a/a5/Naivas_Supermarket_Logo.svg/1200px-Naivas_Supermarket_Logo.svg.png",
-                url: "https://www.naivas.com"
-            },
-            {
-                name: "Twiga Foods",
-                logo: "https://images.squarespace-cdn.com/content/v1/5d416c78e8c5750001775fe5/1564679912713-ZBVYB768P0AAACDPHPXX/Twiga_Portfolio.png",
-                url: "https://www.twiga.com"
-            },
-            {
-                name: "M-Kopa",
-                logo: "https://techafricanews.com/wp-content/uploads/2024/09/MKOPA-PR.jpg",
-                url: "https://www.m-kopa.com"
-            },
-            {
-                name: "Tala Kenya",
-                logo: "https://miro.medium.com/v2/resize:fit:1000/1*iVvofIGrNdEzu9YtTnb4Xg.png",
-                url: "https://www.tala.co.ke"
-            },
-            {
-                name: "Zuku Fiber",
-                logo: "https://i0.wp.com/tech-ish.com/wp-content/uploads/2019/12/Zuku-Lost-to-Safaricom.png?resize=390%2C220&ssl=1",
-                url: "https://www.zuku.co.ke"
-            }
-        ];
+      // List of Kenyan companies we collaborate with (with logo URLs)
+      const partners = [
+        {
+          name: "Safaricom",
+          logo: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLOUIdD98_bEPouAG3GgVNm_uuJSfEYTQyVA&s",
+          url: "https://www.safaricom.co.ke",
+        },
+        {
+          name: "KCB Bank",
+          logo: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRZArbjWYM9ZArApg1Rf8C8px6W_t9kCJMBQ&s",
+          url: "https://www.kcbbankgroup.com",
+        },
+        {
+          name: "Equity Bank",
+          logo: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl4Ve3Y3kPNrmkQc6XVVxQyZchG83YMfjuTg&s",
+          url: "https://www.equitybank.co.ke",
+        },
+        {
+          name: "Co-operative Bank",
+          logo: "https://images.africanfinancials.com/ke-coop-logo-min.png",
+          url: "https://www.co-opbank.co.ke",
+        },
+        {
+          name: "Nation Media Group",
+          logo: "https://tanzania.mom-gmr.org/uploads/_processed_/8/f/csm_14553-1508_company_import_b4a6409cb1.jpg",
+          url: "https://www.nation.co.ke",
+        },
+        {
+          name: "Kenya Airways",
+          logo: "https://d5xydlzdo08s0.cloudfront.net/media/celebrities/17325/kqredlogo_300x300__L.jpg",
+          url: "https://www.kenya-airways.com",
+        },
+        {
+          name: "Bamburi Cement",
+          logo: "https://pbs.twimg.com/profile_images/1565361791135371268/_LXlK79W_400x400.jpg",
+          url: "https://www.bamburicement.com",
+        },
+        {
+          name: "East African Breweries",
+          logo: "https://upload.wikimedia.org/wikipedia/commons/1/1b/East_African_Breweries_EABL_2022_Logo.png",
+          url: "https://www.eabl.com",
+        },
+        {
+          name: "Kenya Power",
+          logo: "https://play-lh.googleusercontent.com/wA_25a_jz6e2cFm5LNcoSariARCYtJ1cUSWmTfpaE0KLwuk0-kZfZbz3Y4wccZPTyDo",
+          url: "https://www.kplc.co.ke",
+        },
+        {
+          name: "Jumia Kenya",
+          logo: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWon-aiQBGg70eHB8GiY8r7xuBN1Vp4OutDQQHbXi_tMZv3f0fVUAZtAFGCvRTwVs32EM&usqp=CAU",
+          url: "https://www.jumia.co.ke",
+        },
+        {
+          name: "Naivas Supermarket",
+          logo: "https://upload.wikimedia.org/wikipedia/en/thumb/a/a5/Naivas_Supermarket_Logo.svg/1200px-Naivas_Supermarket_Logo.svg.png",
+          url: "https://www.naivas.com",
+        },
+        {
+          name: "Twiga Foods",
+          logo: "https://images.squarespace-cdn.com/content/v1/5d416c78e8c5750001775fe5/1564679912713-ZBVYB768P0AAACDPHPXX/Twiga_Portfolio.png",
+          url: "https://www.twiga.com",
+        },
+        {
+          name: "M-Kopa",
+          logo: "https://techafricanews.com/wp-content/uploads/2024/09/MKOPA-PR.jpg",
+          url: "https://www.m-kopa.com",
+        },
+        {
+          name: "Tala Kenya",
+          logo: "https://miro.medium.com/v2/resize:fit:1000/1*iVvofIGrNdEzu9YtTnb4Xg.png",
+          url: "https://www.tala.co.ke",
+        },
+        {
+          name: "Zuku Fiber",
+          logo: "https://i0.wp.com/tech-ish.com/wp-content/uploads/2019/12/Zuku-Lost-to-Safaricom.png?resize=390%2C220&ssl=1",
+          url: "https://www.zuku.co.ke",
+        },
+      ];
 
-        // Function to initialize the partners carousel
-        function initPartnersCarousel() {
-            const partnersTrack = document.getElementById('partnersTrack');
-            
-            // Duplicate partners to create infinite loop effect
-            const duplicatedPartners = [...partners, ...partners];
-            
-            // Create logo elements
-            duplicatedPartners.forEach(partner => {
-                const logoDiv = document.createElement('div');
-                logoDiv.className = 'partner-logo';
-                
-                const logoLink = document.createElement('a');
-                logoLink.href = partner.url;
-                logoLink.target = "_blank";
-                logoLink.rel = "noopener noreferrer";
-                logoLink.title = partner.name;
-                
-                const logoImg = document.createElement('img');
-                logoImg.src = partner.logo;
-                logoImg.alt = `${partner.name} Logo`;
-                
-                logoLink.appendChild(logoImg);
-                logoDiv.appendChild(logoLink);
-                partnersTrack.appendChild(logoDiv);
-            });
-            
-            // Pause animation on hover
-            partnersTrack.addEventListener('mouseenter', () => {
-                partnersTrack.style.animationPlayState = 'paused';
-            });
-            
-            partnersTrack.addEventListener('mouseleave', () => {
-                partnersTrack.style.animationPlayState = 'running';
-            });
-        }
+      // Function to initialize the partners carousel
+      function initPartnersCarousel() {
+        const partnersTrack = document.getElementById("partnersTrack");
 
-        // Initialize when DOM is loaded
-        document.addEventListener('DOMContentLoaded', initPartnersCarousel);
+        // Duplicate partners to create infinite loop effect
+        const duplicatedPartners = [...partners, ...partners];
+
+        // Create logo elements
+        duplicatedPartners.forEach((partner) => {
+          const logoDiv = document.createElement("div");
+          logoDiv.className = "partner-logo";
+
+          const logoLink = document.createElement("a");
+          logoLink.href = partner.url;
+          logoLink.target = "_blank";
+          logoLink.rel = "noopener noreferrer";
+          logoLink.title = partner.name;
+
+          const logoImg = document.createElement("img");
+          logoImg.src = partner.logo;
+          logoImg.alt = `${partner.name} Logo`;
+
+          logoLink.appendChild(logoImg);
+          logoDiv.appendChild(logoLink);
+          partnersTrack.appendChild(logoDiv);
+        });
+
+        // Pause animation on hover
+        partnersTrack.addEventListener("mouseenter", () => {
+          partnersTrack.style.animationPlayState = "paused";
+        });
+
+        partnersTrack.addEventListener("mouseleave", () => {
+          partnersTrack.style.animationPlayState = "running";
+        });
+      }
+
+      // Initialize when DOM is loaded
+      document.addEventListener("DOMContentLoaded", initPartnersCarousel);
     </script>
 
     <!-- Testimonial Start -->
     <div class="container-fluid testimonial py-5 mb-5">
-        <div class="container">
-            <div class="text-center mx-auto pb-5 wow fadeIn" data-wow-delay=".3s" style="max-width: 600px;">
-                <h5 class="text-primary">Testimonials</h5>
-                <h1>What Our Clients Say</h1>
-            </div>
-            <div class="owl-carousel testimonial-carousel wow fadeIn" data-wow-delay=".5s">
-                <div class="testimonial-item border p-4">
-                    <div class="d-flex align-items-center">
-                        <div class="">
-                            <img src="img/testimonial-1.jpg" alt="Client 1">
-                        </div>
-                        <div class="ms-4">
-                            <h4 class="text-secondary">Francis Njega</h4>
-                            <p class="m-0 pb-3">CEO, Extended Stays</p>
-                            <div class="d-flex pe-5">
-                                <i class="fas fa-star me-1 text-primary"></i>
-                                <i class="fas fa-star me-1 text-primary"></i>
-                                <i class="fas fa-star me-1 text-primary"></i>
-                                <i class="fas fa-star me-1 text-primary"></i>
-                                <i class="fas fa-star me-1 text-primary"></i>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="border-top mt-4 pt-3">
-                        <p class="mb-0">"EonTech Systems transformed our vacation homes and hotel management operations with their innovative booking and management system. The solution streamlined our reservations, improved guest experiences, and increased our occupancy rates by 35%."</p>
-                    </div>
-                </div>
-                <div class="testimonial-item border p-4">
-                    <div class=" d-flex align-items-center">
-                        <div class="">
-                            <img src="img/testimonial-2.jpg" alt="Client 2">
-                        </div>
-                        <div class="ms-4">
-                            <h4 class="text-secondary">Sarah Mwangi</h4>
-                            <p class="m-0 pb-3">Director, Green Farms</p>
-                            <div class="d-flex pe-5">
-                                <i class="fas fa-star me-1 text-primary"></i>
-                                <i class="fas fa-star me-1 text-primary"></i>
-                                <i class="fas fa-star me-1 text-primary"></i>
-                                <i class="fas fa-star me-1 text-primary"></i>
-                                <i class="fas fa-star me-1 text-primary"></i>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="border-top mt-4 pt-3">
-                        <p class="mb-0">"The custom ERP system developed by EonTech has streamlined our operations across all 12 farms. Inventory management that used to take days now happens in real-time with just a few clicks."</p>
-                    </div>
-                </div>
-                <div class="testimonial-item border p-4">
-                    <div class=" d-flex align-items-center">
-                        <div class="">
-                            <img src="img/testimonial-3.jpg" alt="Client 3">
-                        </div>
-                        <div class="ms-4">
-                            <h4 class="text-secondary">David Ochieng</h4>
-                            <p class="m-0 pb-3">IT Manager, City Hospital</p>
-                            <div class="d-flex pe-5">
-                                <i class="fas fa-star me-1 text-primary"></i>
-                                <i class="fas fa-star me-1 text-primary"></i>
-                                <i class="fas fa-star me-1 text-primary"></i>
-                                <i class="fas fa-star me-1 text-primary"></i>
-                                <i class="fas fa-star me-1 text-primary"></i>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="border-top mt-4 pt-3">
-                        <p class="mb-0">"Their cybersecurity team implemented robust protection for our patient data systems. We've had zero breaches since implementation, and their 24/7 monitoring gives us peace of mind."</p>
-                    </div>
-                </div>
-            </div>
+      <div class="container">
+        <div
+          class="text-center mx-auto pb-5 wow fadeIn"
+          data-wow-delay=".3s"
+          style="max-width: 600px"
+        >
+          <h5 class="text-primary">Testimonials</h5>
+          <h1>What Our Clients Say</h1>
         </div>
+        <div
+          class="owl-carousel testimonial-carousel wow fadeIn"
+          data-wow-delay=".5s"
+        >
+          <div class="testimonial-item border p-4">
+            <div class="d-flex align-items-center">
+              <div class="">
+                <img src="img/testimonial-1.jpg" alt="Client 1" />
+              </div>
+              <div class="ms-4">
+                <h4 class="text-secondary">Francis Njega</h4>
+                <p class="m-0 pb-3">CEO, Extended Stays</p>
+                <div class="d-flex pe-5">
+                  <i class="fas fa-star me-1 text-primary"></i>
+                  <i class="fas fa-star me-1 text-primary"></i>
+                  <i class="fas fa-star me-1 text-primary"></i>
+                  <i class="fas fa-star me-1 text-primary"></i>
+                  <i class="fas fa-star me-1 text-primary"></i>
+                </div>
+              </div>
+            </div>
+            <div class="border-top mt-4 pt-3">
+              <p class="mb-0">
+                "EonTech Systems transformed our vacation homes and hotel
+                management operations with their innovative booking and
+                management system. The solution streamlined our reservations,
+                improved guest experiences, and increased our occupancy rates by
+                35%."
+              </p>
+            </div>
+          </div>
+          <div class="testimonial-item border p-4">
+            <div class="d-flex align-items-center">
+              <div class="">
+                <img src="img/testimonial-2.jpg" alt="Client 2" />
+              </div>
+              <div class="ms-4">
+                <h4 class="text-secondary">Sarah Mwangi</h4>
+                <p class="m-0 pb-3">Director, Green Farms</p>
+                <div class="d-flex pe-5">
+                  <i class="fas fa-star me-1 text-primary"></i>
+                  <i class="fas fa-star me-1 text-primary"></i>
+                  <i class="fas fa-star me-1 text-primary"></i>
+                  <i class="fas fa-star me-1 text-primary"></i>
+                  <i class="fas fa-star me-1 text-primary"></i>
+                </div>
+              </div>
+            </div>
+            <div class="border-top mt-4 pt-3">
+              <p class="mb-0">
+                "The custom ERP system developed by EonTech has streamlined our
+                operations across all 12 farms. Inventory management that used
+                to take days now happens in real-time with just a few clicks."
+              </p>
+            </div>
+          </div>
+          <div class="testimonial-item border p-4">
+            <div class="d-flex align-items-center">
+              <div class="">
+                <img src="img/testimonial-3.jpg" alt="Client 3" />
+              </div>
+              <div class="ms-4">
+                <h4 class="text-secondary">David Ochieng</h4>
+                <p class="m-0 pb-3">IT Manager, City Hospital</p>
+                <div class="d-flex pe-5">
+                  <i class="fas fa-star me-1 text-primary"></i>
+                  <i class="fas fa-star me-1 text-primary"></i>
+                  <i class="fas fa-star me-1 text-primary"></i>
+                  <i class="fas fa-star me-1 text-primary"></i>
+                  <i class="fas fa-star me-1 text-primary"></i>
+                </div>
+              </div>
+            </div>
+            <div class="border-top mt-4 pt-3">
+              <p class="mb-0">
+                "Their cybersecurity team implemented robust protection for our
+                patient data systems. We've had zero breaches since
+                implementation, and their 24/7 monitoring gives us peace of
+                mind."
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
     </div>
     <!-- Testimonial End -->
 
     <!-- Trust Badges Start -->
-<div class="container-fluid py-5 bg-light">
-    <div class="container">
-        <div class="text-center mx-auto mb-5 wow fadeIn" data-wow-delay="0.1s" style="max-width: 800px;">
-            <h5 class="text-primary">Trust & Recognition</h5>
-            <h1>Certified & Accredited By</h1>
-            <p class="mb-4">We maintain the highest standards of quality and service, recognized by leading industry organizations.</p>
+    <div class="container-fluid py-5 bg-light">
+      <div class="container">
+        <div
+          class="text-center mx-auto mb-5 wow fadeIn"
+          data-wow-delay="0.1s"
+          style="max-width: 800px"
+        >
+          <h5 class="text-primary">Trust & Recognition</h5>
+          <h1>Certified & Accredited By</h1>
+          <p class="mb-4">
+            We maintain the highest standards of quality and service, recognized
+            by leading industry organizations.
+          </p>
         </div>
-        
-        <div class="row g-4 justify-content-center align-items-center">
-            <!-- BBB Accredited -->
-            <div class="col-lg-2 col-md-4 col-6 wow fadeIn" data-wow-delay="0.1s">
-                <div class="trust-badge bg-white p-4 rounded shadow text-center h-100">
-                    <img src="img/bbb-accredited.png" alt="BBB Accredited Business" class="img-fluid mb-3" style="max-height: 70px;">
-                    <h6 class="mb-0">BBB Accredited A+</h6>
-                    <div class="d-flex justify-content-center mt-2">
-                        <i class="fas fa-star text-warning"></i>
-                        <i class="fas fa-star text-warning"></i>
-                        <i class="fas fa-star text-warning"></i>
-                        <i class="fas fa-star text-warning"></i>
-                        <i class="fas fa-star text-warning"></i>
-                    </div>
-                </div>
-            </div>
-            
-            <!-- Trustpilot -->
-            <div class="col-lg-2 col-md-4 col-6 wow fadeIn" data-wow-delay="0.2s">
-                <div class="trust-badge bg-white p-4 rounded shadow text-center h-100">
-                    <img src="img/trustpilot-logo.png" alt="Trustpilot" class="img-fluid mb-3" style="max-height: 50px;">
-                    <h6 class="mb-0">4.8/5 Stars</h6>
-                    <div class="d-flex justify-content-center mt-2">
-                        <i class="fas fa-star text-warning"></i>
-                        <i class="fas fa-star text-warning"></i>
-                        <i class="fas fa-star text-warning"></i>
-                        <i class="fas fa-star text-warning"></i>
-                        <i class="fas fa-star-half-alt text-warning"></i>
-                    </div>
-                    <small class="text-muted">150+ Reviews</small>
-                </div>
-            </div>
-            
-            <!-- ISO Certified -->
-            <div class="col-lg-2 col-md-4 col-6 wow fadeIn" data-wow-delay="0.3s">
-                <div class="trust-badge bg-white p-4 rounded shadow text-center h-100">
-                    <img src="img/iso-certified.png" alt="ISO 9001 Certified" class="img-fluid mb-3" style="max-height: 70px;">
-                    <h6 class="mb-0">ISO 9001 Certified</h6>
-                    <small class="text-muted">Quality Management</small>
-                </div>
-            </div>
-            
-            <!-- Kenya Bureau of Standards -->
-            <div class="col-lg-2 col-md-4 col-6 wow fadeIn" data-wow-delay="0.4s">
-                <div class="trust-badge bg-white p-4 rounded shadow text-center h-100">
-                    <img src="img/kebs-logo.png" alt="KEBS Certified" class="img-fluid mb-3" style="max-height: 60px;">
-                    <h6 class="mb-0">KEBS Certified</h6>
-                    <small class="text-muted">Quality Standards</small>
-                </div>
-            </div>
-            
-            <!-- Microsoft Partner -->
-            <div class="col-lg-2 col-md-4 col-6 wow fadeIn" data-wow-delay="0.5s">
-                <div class="trust-badge bg-white p-4 rounded shadow text-center h-100">
-                    <img src="img/microsoft-partner.png" alt="Microsoft Partner" class="img-fluid mb-3" style="max-height: 50px;">
-                    <h6 class="mb-0">Microsoft Partner</h6>
-                    <small class="text-muted">Gold Competency</small>
-                </div>
-            </div>
-        </div>
-    </div>
-</div>
-<!-- Trust Badges End -->
 
-<style>
-    /* Trust Badges Styles */
-    .trust-badge {
+        <div class="row g-4 justify-content-center align-items-center">
+          <!-- BBB Accredited -->
+          <div class="col-lg-2 col-md-4 col-6 wow fadeIn" data-wow-delay="0.1s">
+            <div
+              class="trust-badge bg-white p-4 rounded shadow text-center h-100"
+            >
+              <img
+                src="img/bbb-accredited.png"
+                alt="BBB Accredited Business"
+                class="img-fluid mb-3"
+                style="max-height: 70px"
+              />
+              <h6 class="mb-0">BBB Accredited A+</h6>
+              <div class="d-flex justify-content-center mt-2">
+                <i class="fas fa-star text-warning"></i>
+                <i class="fas fa-star text-warning"></i>
+                <i class="fas fa-star text-warning"></i>
+                <i class="fas fa-star text-warning"></i>
+                <i class="fas fa-star text-warning"></i>
+              </div>
+            </div>
+          </div>
+
+          <!-- Trustpilot -->
+          <div class="col-lg-2 col-md-4 col-6 wow fadeIn" data-wow-delay="0.2s">
+            <div
+              class="trust-badge bg-white p-4 rounded shadow text-center h-100"
+            >
+              <img
+                src="img/trustpilot-logo.png"
+                alt="Trustpilot"
+                class="img-fluid mb-3"
+                style="max-height: 50px"
+              />
+              <h6 class="mb-0">4.8/5 Stars</h6>
+              <div class="d-flex justify-content-center mt-2">
+                <i class="fas fa-star text-warning"></i>
+                <i class="fas fa-star text-warning"></i>
+                <i class="fas fa-star text-warning"></i>
+                <i class="fas fa-star text-warning"></i>
+                <i class="fas fa-star-half-alt text-warning"></i>
+              </div>
+              <small class="text-muted">150+ Reviews</small>
+            </div>
+          </div>
+
+          <!-- ISO Certified -->
+          <div class="col-lg-2 col-md-4 col-6 wow fadeIn" data-wow-delay="0.3s">
+            <div
+              class="trust-badge bg-white p-4 rounded shadow text-center h-100"
+            >
+              <img
+                src="img/iso-certified.png"
+                alt="ISO 9001 Certified"
+                class="img-fluid mb-3"
+                style="max-height: 70px"
+              />
+              <h6 class="mb-0">ISO 9001 Certified</h6>
+              <small class="text-muted">Quality Management</small>
+            </div>
+          </div>
+
+          <!-- Kenya Bureau of Standards -->
+          <div class="col-lg-2 col-md-4 col-6 wow fadeIn" data-wow-delay="0.4s">
+            <div
+              class="trust-badge bg-white p-4 rounded shadow text-center h-100"
+            >
+              <img
+                src="img/kebs-logo.png"
+                alt="KEBS Certified"
+                class="img-fluid mb-3"
+                style="max-height: 60px"
+              />
+              <h6 class="mb-0">KEBS Certified</h6>
+              <small class="text-muted">Quality Standards</small>
+            </div>
+          </div>
+
+          <!-- Microsoft Partner -->
+          <div class="col-lg-2 col-md-4 col-6 wow fadeIn" data-wow-delay="0.5s">
+            <div
+              class="trust-badge bg-white p-4 rounded shadow text-center h-100"
+            >
+              <img
+                src="img/microsoft-partner.png"
+                alt="Microsoft Partner"
+                class="img-fluid mb-3"
+                style="max-height: 50px"
+              />
+              <h6 class="mb-0">Microsoft Partner</h6>
+              <small class="text-muted">Gold Competency</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Trust Badges End -->
+
+    <style>
+      /* Trust Badges Styles */
+      .trust-badge {
         transition: all 0.3s ease;
-        border: 1px solid rgba(0,0,0,0.05);
-    }
-    
-    .trust-badge:hover {
+        border: 1px solid rgba(0, 0, 0, 0.05);
+      }
+
+      .trust-badge:hover {
         transform: translateY(-5px);
-        box-shadow: 0 10px 20px rgba(0,0,0,0.1) !important;
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1) !important;
         border-color: rgba(13, 110, 253, 0.3);
-    }
-    
-    .trust-badge h6 {
+      }
+
+      .trust-badge h6 {
         font-weight: 600;
         color: #333;
-    }
-    
-    /* Pulse animation for Trustpilot badge */
-    .trust-badge:nth-child(2) {
+      }
+
+      /* Pulse animation for Trustpilot badge */
+      .trust-badge:nth-child(2) {
         position: relative;
-    }
-    
-    .trust-badge:nth-child(2):hover::after {
-        content: '';
+      }
+
+      .trust-badge:nth-child(2):hover::after {
+        content: "";
         position: absolute;
         top: -5px;
         left: -5px;
@@ -1311,105 +1821,190 @@
         border-radius: 8px;
         animation: pulseTrust 1.5s infinite;
         z-index: -1;
-    }
-    
-    @keyframes pulseTrust {
+      }
+
+      @keyframes pulseTrust {
         0% {
-            transform: scale(1);
-            opacity: 1;
+          transform: scale(1);
+          opacity: 1;
         }
         70% {
-            transform: scale(1.05);
-            opacity: 0.7;
+          transform: scale(1.05);
+          opacity: 0.7;
         }
         100% {
-            transform: scale(1.1);
-            opacity: 0;
+          transform: scale(1.1);
+          opacity: 0;
         }
-    }
-    
-    /* Glow effect for ISO badge */
-    .trust-badge:nth-child(3):hover {
+      }
+
+      /* Glow effect for ISO badge */
+      .trust-badge:nth-child(3):hover {
         box-shadow: 0 0 15px rgba(0, 150, 255, 0.3) !important;
-    }
-</style>
+      }
+    </style>
 
     <!-- Call to Action Start -->
     <div class="container-fluid bg-primary py-5">
-        <div class="container">
-            <div class="row align-items-center">
-                <div class="col-lg-8 text-center text-lg-start">
-                    <h1 class="text-white mb-0">Ready to Transform Your Business?</h1>
-                    <p class="text-white mb-0">Get in touch with our experts to discuss your project requirements.</p>
-                </div>
-                <div class="col-lg-4 text-center text-lg-end">
-                    <a href="contact.html" class="btn btn-secondary py-3 px-5">Contact Us</a>
-                </div>
-            </div>
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-lg-8 text-center text-lg-start">
+            <h1 class="text-white mb-0">Ready to Transform Your Business?</h1>
+            <p class="text-white mb-0">
+              Get in touch with our experts to discuss your project
+              requirements.
+            </p>
+          </div>
+          <div class="col-lg-4 text-center text-lg-end">
+            <a href="contact.html" class="btn btn-secondary py-3 px-5"
+              >Contact Us</a
+            >
+          </div>
         </div>
+      </div>
     </div>
     <!-- Call to Action End -->
 
-     <!-- Footer Start -->
+    <!-- Footer Start -->
     <div class="container-fluid footer bg-dark wow fadeIn" data-wow-delay=".3s">
-        <div class="container pt-5 pb-4">
-            <div class="row g-5">
-                <div class="col-lg-3 col-md-6">
-                    <a href="index.html">
-                        <img src="img/EonTech_Systems_Footer_Logo.png" alt="EonTech Systems" style="height: 60px; margin-bottom: 15px;">
-                    </a>
-                    <p class="mt-4 text-light">Empowering businesses with innovative IT solutions and digital transformation strategies since 2022.</p>
-                    <div class="d-flex hightech-link">
-                        <a href="https://wa.me/254768653509" class="btn-light nav-fill btn btn-square rounded-circle me-2"><i class="fab fa-whatsapp text-primary"></i></a>
-                        <a href="https://facebook.com/eontechsystems" class="btn-light nav-fill btn btn-square rounded-circle me-2"><i class="fab fa-facebook-f text-primary"></i></a>
-                        <a href="https://twitter.com/eontechsystems" class="btn-light nav-fill btn btn-square rounded-circle me-2"><i class="fab fa-twitter text-primary"></i></a>
-                        <a href="https://linkedin.com/company/eontechsystems" class="btn-light nav-fill btn btn-square rounded-circle me-0"><i class="fab fa-linkedin-in text-primary"></i></a>
-                    </div>
-                </div>
-                <div class="col-lg-3 col-md-6">
-                    <a href="#" class="h3 text-secondary">Quick Links</a>
-                    <div class="mt-4 d-flex flex-column short-link">
-                        <a href="about.html" class="mb-2 text-white"><i class="fas fa-angle-right text-secondary me-2"></i>About Us</a>
-                        <a href="service.html" class="mb-2 text-white"><i class="fas fa-angle-right text-secondary me-2"></i>Our Services</a>
-                        <a href="project.html" class="mb-2 text-white"><i class="fas fa-angle-right text-secondary me-2"></i>Our Projects</a>
-                        <a href="careers_eontech.html" class="mb-2 text-white"><i class="fas fa-angle-right text-secondary me-2"></i>Careers</a>
-                        <a href="contact.html" class="mb-2 text-white"><i class="fas fa-angle-right text-secondary me-2"></i>Contact Us</a>
-                        <a href="pricing.html" class="mb-2 text-white"><i class="fas fa-angle-right text-secondary me-2"></i>Pricing & Plans</a>
-                    </div>
-                </div>
-                <div class="col-lg-3 col-md-6">
-                    <a href="#" class="h3 text-secondary">Company</a>
-                    <div class="mt-4 d-flex flex-column help-link">
-                        <a href="privacy-policy.html" class="mb-2 text-white"><i class="fas fa-angle-right text-secondary me-2"></i>Privacy Policy</a>
-                        <a href="cookies-policy.html" class="mb-2 text-white"><i class="fas fa-angle-right text-secondary me-2"></i>Cookies Policy</a>
-                        <a href="terms.html" class="mb-2 text-white"><i class="fas fa-angle-right text-secondary me-2"></i>Terms of Service</a>
-                        <a href="faq.html" class="mb-2 text-white"><i class="fas fa-angle-right text-secondary me-2"></i>FAQs</a>
-                        <a href="sitemap.html" class="mb-2 text-white"><i class="fas fa-angle-right text-secondary me-2"></i>Sitemap</a>
-                    </div>
-                </div>
-                <div class="col-lg-3 col-md-6">
-                    <a href="#" class="h3 text-secondary">Contact Info</a>
-                    <div class="text-white mt-4 d-flex flex-column contact-link">
-                        <a href="#" class="pb-3 text-light border-bottom border-primary"><i class="fas fa-map-marker-alt text-secondary me-2"></i> Nairobi, Kenya, 00100</a>
-                        <a href="tel:+254768653509" class="py-3 text-light border-bottom border-primary"><i class="fas fa-phone-alt text-secondary me-2"></i> +254 768 653509</a>
-                        <a href="mailto:info@eontechsystems.com" class="py-3 text-light border-bottom border-primary"><i class="fas fa-envelope text-secondary me-2"></i> info@eontechsystems.com</a>
-                        <div class="pt-3">
-                            <h5 class="text-white">Opening Hours</h5>
-                            <p class="mb-0">Monday - Saturday <br> 8:00 AM - 5:00 PM</p>
-                        </div>
-                    </div>
-                </div>
+      <div class="container pt-5 pb-4">
+        <div class="row g-5">
+          <div class="col-lg-3 col-md-6">
+            <a href="index.html">
+              <img
+                src="img/EonTech_Systems_Footer_Logo.png"
+                alt="EonTech Systems"
+                style="height: 60px; margin-bottom: 15px"
+              />
+            </a>
+            <p class="mt-4 text-light">
+              Empowering businesses with innovative IT solutions and digital
+              transformation strategies since 2022.
+            </p>
+            <div class="d-flex hightech-link">
+              <a
+                href="https://wa.me/254768653509"
+                class="btn-light nav-fill btn btn-square rounded-circle me-2"
+                ><i class="fab fa-whatsapp text-primary"></i
+              ></a>
+              <a
+                href="https://facebook.com/eontechsystems"
+                class="btn-light nav-fill btn btn-square rounded-circle me-2"
+                ><i class="fab fa-facebook-f text-primary"></i
+              ></a>
+              <a
+                href="https://twitter.com/eontechsystems"
+                class="btn-light nav-fill btn btn-square rounded-circle me-2"
+                ><i class="fab fa-twitter text-primary"></i
+              ></a>
+              <a
+                href="https://linkedin.com/company/eontechsystems"
+                class="btn-light nav-fill btn btn-square rounded-circle me-0"
+                ><i class="fab fa-linkedin-in text-primary"></i
+              ></a>
             </div>
-            <hr class="text-light mt-5 mb-4">
-            <div class="row">
-                <div class="col-md-6 text-center text-md-start">
-                    <span class="text-light"><a href="#" class="text-secondary"><i class="fas fa-copyright text-secondary me-2"></i>EonTech Systems</a>,@2026 All rights reserved.</span>
-                </div>
-                <div class="col-md-6 text-center text-md-end">
-                    <span class="text-light">By Management<a href="#" class="text-secondary"> EonTech Systems</a></span>
-                </div>
+          </div>
+          <div class="col-lg-3 col-md-6">
+            <a href="#" class="h3 text-secondary">Quick Links</a>
+            <div class="mt-4 d-flex flex-column short-link">
+              <a href="about.html" class="mb-2 text-white"
+                ><i class="fas fa-angle-right text-secondary me-2"></i>About
+                Us</a
+              >
+              <a href="service.html" class="mb-2 text-white"
+                ><i class="fas fa-angle-right text-secondary me-2"></i>Our
+                Services</a
+              >
+              <a href="project.html" class="mb-2 text-white"
+                ><i class="fas fa-angle-right text-secondary me-2"></i>Our
+                Projects</a
+              >
+              <a href="careers_eontech.html" class="mb-2 text-white"
+                ><i class="fas fa-angle-right text-secondary me-2"></i
+                >Careers</a
+              >
+              <a href="contact.html" class="mb-2 text-white"
+                ><i class="fas fa-angle-right text-secondary me-2"></i>Contact
+                Us</a
+              >
+              <a href="pricing.html" class="mb-2 text-white"
+                ><i class="fas fa-angle-right text-secondary me-2"></i>Pricing &
+                Plans</a
+              >
             </div>
+          </div>
+          <div class="col-lg-3 col-md-6">
+            <a href="#" class="h3 text-secondary">Company</a>
+            <div class="mt-4 d-flex flex-column help-link">
+              <a href="privacy-policy.html" class="mb-2 text-white"
+                ><i class="fas fa-angle-right text-secondary me-2"></i>Privacy
+                Policy</a
+              >
+              <a href="cookies-policy.html" class="mb-2 text-white"
+                ><i class="fas fa-angle-right text-secondary me-2"></i>Cookies
+                Policy</a
+              >
+              <a href="terms.html" class="mb-2 text-white"
+                ><i class="fas fa-angle-right text-secondary me-2"></i>Terms of
+                Service</a
+              >
+              <a href="faq.html" class="mb-2 text-white"
+                ><i class="fas fa-angle-right text-secondary me-2"></i>FAQs</a
+              >
+              <a href="sitemap.html" class="mb-2 text-white"
+                ><i class="fas fa-angle-right text-secondary me-2"></i
+                >Sitemap</a
+              >
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6">
+            <a href="#" class="h3 text-secondary">Contact Info</a>
+            <div class="text-white mt-4 d-flex flex-column contact-link">
+              <a href="#" class="pb-3 text-light border-bottom border-primary"
+                ><i class="fas fa-map-marker-alt text-secondary me-2"></i>
+                Nairobi, Kenya, 00100</a
+              >
+              <a
+                href="tel:+254768653509"
+                class="py-3 text-light border-bottom border-primary"
+                ><i class="fas fa-phone-alt text-secondary me-2"></i> +254 768
+                653509</a
+              >
+              <a
+                href="mailto:info@eontechsystems.com"
+                class="py-3 text-light border-bottom border-primary"
+                ><i class="fas fa-envelope text-secondary me-2"></i>
+                info@eontechsystems.com</a
+              >
+              <div class="pt-3">
+                <h5 class="text-white">Opening Hours</h5>
+                <p class="mb-0">
+                  Monday - Saturday <br />
+                  8:00 AM - 5:00 PM
+                </p>
+              </div>
+            </div>
+          </div>
         </div>
+        <hr class="text-light mt-5 mb-4" />
+        <div class="row">
+          <div class="col-md-6 text-center text-md-start">
+            <span class="text-light"
+              ><a href="#" class="text-secondary"
+                ><i class="fas fa-copyright text-secondary me-2"></i>EonTech
+                Systems</a
+              >,@2026 All rights reserved.</span
+            >
+          </div>
+          <div class="col-md-6 text-center text-md-end">
+            <span class="text-light"
+              >By Management<a href="#" class="text-secondary">
+                EonTech Systems</a
+              ></span
+            >
+          </div>
+        </div>
+      </div>
     </div>
     <!-- Footer End -->
 
@@ -1418,7 +2013,7 @@
 
     <!-- WhatsApp Floating Button -->
     <a href="https://wa.me/254768653509" class="whatsapp-float" target="_blank">
-        <i class="fab fa-whatsapp whatsapp-icon"></i>
+      <i class="fab fa-whatsapp whatsapp-icon"></i>
     </a>
 
     <!-- JavaScript Libraries -->
@@ -1431,5 +2026,5 @@
 
     <!-- Template Javascript -->
     <script src="js/main.js"></script>
-</body>
+  </body>
 </html>
